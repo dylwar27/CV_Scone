@@ -13,7 +13,7 @@ permalink: /clinical/
   <h1 class="hero__name">Dylan Ward</h1>
   <p class="hero__tagline">Clinical operations</p>
   <p class="meta-line">Oakland, CA &middot; <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> &middot; <a href="{{ '/' | relative_url }}">dylanward.work</a></p>
-  <p class="hero__lead">Behavioral-health intake and the systems around it: assessment, documentation compliance, EHR workflow, and utilization reporting. MHRS, NPI-registered. M.A. in Clinical Mental Health Counseling in progress (Palo Alto University, expected Jun 2027).</p>
+  <p class="hero__lead">Behavioral-health intake and the systems around it: assessment, documentation compliance, EHR workflow, and utilization reporting. MHRS, NPI-registered. M.A. in Clinical Mental Health Counseling in progress (Palo Alto University, expected 2027).</p>
 </header>
 
 <section class="section" id="experience">
@@ -33,7 +33,7 @@ permalink: /clinical/
   </article>
 
   <article class="entry">
-    <div class="entry__when">Jan 2024 &ndash; Nov 2025</div>
+    <div class="entry__when">Feb 2024 &ndash; Sep 2025</div>
     <div class="entry__body">
       <h3 class="entry__title">Intake Specialist and Residential Counselor</h3>
       <p class="entry__org">PRC Baker Places</p>

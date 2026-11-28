@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Project management"
-description: "Dylan Ward, project management: PMP project manager. Five years of agency project management in New York, then two years rebuilding the referral, reporting, and EHR systems of a behavioral-health program."
+description: "Dylan Ward, project management: PMP project manager. Seven years of project management across media, tech and events, then two years rebuilding the referral, reporting, and EHR systems of a behavioral-health program."
 permalink: /projects/
 ---
 {%- comment -%}
@@ -14,7 +14,7 @@ permalink: /projects/
   <h1 class="hero__name">Dylan Ward</h1>
   <p class="hero__tagline">Project management</p>
   <p class="meta-line">Oakland, CA &middot; <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a> &middot; <a href="{{ '/' | relative_url }}">dylanward.work</a></p>
-  <p class="hero__lead">PMP project manager. Five years of agency project management in New York, then two years rebuilding the referral, reporting, and EHR systems of a behavioral-health program.</p>
+  <p class="hero__lead">PMP project manager. Seven years of project management across media, tech and events, then two years rebuilding the referral, reporting, and EHR systems of a behavioral-health program.</p>
 </header>
 
 <section class="section" id="experience">
@@ -61,7 +61,7 @@ permalink: /projects/
   </article>
 
   <article class="entry">
-    <div class="entry__when">Jan 2024 &ndash; Nov 2025</div>
+    <div class="entry__when">Feb 2024 &ndash; Sep 2025</div>
     <div class="entry__body">
       <h3 class="entry__title">Intake Specialist (systems work)</h3>
       <p class="entry__org">PRC Baker Places</p>
