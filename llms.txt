@@ -1,6 +1,6 @@
 # Dylan Ward
 
-> Counselor in training (MHRS, NPI-registered) and project manager (PMP) in Oakland, CA. Two years running intake at a dual-diagnosis residential program in San Francisco, where I also built the referral workflow, the utilization reporting and the Epic templates the program ran on. Before that, five years of agency project management in New York. M.A. Clinical Mental Health Counseling, Palo Alto University, expected June 2027.
+> Counselor in training (MHRS, NPI-registered) and project manager (PMP) in Oakland, CA. Two years running intake at a dual-diagnosis residential program in San Francisco, where I also built the referral workflow, the utilization reporting and the Epic templates the program ran on. Before that, five years of agency project management in New York. M.A. Clinical Mental Health Counseling, Palo Alto University, expected 2027.
 
 The site has a main page and one plain one-page résumé per track: Clinical operations (https://dylanward.work/clinical/), Project management (https://dylanward.work/projects/) and Events & production (https://dylanward.work/events/). Every page is plain HTML; no JavaScript is needed to read it.
 

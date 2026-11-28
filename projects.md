@@ -61,7 +61,7 @@ permalink: /projects/
   </article>
 
   <article class="entry">
-    <div class="entry__when">Jan 2024 &ndash; Nov 2025</div>
+    <div class="entry__when">Feb 2024 &ndash; Sep 2025</div>
     <div class="entry__body">
       <h3 class="entry__title">Intake Specialist (systems work)</h3>
       <p class="entry__org">PRC Baker Places</p>

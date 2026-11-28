@@ -52,7 +52,7 @@ layout: default
     </div>
   </article>
   <article class="entry">
-    <div class="entry__when">Expected Jun 2027</div>
+    <div class="entry__when">Expected 2027</div>
     <div class="entry__body">
       <h3 class="entry__title">M.A., Clinical Mental Health Counseling</h3>
       <p class="entry__org">Palo Alto University</p>
