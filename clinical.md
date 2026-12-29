@@ -28,6 +28,7 @@ permalink: /clinical/
       <ul>
         <li>Run and shadow intake assessments for new clinic clients using the DASS-21 and OQ-45.</li>
         <li>See three individual therapy clients under weekly triadic and group supervision by two licensed psychologists (CA #36631, #32558), and write the progress note for each session.</li>
+        <li>Train and practice in Acceptance and Commitment Therapy (ACT).</li>
       </ul>
     </div>
   </article>
