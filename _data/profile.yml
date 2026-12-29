@@ -1,6 +1,6 @@
-# Profile — Dylan Ward. Multiple summary variants, picked per view.
-# See ../schema/schema.md for field definitions.
-# Status: draft — update name display preference, fill in portfolio/LinkedIn URLs.
+# Profile — Dylan Ward. basics (from the Basics tab) and summary variants (Summaries tab).
+# Exported from the CV Database sheet (the live copy) on 2026-12-29 by export_yaml.py.
+# Edit the sheet, not this file.
 
 basics:
   name: "Dylan Ward"
@@ -10,9 +10,6 @@ basics:
     region: "CA"
     country: "US"
   links:
-    # dylanward.work is the CV site (live 2026-08-31). It leads the list because it is
-    # now the primary destination on the resume header and in LinkedIn Featured.
-    # The site itself links onward to nothing but email + LinkedIn (outbound-link policy).
     - label: "CV site"
       url: "https://dylanward.work"
     - label: "Substack (Sleep Nod)"
@@ -25,143 +22,86 @@ basics:
       url: "https://sleep-nod.com"
 
 summaries:
-  - id: summary.assessment-codesign
-    audience: [clinical, nonprofit, academic, civic, tech, general]
-    length: short
-    status: active
-    source: "Rewritten with Dyl 2026-08-31 evening, plain register — matches the rendered master résumé and the site hero lead. The 08-25 version led 'Counselor-in-Training, Behavioral-health Clinician (MHRS) and Digital Project Manager (PMP)...'. Previous 08-24 version: 'Behavioral-health intake specialist and PMP-certified project manager. The same practice in an intake room and a project plan...' The master résumé's summary."
-    text: >
-      Counselor in training and digital project manager. Two years running intake at a
-      dual-diagnosis residential program in San Francisco, where I also rebuilt the
-      systems around the job: the referral pipeline, the utilization reporting, and the
-      Epic templates the program ran on. Before that, five years of agency project
-      management in New York. MHRS, NPI-registered, PMP. M.A. in Clinical Mental Health
-      Counseling in progress (Palo Alto University, expected Jun 2027).
-
   - id: summary.linkedin-headline
-    audience: [linkedin, general]
+    audience: [general, linkedin]
     length: tagline
     status: active
-    source: "Rewritten with Dyl 2026-08-31 evening, plain register (tagline dropped, PAU abbreviated to fit 220; see voice rule). Earlier that day: rewritten to the OVERLAP positioning after the 08-31 direction change (AI trust & safety / user well-being = target class #1, BH ops and PAU stay live). Keyword-forward for recruiter search; audience split moved to the About closing paragraph and Open-to-work, not the headline. BH-ops-forward variant kept below as summary.linkedin-headline-bhops. Full paste-sheet at database/render/linkedin/LINKEDIN.md. Previous (pulled 2026-06-02, still live until pasted): 'Social Services Leader | PMP-Certified Project Manager | Passionate About Driving Impact & Operational Excellence'."
     text: >
-      Counselor in Training (MHRS) & Project Manager (PMP) | Policy & Review
-      Operations in Clinical and Creative Settings · QA · Harm Reduction · Epic &
-      Avatar EHR | M.A. Clinical Mental Health Counseling (PAU, Jun 2027)
-
-  - id: summary.linkedin-headline-bhops
-    audience: [linkedin, clinical, nonprofit]
-    length: tagline
-    status: draft
-    source: "The 2026-08-25 headline, demoted to a variant 08-31. Use if the PAU / county track is what converts."
-    text: >
-      Counselor in Training, Behavioral-Health Clinician & Project Manager | Epic & Avatar EHR ·
-      Utilization Reporting · Program Coordination | MHRS, NPI | M.A. Clinical Mental
-      Health Counseling (PAU, Jun 2027)
-
+      Unlicensed Marriage and Family Therapist Trainee, Palo Alto University, Sexual and
+      Gender Identities Clinic (SGIC). Supervised by a Licensed Psychologist, License
+      #36631 | Project Manager (PMP) · Harm Reduction
 
   - id: summary.linkedin-about
-    audience: [linkedin, general]
+    audience: [general, linkedin]
     length: long
     status: active
-    source: >
-      Co-written with Dyl 2026-08-31 (evening), plain-professional register per the voice
-      rule (no aphorisms, minimal em-dashes, one number per paragraph). Renders to
-      render/linkedin/LINKEDIN.md §2. The site link is deliberately NOT in the About body —
-      LinkedIn does not hyperlink About text. dylanward.work went live 2026-08-31 and lives
-      in Featured (§7) instead, where it is clickable. The "What I'm looking for" paragraph is the audience-swap slot.
-    text: >
-      I'm a counselor in training and a digital project manager. Recently I ran intake
-      at a dual-diagnosis residential program in San Francisco: 32 to 48 assessments a
-      month for residential transfer from jails and hospitals. I also rebuilt the
-      systems around the job, digitizing the referral pipeline, automating the
-      utilization reporting, and consolidating the Epic templates the program ran on.
-      Bed utilization went from averaging 62% to over 78% while I had it.
+    text: |
+      I'm a digital project manager and an Unlicensed Marriage and Family Therapist Trainee, Palo Alto University, Sexual and Gender Identities Clinic (SGIC). Supervised by a Licensed Psychologist, License #36631. At the clinic, I see individual therapy clients under licensed supervision and run and shadow intake assessments. Before that, I ran intake at a dual-diagnosis residential program in San Francisco: 32 to 48 assessments a month for residential transfer from jails and hospitals. I also rebuilt the systems around the job, digitizing the referral pipeline, automating the utilization reporting, and consolidating the Epic templates the program ran on. Bed utilization went from averaging 62% to 78%+ while I had it.
 
+      A lot of that work was documentation compliance. Medi-Cal's rules are written for auditors, so I turned them into criteria and templates clinicians could actually apply, then audited against them and fixed what failed.
 
-      A lot of that work was documentation compliance. Medi-Cal's rules are written
-      for auditors, so I turned them into criteria and templates clinicians could
-      actually apply, then audited against them and fixed what failed.
+      Outside of work I led harm reduction for community events from 2023 to 2026, run with the same attention to protocol and follow-through. I also lead the CRFW Archive (crfw.place), where I direct AI coding agents under written rules for a deceased artist's personal material.
 
+      Before clinical work I spent five years as an agency project manager in New York. I co-founded a PMO, led the agile transition that consolidated twelve brand teams at Anheuser-Busch into a single operating unit, and built reporting and automation that gave teams real hours back each week, built trust with clients, and made us money.
 
-      Outside of work I lead harm reduction for community events, run with the same
-      attention to protocol and follow-through.
+      Credentials: MHRS, NPI-registered, PMP, Google Data Analytics Certificate, hands-on Epic and Netsmart Avatar. M.A. in Clinical Mental Health Counseling at Palo Alto University, finishing in 2027.
 
-
-      Before clinical work I spent five years as an agency project manager in New
-      York. I co-founded a PMO, led the agile transition that consolidated twelve
-      brand teams at Anheuser-Busch into a single operating unit, and built reporting
-      and automation that gave teams real hours back each week, built trust with
-      clients, and made us money.
-
-
-      Credentials: MHRS, NPI-registered, PMP, Google Data Analytics Certificate,
-      hands-on Epic and Netsmart Avatar. M.A. in Clinical Mental Health Counseling at
-      Palo Alto University, finishing June 2027.
-
-
-      I'm looking for work where clinical judgment and constructive supervision get
-      built into systems: trust and safety, user well-being, quality and utilization
-      review, or program design. San Francisco or remote.
-
-  - id: summary.general
-    audience: [general]
-    length: short
-    status: draft
-    text: >
-      Multi-path practitioner spanning clinical mental health, creative production,
-      and project management. Currently completing an M.A. in Clinical Mental Health
-      Counseling at Palo Alto University while working as an intake specialist at a
-      dual-diagnosis residential facility in San Francisco. Former arts producer,
-      choreographer, and corporate PM with 15+ years across nonprofit, arts, and
-      business sectors.
+      I'm looking for work where clinical judgment and constructive supervision get built into systems: AI alignment and safety, user wellbeing, mental-health technology, or clinical operations. Bay Area or remote.
 
   - id: summary.clinical
-    audience: [clinical, nonprofit, academic]
+    audience: [health-ops, clinical, academic]
     length: short
     status: draft
-    source: "Rewritten by Claude 2026-10-22 in the PM-résumé register; not yet Dyl's words. Open: do summary.clinical, summary.general and summary.bio-long still need to exist, or does summary.assessment-codesign with one swapped sentence cover them? Dyl 2026-10-22: idk — stays draft."
-    notes: "Previous text (pre-2026-10-22): Intake specialist and residential counselor at a dual-diagnosis behavioral health facility, currently in graduate study at Palo Alto University (M.A., Clinical Mental Health Counseling, 2027). Registered MHRS with background in harm reduction, case management, group facilitation, and community outreach. Prior career in arts production and corporate project management informs a structured, client-centered approach to behavioral health work."
     text: >
-      Counselor in training. Two years running intake at a dual-diagnosis residential
-      program in San Francisco; now an MFT trainee at PAU's Sexual and Gender
-      Identities Clinic. MHRS. Before that, harm reduction outreach in Seattle and
-      five years of agency project management in New York. M.A. in Clinical Mental
-      Health Counseling in progress (Palo Alto University, expected Jun 2027).
+      MFT Trainee at Palo Alto University's Sexual and Gender Identities Clinic (SGIC),
+      carrying a 3-client caseload with weekly triadic and group supervision. Previously
+      ran residential intake and counseling for a dual-diagnosis program in San
+      Francisco (MHRS), with harm-reduction outreach starting in Seattle (2006–2012) and
+      five years of project management in New York. M.A. Clinical Mental Health
+      Counseling (PAU, expected 2027).
 
   - id: summary.art-grant
-    audience: [art-grant, residency, creative]
+    audience: [arts-production, arts-admin]
     length: medium
-    status: draft
+    status: active
     text: >
       Multidisciplinary artist working across choreography, sound design, video
       direction, and event production. Made and produced work with On the Boards,
-      Velocity Dance Center, Base Arts Space, Future Colossal, and BAAAHS, from
-      Seattle to New York to Burning Man. Sound scores have received critical
-      recognition; video documentation has toured nationally and internationally.
-      Currently writing and publishing long-form fiction and essays as Sleep Nod
-      on Substack.
+      Velocity Dance Center, Base Arts Space, Future Colossal, and BAAAHS, from Seattle
+      to New York to Burning Man. Sound scores have received critical recognition; video
+      documentation has toured nationally and internationally. Currently writing and
+      publishing long-form fiction and essays as Sleep Nod on Substack.
 
   - id: summary.bio-long
     audience: [bio, about-page]
     length: long
+    status: active
+    text: |
+      Dylan Ward is a practitioner, artist, and producer whose work moves between clinical mental health, creative production, and systems management. He began his professional life in queer outreach and harm reduction in Seattle, went on to produce and choreograph dance and theater works across the Pacific Northwest, then spent five years as a project manager in New York advertising agencies before returning to the human services work that started it all.
+      He is currently completing an M.A. in Clinical Mental Health Counseling at Palo Alto University after running intake at PRC Baker Places in San Francisco, a dual-diagnosis residential facility. He holds PMP and MHRS credentials and has worked with Epic and Avatar electronic health record systems.
+      His creative work, made under the name Sleep Nod, spans choreography, sound design, video direction, and writing. He has collaborated with Alice Gosti, Lars Jan, zoe|juniper, Petra Zanki, Dayna Hanson, and Jody Kuehner (Cherdonna), and produced immersive experiences for Ernst & Young and The Wilderness Society. He is currently serializing a novel and grief essay arc on Substack.
+      He lives in Oakland.
+
+  - id: summary.main-cv
+    audience: [health-ops, clinical, pm, general]
+    length: short
+    status: active
+    text: >
+      MFT Trainee and project manager. I recently managed intake programs at a
+      dual-diagnosis residential program in San Francisco. I rebuilt systems to support
+      the job, including the referral pipeline, the utilization reporting, and program
+      templates. Bed utilization went from averaging 62% to 78%+ while I had it. Before
+      that, seven years of project management across media, tech and events. MHRS,
+      NPI-registered, PMP. M.A. in Clinical Mental Health Counseling in progress (Palo
+      Alto University, expected 2027).
+
+  - id: summary.ai-alignment-safety
+    audience: [trust-safety]
+    length: short
     status: draft
     text: >
-      Dylan Ward is a practitioner, artist, and producer whose work moves between
-      clinical mental health, creative production, and systems management. He began
-      his professional life in queer outreach and harm reduction in Seattle, went on
-      to produce and choreograph dance and theater works across the Pacific Northwest,
-      then spent five years as a project manager in New York advertising agencies
-      before returning to the human services work that started it all.
-
-      He is currently completing an M.A. in Clinical Mental Health Counseling at
-      Palo Alto University while working as an intake specialist at PRC Baker Places
-      in San Francisco, a dual-diagnosis residential facility. He holds PMP and MHRS
-      credentials and has worked with Epic and Avatar electronic health record systems.
-
-      His creative work, made under the name Sleep Nod, spans choreography, sound
-      design, video direction, and writing. He has collaborated with Alice Gosti,
-      Lars Jan, zoe|juniper, Petra Zanki, Dayna Hanson, and Jody Kuehner (Cherdonna),
-      and produced immersive experiences for Ernst & Young and The Wilderness Society.
-      He is currently serializing a novel and grief essay arc on Substack.
-
-      He lives in Oakland.
+      MFT Trainee and project manager (PMP). Writes the decision rules, quality checks
+      and escalation protocols frontline teams work from, including the rules AI agents
+      work inside, and builds aftercare for the people doing that work. Five years of
+      project management in New York. MHRS, NPI-registered. M.A. in Clinical Mental
+      Health Counseling in progress (Palo Alto University, expected 2027).

@@ -17,13 +17,23 @@ layout: default
 
  Old deep links (/#view-clinical, /#view-agency, /#view-arts, …) are forwarded
  to the matching track page by _includes/scripts.html.
+
+ TRAINEE WORDING (2026-12-29): this site is public, so anywhere it names the
+ clinical role it uses the full line: "Unlicensed Marriage and Family Therapist
+ Trainee, Palo Alto University, Sexual and Gender Identities Clinic (SGIC).
+ Supervised by a Licensed Psychologist, License #36631." Where space is tight
+ (the hero tagline) "MFT Trainee" may stand, with the full line right beside it.
+ Never bare "therapist", "counselor" or "clinician". The hero lead is the
+ approved summary.main-cv (CV Database, Dec 29); it replaced "Two years running
+ intake", which overstated Feb 2024 to Sep 2025.
 ═══════════════════════════════════════════════════════════════════════════════
 {%- endcomment -%}
 
 <header class="hero">
   <h1 class="hero__name">Dylan Ward</h1>
-  <p class="hero__tagline">Counselor in training and digital project manager &middot; Oakland, CA</p>
-  <p class="hero__lead">Two years running intake at a dual-diagnosis residential program in San Francisco, where I also rebuilt the systems around the job: the referral pipeline, the utilization reporting, and the Epic templates the program ran on. Before that, seven years of project management across media, tech and events. Now an MFT trainee at Palo Alto University&rsquo;s Sexual and Gender Identities Clinic.</p>
+  <p class="hero__tagline">MFT Trainee and project manager &middot; Oakland, CA</p>
+  <p class="meta-line">Unlicensed Marriage and Family Therapist Trainee, Palo Alto University, Sexual and Gender Identities Clinic (SGIC). Supervised by a Licensed Psychologist, License #36631.</p>
+  <p class="hero__lead">I recently managed intake programs at a dual-diagnosis residential program in San Francisco. I rebuilt systems to support the job, including the referral pipeline, the utilization reporting, and program templates. Bed utilization went from averaging 62% to 78%+ while I had it. Before that, seven years of project management across media, tech and events.</p>
 </header>
 
 <section class="section" id="results">
@@ -32,11 +42,11 @@ layout: default
     <div class="entry__when">Results</div>
     <div class="entry__body">
       <ul>
-        <li>Raised average bed utilization at PRC Baker Places from 62% to over 78% by digitizing intake and referral tracking.</li>
-        <li>Replaced a fax-based referral process across four houses, partner jails, and SF DPH. Placements got 25&ndash;50% faster and missed referrals dropped to near zero.</li>
-        <li>Wrote a five-tier escalation protocol for a festival harm-reduction program serving 200&ndash;800 people, and trained the volunteers who run it.</li>
-        <li>Found senior-labor utilization running 10&ndash;15% over target at Edelman DxI. My staffing recommendations returned it to target, and margin grew 10% year over year.</li>
-        <li>Built an approval pipeline between Wegmans and Jump450 that cut asset time-to-market from 2&ndash;3 weeks to 3&ndash;4 days.</li>
+        <li>Raised average bed utilization at PRC Baker Places from about 62% to 78%+, against a contract that paid for up to 80%, and set the agency up for a higher cap the next year.</li>
+        <li>Built the digital referral process that moved four houses, partner jails and SF DPH off fax, published on the website and updated each round. Placements got 25&ndash;50% faster.</li>
+        <li>Designed the harm reduction program for BAAAHS events of 200&ndash;800 people and wrote its five-tier escalation protocol. Changed the plan to contract EMTs after a crisis was covered only by attending doctors.</li>
+        <li>Found senior-labor utilization running over target at Edelman DxI and brought the portfolio VP quarterly staffing recommendations. Utilization came back to target and portfolio margin rose 10% year over year.</li>
+        <li>Built an automated Slack, Zapier and Airtable approval pipeline between Wegmans and Jump450 that cut asset time-to-market from 2&ndash;3 weeks to 3&ndash;4 days.</li>
       </ul>
     </div>
   </article>
@@ -47,8 +57,9 @@ layout: default
   <article class="entry">
     <div class="entry__when">Sep 2026 &ndash; Present</div>
     <div class="entry__body">
-      <h3 class="entry__title">MFT Trainee</h3>
-      <p class="entry__org">Sexual and Gender Identities Clinic, Palo Alto University</p>
+      <h3 class="entry__title">Unlicensed Marriage and Family Therapist Trainee</h3>
+      <p class="entry__org">Palo Alto University, Sexual and Gender Identities Clinic (SGIC)</p>
+      <p class="entry__meta">Supervised by a Licensed Psychologist, License #36631.</p>
     </div>
   </article>
   <article class="entry">

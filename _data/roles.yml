@@ -1,15 +1,14 @@
-# Roles — jobs, gigs, residencies, freelance. FACTS ONLY.
-# Bullets / narrative live in bullets.yml, linked via role_id.
-# See ../schema/schema.md.
-# Ingest date: 2026-05-26. All entries status: draft.
-# Sources: Dylan Ward MH CV 26.docx, DylanW_CV_living.docx
-
-# ── Clinical / Behavioral Health ──────────────────────────────────────────────
+# Roles — jobs, gigs, residencies, freelance. FACTS ONLY. Bullets live in bullets.yml, linked via role_id.
+# Exported from the CV Database sheet (the live copy) on 2026-12-29 by export_yaml.py.
+# Edit the sheet, not this file.
 
 - id: role.pau-sgic-trainee
   title: "MFT Trainee"
   org: "Sexual and Gender Identities Clinic (SGIC), Palo Alto University"
-  aliases: ["Marriage and Family Therapist Trainee", "Unlicensed Marriage and Family Therapist Trainee", "SGIC practicum"]
+  aliases:
+    - "Marriage and Family Therapist Trainee"
+    - "Unlicensed Marriage and Family Therapist Trainee"
+    - "SGIC practicum"
   url: "https://paloaltou.edu/sexual-and-gender-identities-clinic"
   location: "Mountain View, CA"
   type: practicum
@@ -18,7 +17,7 @@
   industry: [behavioral-health, academic]
   supervisors: ["Licensed Psychologist, CA #36631", "Licensed Psychologist, CA #32558"]
   tags: [intake-assessment, clinical-documentation, queer-competency]
-  audience: [clinical, academic, nonprofit]
+  audience: [health-ops, clinical, academic]
   visibility: public
   status: active
 - id: role.prc-baker-intake
@@ -27,25 +26,25 @@
   url: "https://www.prcsf.org"
   location: "San Francisco, CA"
   type: full-time
-  start: 2024-01
-  end: 2025-11
+  start: 2024-02
+  end: 2025-09
   industry: [behavioral-health, nonprofit]
   tags: [intake-assessment, case-management, group-facilitation, clinical-documentation, dual-diagnosis, harm-reduction, process-improvement, data-analysis, stakeholder-management]
-  audience: [clinical, nonprofit, academic]
+  audience: [health-ops, clinical, academic]
   visibility: public
   status: active
 - id: role.baaahs-harm-reduction
   title: "Harm Reduction Program Lead"
   org: "BAAAHS and related events"
-  url: "https://baaahs.org"
   aliases: ["Harm Reduction Volunteer", "Harm Reduction Program Lead / Advisor", "BAAAHS Harm Reduction"]
+  url: "https://baaahs.org"
   location: "San Francisco, CA / festival sites"
   type: volunteer
   start: 2023-01
-  end: 2026-05   # Dyl 2026-10-08: May 2026 is correct "until I take on more". Was `present`. Résumés swept 2026-10-08 (master, alt, Anthropic, PAU, Headway; AI Trainer already had it).
+  end: 2026-07
   industry: [nonprofit, arts, public-health]
   tags: [harm-reduction, outreach, psychoeducation, crisis-response, queer-competency, event-production, substance-use, peer-support]
-  audience: [clinical, nonprofit, art-grant]
+  audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
 - id: role.lifelong-outreach
@@ -58,11 +57,9 @@
   end: 2012-01
   industry: [nonprofit, public-health]
   tags: [harm-reduction, outreach, peer-support, case-management, queer-competency, substance-use]
-  audience: [clinical, nonprofit]
+  audience: [health-ops, clinical]
   visibility: public
   status: active
-# ── Arts / Production ─────────────────────────────────────────────────────────
-
 - id: role.sleep-nod-producer
   title: "Arts Producer & Grant Administrator"
   org: "Self-Employed (Sleep Nod)"
@@ -78,7 +75,7 @@
     - label: "SeattleDances — coverage of the work"
       url: "https://seattledances.com/tag/dylan-ward/"
   tags: [arts-administration, grant-administration, event-production, video-direction, documentary, performance]
-  audience: [art-grant, creative, residency, nonprofit]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
 - id: role.evia-producer
@@ -88,10 +85,10 @@
   location: "Seattle, WA"
   type: full-time
   start: 2016-07
-  end: 2018-12
+  end: 2019-11
   industry: [events, media]
   tags: [event-production, video-direction, documentary, leadership, project-management]
-  audience: [creative, nonprofit, exec]
+  audience: [pm, arts-production, arts-admin]
   visibility: public
   status: active
 - id: role.easy-street-producer
@@ -104,11 +101,9 @@
   end: 2018-08
   industry: [arts, hospitality, music]
   tags: [event-production, community, arts-administration, performance]
-  audience: [art-grant, creative]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
-# ── Business / Project Management ─────────────────────────────────────────────
-
 - id: role.future-colossal-cpm
   title: "Creative Project Manager"
   org: "Future Colossal"
@@ -124,7 +119,7 @@
     - label: "CBS New York — the installation"
       url: "https://www.cbsnews.com/newyork/news/arctic-experience-transports-new-yorkers-into-alaskan-wilds/"
   tags: [project-management, event-production, immersive, stakeholder-management, budget-management]
-  audience: [creative, exec, tech]
+  audience: [pm, arts-production]
   visibility: public
   status: active
 - id: role.edelman-spm
@@ -137,7 +132,7 @@
   end: 2022-12
   industry: [advertising, communications]
   tags: [project-management, stakeholder-management, budget-management, data-analysis, leadership]
-  audience: [exec, tech, leadership]
+  audience: [pm]
   visibility: public
   status: active
 - id: role.ab-scrum
@@ -152,8 +147,8 @@
   artifacts:
     - label: "AB InBev — the Beyond Beer portfolio"
       url: "https://www.ab-inbev.com/news-media/news-stories/inside-look-at-ab-in-bevs-beyond-beer-portfolio"
-  tags: [agile, scrum, project-management, leadership, process-improvement]
-  audience: [tech, exec]
+  tags: [agile, project-management, leadership, process-improvement]
+  audience: [pm]
   visibility: public
   status: active
 - id: role.jump450-spm
@@ -171,13 +166,13 @@
     - label: "MediaPost — Omnicom Media Group buys Jump 450"
       url: "https://www.mediapost.com/publications/article/367554/omnicom-media-group-buys-jump-450-media.html"
   tags: [project-management, process-improvement, data-analysis, agile, budget-management]
-  audience: [tech, exec]
+  audience: [pm]
   visibility: public
   status: active
 - id: role.cafe-suspiro-biz-dev
   title: "Business Development Consultant"
-  aliases: ["Business Analyst & Barista"]
   org: "Cafe Suspiro"
+  aliases: ["Business Analyst & Barista"]
   url: "https://cafesuspiro.com"
   location: "San Francisco, CA"
   type: contract
@@ -188,11 +183,9 @@
     - label: "Daily Coffee News — Café Suspiro profile"
       url: "https://dailycoffeenews.com/2022/12/13/cafe-suspiro-strikes-a-familiar-chord-in-san-francisco-with-coffee-records-and-books/"
   tags: [data-analysis, budget-management, process-improvement]
-  audience: [exec, nonprofit]
+  audience: [pm]
   visibility: public
   status: active
-# ── Volunteer ─────────────────────────────────────────────────────────────────
-
 - id: role.baaahs-food-director
   title: "Food Program Director and Event Lead"
   org: "BAAAHS"
@@ -203,7 +196,7 @@
   end: 2023-12
   industry: [arts, nonprofit, events]
   tags: [event-production, community, mutual-aid, arts-administration]
-  audience: [art-grant, nonprofit, creative]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
 - id: role.crfw-consultant
@@ -216,12 +209,13 @@
   end: 2020-01
   industry: [arts, nonprofit]
   tags: [arts-administration, grant-administration, community]
-  audience: [art-grant, nonprofit]
+  audience: [arts-admin]
   visibility: public
   status: active
 - id: role.base-arts-coordinator
   title: "Volunteer Event and Workshop Coordinator"
   org: "BASE Art Space"
+  aliases: ["Event Coordinator"]
   url: "https://thisisbase.org"
   location: "Seattle, WA"
   type: volunteer
@@ -231,13 +225,15 @@
   artifacts:
     - label: "SeattleDances — Base opens in Georgetown (first resident artist)"
       url: "https://seattledances.com/2016/08/base-new-dance-space-arrives-in-georgetown/"
-  tags: [event-production, community, arts-administration, organizing]
-  audience: [art-grant, nonprofit, residency]
+  tags: [event-production, community, arts-administration]
+  audience: [arts-admin]
   visibility: public
   status: active
+
 - id: role.velocity-production
   title: "Event & A/V Production, Donor Relations"
   org: "Velocity Dance Center"
+  aliases: ["Production Specialist"]
   url: "https://velocitydancecenter.org"
   location: "Seattle, WA"
   type: volunteer
@@ -245,9 +241,10 @@
   end: 2017-01
   industry: [arts, nonprofit, dance]
   tags: [event-production, documentary, video-direction, arts-administration, community]
-  audience: [art-grant, nonprofit, residency]
+  audience: [arts-admin]
   visibility: public
   status: active
+
 - id: role.crfw-archive-lead
   title: "Project Lead & Digital Archivist"
   org: "CRFW Archive"
@@ -259,6 +256,28 @@
   end: present
   industry: [arts, nonprofit, archives, technology]
   tags: [digital-preservation, trust-and-safety, infrastructure, agent-direction, arts-administration, stakeholder-management, project-management, programming]
-  audience: [tech, product, clinical, art-grant, creative, bio, about-page, nonprofit]
+  audience: [trust-safety, health-ops, clinical, pm, arts-production, arts-admin, bio, about-page]
   visibility: public
   status: active
+- id: role.sweet-pea-assistant-teacher
+  title: "Assistant Preschool Teacher"
+  org: "Sweet Pea Cottage Preschool for the Arts"
+  location: "Seattle, WA"
+  start: 2015-04
+  end: 2016-04
+  industry: [arts]
+  tags: []
+  audience: [health-ops, clinical, arts-admin]
+  visibility: public
+  status: active
+- id: role.ten-degrees-events
+  title: ""
+  org: "Ten Degrees Space"
+  location: ""
+  start: "2015"
+  end: "2017"
+  industry: [events, hospitality]
+  tags: [event-production, hospitality]
+  audience: [arts-production]
+  visibility: public
+  status: draft

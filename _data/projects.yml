@@ -1,10 +1,6 @@
 # Projects — self-directed work, art, side projects.
-# Bullets for projects live in bullets.yml with `project_id` instead of `role_id`.
-# All entries status: draft. Ingest date: 2026-05-26.
-# Sources: D_Ward_Arts Resume.docx, D_Ward_Arts Resume_online.docx,
-#          Dylan Ward's Key Projects.pptx, SleepNod_Catalog_of_Works.xlsx
-
-# ── Dance / Choreography ──────────────────────────────────────────────────────
+# Exported from the CV Database sheet (the live copy) on 2026-12-29 by export_yaml.py.
+# Edit the sheet, not this file.
 
 - id: project.artpg-2022
   title: "ArtPG"
@@ -14,15 +10,16 @@
   collaborators: []
   role: "Choreographer + Sound Design"
   description: >
-    Original choreography and sound design for stage. Presented at GreenSpace,
-    New York City.
+    Original choreography and sound design for stage. Presented at GreenSpace, New York
+    City.
   artifacts:
     - label: "Watch (10:23)"
       url: "https://vimeo.com/697981021"
   tags: [choreography, sound-design, performance, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.no-haiku-2020
   title: "No Haiku"
   type: art
@@ -33,9 +30,10 @@
   description: >
     Dance-for-film produced with Anima Productions, New York City.
   tags: [choreography, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.no-one-2018
   title: "No One Will Ever Love You More Than You Are Capable of Handling"
   type: art
@@ -49,7 +47,7 @@
     - label: "Petra Zanki"
       url: "http://www.petrazanki.com/"
   tags: [performance, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
 - id: project.lesser-evils-2017
@@ -60,8 +58,8 @@
   collaborators: []
   role: "Director + Producer"
   description: >
-    Dance for stage, directed and produced as part of the inaugural production
-    residency at Base Arts Space, Seattle.
+    Dance for stage, directed and produced as part of the inaugural production residency
+    at Base Arts Space, Seattle.
   artifacts:
     - label: "Watch the full work (51 min)"
       url: "https://vimeo.com/202340237"
@@ -70,7 +68,7 @@
     - label: "SeattleDances — Out of Nowhere (2017)"
       url: "https://seattledances.com/2017/12/out-of-nowhere/"
   tags: [choreography, performance, event-production]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, 0-to-1]
   status: active
 - id: project.chimera-2016
@@ -89,9 +87,10 @@
     - label: "Men in Dance festival"
       url: "https://menindance.org/"
   tags: [choreography, sound-design, performance, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.sophia-2016
   title: "Sophia"
   type: art
@@ -108,9 +107,10 @@
     - label: "SeattleDances — NW New Works highlights"
       url: "https://seattledances.com/2016/06/nwnw-highlights-weekend-one/"
   tags: [choreography, sound-design, performance, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.dogged-2016
   title: "Dogged"
   type: art
@@ -124,7 +124,7 @@
     - label: "Seattle Channel Art Zone — rehearsal segment"
       url: "https://www.seattlechannel.org/ArtZone/segments?videoid=x53858"
   tags: [choreography, performance, queer]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
 - id: project.hard-hearts-2015
@@ -143,9 +143,10 @@
     - label: "Men in Dance festival"
       url: "https://menindance.org/"
   tags: [choreography, sound-design, performance, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.eat-the-heart-2015
   title: "Eat the Heart (Waltzes for People Who Sometimes Do Bad Things)"
   type: art
@@ -154,17 +155,18 @@
   collaborators: []
   role: "Choreographer + Sound Design"
   description: >
-    Choreography and original sound design. Presented at the Bridge Project,
-    University of Washington + Velocity Dance Center residency, Seattle.
+    Choreography and original sound design. Presented at the Bridge Project, University
+    of Washington + Velocity Dance Center residency, Seattle.
   artifacts:
     - label: "Watch (15:48)"
       url: "https://vimeo.com/1149091504"
     - label: "BroadwayWorld — Bridge Project 2015 (first UW Dance residency)"
       url: "https://www.broadwayworld.com/bwwdance/article/Velocitys-BRIDGE-PROJECT-2015-to-Kick-Off-Jan-30-20150112"
   tags: [choreography, sound-design, performance, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.simply-put-2015
   title: "Simply Put"
   type: art
@@ -173,20 +175,18 @@
   collaborators: ["Northwest Dance Project", "Whim W'Him"]
   role: "Director + Producer"
   description: >
-    Director and producer of a dance-film residency at Velocity Dance Center,
-    sponsored by the Glenn Kawasaki Foundation. Featuring talent from Portland's
-    Northwest Dance Project and Seattle's Whim W'Him. Premiered at the Dance
-    Waves Festival, Nicosia, Cyprus, 2015.
+    Director and producer of a dance-film residency at Velocity Dance Center, sponsored
+    by the Glenn Kawasaki Foundation. Featuring talent from Portland's Northwest Dance
+    Project and Seattle's Whim W'Him. Premiered at the Dance Waves Festival, Nicosia,
+    Cyprus, 2015.
   artifacts:
     - label: "Film"
-      url: ""
     - label: "Northwest Dance Project"
       url: "https://www.nwdanceproject.org"
   tags: [choreography, documentary, time-based-media, event-production]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, 0-to-1]
   status: active
-# ── Sound Design ──────────────────────────────────────────────────────────────
 
 - id: project.worth-my-salt-2014
   title: "Worth My Salt"
@@ -196,10 +196,10 @@
   collaborators: ["Jody Kuehner (Cherdonna)"]
   role: "Sound Designer"
   description: >
-    Original sound score for Cherdonna's first solo work. Layered Swan Lake,
-    noise recorded from distant stars, and 1990s television and film into a
-    pastiche-driven show about self-worth. Sold out every night at Velocity Dance
-    Center, Seattle; subsequently presented in Portland and New York.
+    Original sound score for Cherdonna's first solo work. Layered Swan Lake, noise
+    recorded from distant stars, and 1990s television and film into a pastiche-driven
+    show about self-worth. Sold out every night at Velocity Dance Center, Seattle;
+    subsequently presented in Portland and New York.
   artifacts:
     - label: "Velocity Dance Center — Made in Seattle archive"
       url: "https://archive.velocitydancecenter.org/program/made-in-seattle/"
@@ -208,29 +208,28 @@
     - label: "Seattle Met — interview with Jody Kuehner"
       url: "https://www.seattlemet.com/arts-and-culture/2014/10/a-fiendish-conversation-with-jody-kuehner-cherdonna-shinatra-october-2014"
   tags: [sound-design, time-based-media, performance]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.disagreeable-tale-2014
   title: "A Disagreeable Tale of Duplicity"
   type: art
-  start: 2014-01
-  end: 2014-12
+  start: 2016-06
+  end: 2016-06
   collaborators: ["Olivier Wevers", "Whim W'Him"]
   role: "Sound Designer"
   description: >
     Sound score based heavily on Prokofiev's Romeo et Juliette for Whim W'Him,
-    premiering at the Intiman Theater, Seattle. Special mention from Michael Upchurch
-    in The Seattle Times.
+    premiering June 3, 2016 at the Cornish Playhouse, Seattle Center, on the OUT-spoken
+    program. Special mention from Michael Upchurch in The Seattle Times.
   artifacts:
     - label: "Whim W'Him"
       url: "https://www.whimwhim.org"
   tags: [sound-design, time-based-media, performance]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
-# ── Video Direction ───────────────────────────────────────────────────────────
-
 - id: project.cold-light-day-2014
   title: "Cold Light Day"
   type: art
@@ -239,18 +238,19 @@
   collaborators: ["Dayna Hanson", "Jim Kent", "Vinny Smith"]
   role: "Sound Designer + Performer"
   description: >
-    Short dance film set in the Key Peninsula, Washington. Performed and
-    contributed sound design. Screened at the Radar Dance Film Series (Vancouver,
-    BC) and Local Sightings Festival (Seattle).
+    Short dance film set in the Key Peninsula, Washington. Performed and contributed
+    sound design. Screened at the Radar Dance Film Series (Vancouver, BC) and Local
+    Sightings Festival (Seattle).
   artifacts:
     - label: "Dayna Hanson — credits"
       url: "https://www.daynahanson.com/filmtv/coldlightday"
     - label: "Watch the film"
       url: "https://vimeo.com/103555193"
   tags: [sound-design, documentary, time-based-media, performance]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, place]
   status: active
+
 - id: project.clear-and-sweet-2016
   title: "Clear and Sweet"
   type: art
@@ -259,10 +259,9 @@
   collaborators: ["zoe|juniper"]
   role: "Video Director"
   description: >
-    Multi-camera performance document for zoe|juniper, shot at On the Boards,
-    Seattle. Produced in single and split-screen format to suggest the experience
-    of watching the work in the round. Subsequently presented in New York, New
-    Orleans, and Nashville.
+    Multi-camera performance document for zoe|juniper, shot at On the Boards, Seattle.
+    Produced in single and split-screen format to suggest the experience of watching the
+    work in the round. Subsequently presented in New York, New Orleans, and Nashville.
   artifacts:
     - label: "The Stranger — review"
       url: "https://www.thestranger.com/dance/2016/10/20/24630177/heaven-and-hell-clash-in-clear-and-sweet-at-on-the-boards"
@@ -271,9 +270,10 @@
     - label: "Watch the performance film"
       url: "https://vimeo.com/200286236"
   tags: [video-direction, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
+
 - id: project.bodies-of-water-2016
   title: "Bodies of Water"
   type: art
@@ -282,9 +282,8 @@
   collaborators: ["Alice Gosti"]
   role: "Video Director"
   description: >
-    Promotional video for Alice Gosti's site-specific work at Seattle Waterfront
-    Park, a free public event. Released on Facebook and Instagram with fast
-    turnaround.
+    Promotional video for Alice Gosti's site-specific work at Seattle Waterfront Park, a
+    free public event. Released on Facebook and Instagram with fast turnaround.
   artifacts:
     - label: "Alice Gosti"
       url: "http://www.gostia.com"
@@ -293,9 +292,10 @@
     - label: "SeattleDances — review"
       url: "https://seattledances.com/2016/08/bodiesofwaterbringsarttoall/"
   tags: [video-direction, documentary]
-  audience: [art-grant, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, place]
   status: active
+
 - id: project.tim-e-2017
   title: "The Institute of Memory (TIM)e"
   type: art
@@ -304,18 +304,19 @@
   collaborators: ["Lars Jan", "On the Boards TV"]
   role: "Video Director"
   description: >
-    Performance film for Lars Jan / Early Morning Opera at On the Boards, Seattle.
-    Shot in one take on opening night, capturing a set built entirely of fluorescent
+    Performance film for Lars Jan / Early Morning Opera at On the Boards, Seattle. Shot
+    in one take on opening night, capturing a set built entirely of fluorescent
     lighting. Available for rent or purchase at Ontheboards.tv.
   artifacts:
     - label: "OntheBoards.tv — watch the film"
       url: "https://www.ontheboards.tv/performances/institute-memory-time"
     - label: "Early Morning Opera — project page"
       url: "https://earlymorningopera.com/wp/projects/time/"
-  tags: [video-direction, documentary, time-based-media, installation]
-  audience: [art-grant, residency, creative]
+  tags: [video-direction, documentary, time-based-media, immersive]
+  audience: [arts-production, arts-admin]
   themes: [craft, memory, design]
   status: active
+
 - id: project.material-deviation-2018
   title: "Material Deviance in Contemporary American Culture"
   type: art
@@ -325,9 +326,9 @@
   role: "Video Director"
   description: >
     Cinematic performance document for Alice Gosti's dance theater work at On the
-    Boards, Seattle. Directed a team of four on opening night; edited into a
-    performance film and promotional piece that enabled Alice to tour the work
-    to Cambridge, New York City, and the University of North Carolina.
+    Boards, Seattle. Directed a team of four on opening night; edited into a performance
+    film and promotional piece that enabled Alice to tour the work to Cambridge, New
+    York City, and the University of North Carolina.
   artifacts:
     - label: "Alice Gosti — work page"
       url: "http://www.gostia.com/mdicac/"
@@ -336,10 +337,9 @@
     - label: "Watch the performance film"
       url: "https://vimeo.com/283162811"
   tags: [video-direction, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
-# ── Immersive / Event ─────────────────────────────────────────────────────────
 
 - id: project.arctic-refuge-2019
   title: "The Arctic Refuge Experience: Step In, Step Up"
@@ -350,9 +350,9 @@
   role: "Project Manager + Sound Design"
   description: >
     Immersive experience incorporating mirror effects, projection, Kinect sensor
-    integration, 14-channel sound, custom scent, and integrated wind and fog effects.
-    Led participants through four seasons in the Arctic Refuge. Toured New York,
-    San Francisco, and Washington DC. Covered by ABC and CBS News.
+    integration, 16-channel sound, custom scent, and integrated wind and fog effects.
+    Led participants through four seasons in the Arctic Refuge. Toured New York, San
+    Francisco, and Washington DC. Covered by ABC and CBS News.
   artifacts:
     - label: "Future Colossal — project page"
       url: "https://www.futurecolossal.com/arcticrefuge"
@@ -366,8 +366,8 @@
       url: "https://dcist.com/story/19/11/05/this-immersive-pop-up-exhibit-places-you-inside-the-arctic-refuge/"
     - label: "No Proscenium"
       url: "https://www.noproscenium.com/dc-sf-the-arctic-refuge-experience/"
-  tags: [immersive, installation, sound-design, event-production, project-management]
-  audience: [art-grant, creative, exec]
+  tags: [immersive, sound-design, event-production, project-management]
+  audience: [pm, arts-production, arts-admin]
   themes: [0-to-1, craft, design, place]
   status: active
 - id: project.megatrends-2019
@@ -378,41 +378,41 @@
   collaborators: ["Future Colossal", "Ernst and Young"]
   role: "Event Producer"
   description: >
-    Interactive installation for EY's Innovation Realized conference in Boston.
-    Used SICK lidar sensors and Unity game engine to create a graphic environment
-    responding to passersby. Thousands of engagements; later inquired about for
-    permanent installation at EY's NYC offices.
+    Interactive installation for EY's Innovation Realized conference in Boston. Used
+    SICK lidar sensors and Unity game engine to create a graphic environment responding
+    to passersby. Thousands of engagements; later inquired about for permanent
+    installation at EY's NYC offices.
   artifacts:
     - label: "Future Colossal — EY Innovation Realized 2019"
       url: "https://www.futurecolossal.com/ey2019"
-  tags: [immersive, installation, event-production, project-management]
-  audience: [creative, exec]
+  tags: [immersive, event-production, project-management]
+  audience: [pm, arts-production]
   themes: [0-to-1, craft, design]
   status: active
+
 - id: project.windows-111-2019
   title: "Windows 1.11"
   type: art
   start: 2019-01
   end: 2019-12
-  collaborators: ["Future Colossal", "Wasserman", "Netflix", "Microsoft"]
+  collaborators: ["Future Colossal", Wasserman, Netflix, Microsoft]
   role: "Project Manager"
   description: >
     Promotional video game based on Microsoft's 1985 Windows 1 OS, cross-promoting
     Netflix's Stranger Things Season 3. Emulates a computer "infected" by the Upside
     Down. Managed QA testing, user testing with fans, and stakeholder feedback.
-    Delivered within Netflix and Microsoft brand guidelines. 54,000+ unique users
-    to date.
+    Delivered within Netflix and Microsoft brand guidelines. 54,000+ unique users to
+    date.
   artifacts:
     - label: "Future Colossal — project page"
       url: "https://www.futurecolossal.com/microsoft-windows-111"
     - label: "GeekWire — Microsoft x Netflix"
       url: "https://www.geekwire.com/2019/microsoft-partners-netflix-celebrate-new-stranger-things-season-windows-1-11-app/"
   tags: [project-management, stakeholder-management, event-production, immersive]
-  audience: [tech, creative, exec]
+  audience: [pm, arts-production]
   themes: [0-to-1, craft]
   metrics: [users]
   status: active
-# ── Writing / Publishing ──────────────────────────────────────────────────────
 
 - id: project.still-becoming
   title: "Still Becoming (novel-in-progress)"
@@ -422,12 +422,12 @@
   collaborators: []
   role: "Writer"
   description: >
-    Serialized science-fiction novel centered on the Tougen / Adam / Sebastien
-    story arc, ~400k words, published on Substack as Sleep Nod. Chapters 1–7 plus
-    additional episodes.
+    Serialized science-fiction novel centered on the Tougen / Adam / Sebastien story
+    arc, ~400k words, published on Substack as Sleep Nod. Chapters 1–7 plus additional
+    episodes.
   url: "https://sleepnod.substack.com"
   tags: [writing, time-based-media]
-  audience: [bio, creative, art-grant]
+  audience: [arts-production, arts-admin, bio]
   themes: [curiosity, memory, language, reinvention]
   status: active
 - id: project.desert-mode
@@ -438,39 +438,35 @@
   collaborators: []
   role: "Writer"
   description: >
-    Multi-part grief and process essay arc published on Substack as Sleep Nod.
-    Explores loss, resilience, and reinvention.
+    Multi-part grief and process essay arc published on Substack as Sleep Nod. Explores
+    loss, resilience, and reinvention.
   url: "https://sleepnod.substack.com"
   tags: [writing]
-  audience: [bio, creative, art-grant]
+  audience: [arts-production, arts-admin, bio]
   themes: [resilience, memory, reinvention]
   status: active
+
 - id: project.cv-database
   title: "Curriculum Viatae — CV database"
   type: software
   start: 2026-05
   end: ongoing
+  collaborators: []
   role: "Designer and sole builder"
   description: >
-    A YAML database of every role, project and skill, tagged so a résumé can be assembled
-    for any audience. A schema, an ingest contract that turns documents and voice notes into
-    draft entries, and this site, which renders the database through the views above. I
-    specified, directed and verified the build with AI coding agents rather than writing the
-    code myself.
+    A YAML database of every role, project and skill, tagged so a résumé can be
+    assembled for any audience. A schema, an ingest contract that turns documents and
+    voice notes into draft entries, and this site, which renders the database through
+    the views above. I specified, directed and verified the build with AI coding agents
+    rather than writing the code myself.
   url: "https://dylanward.work"
   artifacts:
     - label: "Live CV site"
       url: "https://dylanward.work"
   tags: [ai-tooling, automation, data-analysis, process-improvement, programming]
-  audience: [tech, product, general]
+  audience: [trust-safety, pm, general]
   themes: [0-to-1, tinkering, curiosity, craft]
   status: active
-# ── Added 2026-09-02 ──────────────────────────────────────────────────────────
-# Sourced from the Sleep Nod vault (~/_sleep-nod/sleep-nod/Works.md), which held
-# a decade of work the CV database had never captured. Every Vimeo id below was
-# checked public via Vimeo's oEmbed endpoint before it was written here.
-# ── Video direction for other artists ─────────────────────────────────────────
-
 - id: project.rehearsal-13-problems-2016
   title: "A Rehearsal for 13 Problems"
   type: art
@@ -479,16 +475,15 @@
   collaborators: ["Dayna Hanson"]
   role: "Video Director"
   description: >
-    Rehearsal capture for Dayna Hanson. Shot and cut as a working document of
-    the piece in progress rather than a performance record.
+    Rehearsal capture for Dayna Hanson. Shot and cut as a working document of the piece
+    in progress rather than a performance record.
   artifacts:
     - label: "Watch (5:20)"
       url: "https://vimeo.com/1149096106"
   tags: [video-direction, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft]
   status: active
-
 - id: project.great-hunger-2017
   title: "A Great Hunger"
   type: art
@@ -497,15 +492,15 @@
   collaborators: ["Jessica Jobaris", "General Magic", "On the Boards"]
   role: "Director of Photography"
   description: >
-    Director of photography on the film version of Jessica Jobaris / General
-    Magic's performance work at On the Boards, Seattle.
+    Director of photography on the film version of Jessica Jobaris / General Magic's
+    performance work at On the Boards, Seattle.
   artifacts:
     - label: "Watch the film (6:16)"
       url: "https://vimeo.com/227174434"
     - label: "City Arts — review of the stage work"
       url: "https://www.cityartsmagazine.com/still-hungry/"
   tags: [video-direction, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft]
   status: active
 
@@ -517,18 +512,17 @@
   collaborators: ["Joshua L. Peugh", "Dark Circles Contemporary Dance"]
   role: "Video Director + Editor"
   description: >
-    Video direction and edit for Joshua L. Peugh's choreography with Dark
-    Circles Contemporary Dance, Dallas.
+    Video direction and edit for Joshua L. Peugh's choreography with Dark Circles
+    Contemporary Dance, Dallas.
   artifacts:
     - label: "Watch (3:13)"
       url: "https://vimeo.com/139273989"
     - label: "Dark Circles Contemporary Dance"
       url: "https://www.darkcirclescontemporarydance.com/"
   tags: [video-direction, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft]
   status: active
-# ── Authored stage work ───────────────────────────────────────────────────────
 
 - id: project.melody-nelson-2015
   title: "MELODY NELSON"
@@ -546,7 +540,7 @@
     - label: "BroadwayWorld — Next Fest NW commission"
       url: "https://www.broadwayworld.com/bwwdance/article/Velocitys-BRIDGE-PROJECT-2015-to-Kick-Off-Jan-30-20150112"
   tags: [choreography, sound-design, performance, time-based-media, event-production]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, 0-to-1]
   status: active
 - id: project.work-magic-thinking-2015
@@ -557,18 +551,17 @@
   collaborators: ["Jim Kent", "Alex Pham", "Devin McDermott", "Evan Anderson"]
   role: "Producer + Choreographer"
   description: >
-    Evening-length work at Velocity Dance Center, Seattle, built in collaboration
-    with its performers. Lighting design by Evan Anderson.
+    Evening-length work at Velocity Dance Center, Seattle, built in collaboration with
+    its performers. Lighting design by Evan Anderson.
   artifacts:
     - label: "Watch the full work (35 min)"
       url: "https://vimeo.com/157255132"
     - label: "SeattleDances — review"
       url: "https://seattledances.com/2015/12/work-pays-off-for-ward-and-lusk/"
   tags: [choreography, performance, time-based-media, event-production]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, 0-to-1]
   status: active
-# ── Reel ──────────────────────────────────────────────────────────────────────
 
 - id: project.sleep-nod-reel-2018
   title: "Sleep Nod Video Reel"
@@ -578,16 +571,15 @@
   collaborators: []
   role: "Director + Editor"
   description: >
-    Eighty-five seconds cut from a decade of performance films, dance for camera,
-    and commissioned video. The fastest way to see the range of the work.
+    Eighty-five seconds cut from a decade of performance films, dance for camera, and
+    commissioned video. The fastest way to see the range of the work.
   artifacts:
     - label: "Watch the reel (1:25)"
       url: "https://vimeo.com/282444722"
   tags: [video-direction, documentary, time-based-media]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft]
   status: active
-# ── Music ─────────────────────────────────────────────────────────────────────
 
 - id: project.responsibilities-2025
   title: "Responsibilities"
@@ -602,7 +594,7 @@
     - label: "Listen on Spotify"
       url: "https://open.spotify.com/album/7llkoKa8HcqWqZKqzeNyqG"
   tags: [sound-design, time-based-media]
-  audience: [art-grant, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
 
@@ -621,7 +613,7 @@
     - label: "Apple Music"
       url: "https://music.apple.com/us/album/whyers/1618853132"
   tags: [sound-design, time-based-media]
-  audience: [art-grant, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
 
@@ -633,15 +625,15 @@
   collaborators: []
   role: "Writer + Producer"
   description: >
-    EP released under Dylan Ward. Two singles followed the same year, "Cat Magic"
-    and "I Am A Very Sexy And Forlorn Robot Person," released as Sleep Nod.
+    EP released under Dylan Ward. Two singles followed the same year, "Cat Magic" and "I
+    Am A Very Sexy And Forlorn Robot Person," released as Sleep Nod.
   artifacts:
     - label: "Listen on Spotify"
       url: "https://open.spotify.com/album/4Ox2fUaE3sjX6b1bAd4QTy"
     - label: "Apple Music"
       url: "https://music.apple.com/us/album/talking-to-myself-ep/1627394760"
   tags: [sound-design, time-based-media]
-  audience: [art-grant, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
 
@@ -658,12 +650,12 @@
     - label: "BroadwayWorld — UW Drama production"
       url: "https://www.broadwayworld.com/seattle/article/UW-Drama-to-Stage-Trippy-Physical-Take-on-AS-YOU-LIKE-IT-20170202"
   tags: [video-direction, documentary, time-based-media, performance]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft]
   status: active
 
 - id: project.fuzzy-math-2017
-  title: "Identify \u2014 Fuzzy Math"
+  title: "Identify — Fuzzy Math"
   type: art
   start: 2017-01
   end: 2017-12
@@ -675,55 +667,77 @@
     - label: "Watch (5:43)"
       url: "https://vimeo.com/199385586"
   tags: [video-direction, time-based-media, sound-design]
-  audience: [art-grant, creative]
+  audience: [arts-production, arts-admin]
   themes: [craft, design]
   status: active
-
-# ── Added 2026-10-22 (site register pass) ─────────────────────────────────────
-# The two public tools from reference_public_tools, so the site carries proof of
-# work the résumé can point at. Descriptions drafted by Claude from each README;
-# Dyl said "go all" 2026-10-22. No adoption claims (nobody has counted users).
 
 - id: project.pid5-scorer
   title: "PID-5 Adult scorer"
   type: software
   start: 2026-01
   end: ongoing
+  collaborators: []
   role: "Designer and sole builder"
   description: >
-    A free web page that administers the 220-item PID-5 (Adult) and scores it the way the
-    APA manual does: 25 facets, 5 domains, reverse-coded items, proration for missing
-    answers. One file, works offline, stores nothing. Not a diagnosis; results are for a
-    qualified professional to interpret.
-  url: ""  # the link is the "Use it" artifact below; a url here would also render a "Read it" pill
+    A free web page that administers the 220-item PID-5 (Adult) and scores it the way
+    the APA manual does: 25 facets, 5 domains, reverse-coded items, proration for
+    missing answers. One file, works offline, stores nothing. Not a diagnosis; results
+    are for a qualified professional to interpret.
   artifacts:
     - label: "Use it"
       url: "https://dylwar27.github.io/pid5-adult-scorer/"
     - label: "Source"
       url: "https://github.com/dylwar27/pid5-adult-scorer"
   tags: [ai-tooling, programming, intake-assessment, psychoeducation]
-  audience: [clinical, tech, general]
+  audience: [trust-safety, clinical, pm, general]
   themes: [tinkering, craft]
   status: active
-
 - id: project.influence-genogram
   title: "Influence genogram"
   type: software
   start: 2026-01
   end: ongoing
+  collaborators: []
   role: "Designer and sole builder"
   description: >
-    A free tool for mapping how people, institutions and cultural forces shaped a worldview
-    over time. Built for a class assignment. Keyboard and screen-reader support throughout,
-    a colour-blind-safe palette, and profiles that stay on your own device. Optional writing
-    features run on the user's own Anthropic API key.
-  url: ""  # the link is the "Use it" artifact below; a url here would also render a "Read it" pill
+    A free tool for mapping how people, institutions and cultural forces shaped a
+    worldview over time. Built for a class assignment. Keyboard and screen-reader
+    support throughout, a colour-blind-safe palette, and profiles that stay on your own
+    device. Optional writing features run on the user's own Anthropic API key.
   artifacts:
     - label: "Use it"
       url: "https://dylwar27.github.io/genogram/"
     - label: "Source"
       url: "https://github.com/dylwar27/genogram"
   tags: [ai-tooling, programming, psychoeducation]
-  audience: [clinical, academic, tech, general]
+  audience: [trust-safety, clinical, pm, academic, general]
   themes: [tinkering, craft, curiosity]
   status: active
+- id: project.aimless-young-man-2015
+  title: "Aimless Young Man"
+  type: art
+  start: 2015-06
+  end: 2015-07
+  collaborators: ["Joshua L. Peugh", "Dark Circles Contemporary Dance"]
+  role: "Producer"
+  description: >
+    Produced all aspects of three promotional videos for an upcoming DCCD tour (Aimless
+    Young Man, Slump, It's A Boy!).
+  tags: []
+  audience: []
+  themes: []
+  status: draft
+- id: project.slump-2015
+  title: "Slump"
+  type: art
+  start: 2015-06
+  end: 2015-07
+  collaborators: ["Joshua L. Peugh", "Dark Circles Contemporary Dance"]
+  role: "Producer"
+  description: >
+    Produced all aspects of three promotional videos for an upcoming DCCD tour (Aimless
+    Young Man, Slump, It's A Boy!).
+  tags: []
+  audience: []
+  themes: []
+  status: draft

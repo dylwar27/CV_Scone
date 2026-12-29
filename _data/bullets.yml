@@ -1,1880 +1,731 @@
-# Bullets — atomic accomplishment statements.
-# Each bullet stands alone, has an ID, tags, and links to ONE parent.
-# All entries status: draft. Ingest date: 2026-05-26.
-# Sources: Dylan Ward MH CV 26.docx, DylanW_CV_living.docx, DW_PersonalStatementv2.docx
-
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.pau-sgic-trainee  (added 2026-10-07)
-# ═══════════════════════════════════════════════════════════════════════════════
+# Bullets — atomic accomplishment statements. Each links to ONE parent role (role_id).
+# Exported from the CV Database sheet (the live copy) on 2026-12-29 by export_yaml.py.
+# Edit the sheet, not this file.
 
 - id: bullet.sgic-intake-assessment
   role_id: role.pau-sgic-trainee
   text: >
-    Run intake assessments for new clients using the DASS-21 and OQ-45.
+    Run and shadow intake assessments for new clinic clients using the DASS-21 and
+    OQ-45.
   tags: [intake-assessment]
   skills: [skill.clinical-intake, skill.clinical-assessments]
   audience: [clinical, academic]
-  themes: [service]
   verified: true
   status: active
+
 - id: bullet.sgic-individual-therapy
   role_id: role.pau-sgic-trainee
   text: >
-    See individual clients for therapy, supervised by two licensed psychologists
-    (CA #36631, #32558).
+    See three individual therapy clients under weekly triadic and group supervision by
+    two licensed psychologists (CA #36631, #32558), and write the progress note for each
+    session.
   tags: [queer-competency]
   skills: [skill.act]
   audience: [clinical, academic]
-  themes: [service]
-  verified: true
-  status: active
-- id: bullet.sgic-progress-notes
-  role_id: role.pau-sgic-trainee
-  text: >
-    Write the progress note for each session.
-  tags: [clinical-documentation]
-  skills: [skill.clinical-documentation, skill.clinical-note-formats]
-  audience: [clinical, academic]
-  verified: true
-  status: active
-- id: bullet.sgic-act-training
-  role_id: role.pau-sgic-trainee
-  text: >
-    Train and practice in Acceptance and Commitment Therapy (ACT).
-  tags: []
-  skills: [skill.act]
-  audience: [clinical, academic]
-  themes: [curiosity]
   verified: true
   status: active
 
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.prc-baker-intake
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.prc-bed-utilization
+- id: bullet.prc-bed-utilization-v2
   role_id: role.prc-baker-intake
   text: >
-    Improved average bed utilization from ~62% to 78%+ (rolling 3 months) by
-    digitizing internal intake and referral processes.
-  tags: [intake-assessment, process-improvement, data-analysis]
-  skills: [skill.clinical-intake, skill.process-improvement, skill.clinical-documentation]
-  audience: [clinical, nonprofit, exec]
-  themes: [research-to-decision, scaling]
+    Raised average bed utilization from about 62% to 78%+, against a contract that paid
+    for up to 80%, and set the agency up for a higher cap the next year.
+  tags: [data-analysis, intake-assessment]
+  skills: [skill.process-improvement, skill.clinical-intake]
+  audience: [health-ops, clinical, pm]
   metrics: [utilization-rate]
   verified: true
   status: active
-- id: bullet.prc-records-research
-  role_id: role.prc-baker-intake
-  text: >
-    Completed AOA-07 intake assessments through multi-provider records research: Epic
-    first, then three to five outside providers per client by message, phone, and email,
-    rebuilding social histories from fragmentary records. Assessment turnaround fell from
-    about seven days to 24–72 hours.
-  tags: [health-it, intake-assessment, case-management, clinical-documentation, process-improvement]
-  skills: [skill.medical-records-research, skill.clinical-assessments, skill.clinical-intake, skill.epic-superuser]
-  audience: [clinical, nonprofit, academic]
-  themes: [research-to-decision, service]
-  metrics: ["3–5 outside providers reconciled per client", "assessment turnaround ~7 days → 24–72 hours"]
-  verified: true
-  status: archived  # superseded by bullet.prc-records-research-v2 (2026-10-22 site register pass)
-
-- id: bullet.prc-records-research-v2
-  role_id: role.prc-baker-intake
-  text: >
-    Completed AOA-07 intake assessments from records research: Epic first, then
-    three to five outside providers per client by message, phone and email.
-    Assessment turnaround fell from about seven days to 24–72 hours.
-  tags: [health-it, intake-assessment, case-management, clinical-documentation, process-improvement]
-  skills: [skill.medical-records-research, skill.clinical-assessments, skill.clinical-intake, skill.epic-superuser]
-  audience: [clinical, nonprofit, academic]
-  themes: [research-to-decision, service]
-  metrics: [3–5 outside providers reconciled per client, assessment turnaround ~7 days → 24–72 hours]
-  status: active
-
-- id: bullet.prc-digital-workflow
-  role_id: role.prc-baker-intake
-  text: >
-    Maintained and extended the agency's SQL referral database and built the digital
-    intake workflow around it: online forms, Teams routing, email, and website updates
-    across four houses, partner jails, and SF DPH. It replaced a fax-based manual process.
-  variants:
-    - audience: exec
-      text: >
-        Re-engineered a fax-based intake pipeline into a digital workflow on top of
-        an SQL database, cutting client placement time 25–50% and driving missed
-        referrals to near zero across four sites.
-    - audience: clinical
-      text: >
-        Digitized the intake-to-placement workflow across four residential houses,
-        jails, and SF DPH, shortening time-to-placement and ensuring no referral was
-        lost between the referring system and our level of care.
-  tags: [process-improvement, data-analysis, clinical-documentation, stakeholder-management]
-  skills: [skill.process-improvement, skill.data-analysis, skill.microsoft-365]
-  audience: [clinical, nonprofit, exec, tech]
-  themes: [0-to-1, research-to-decision, scaling]
-  metrics:
-    - "client placement 25–50% faster"
-    - "referral-receipt confirmation: a few business days → a few hours"
-    - "missed/dropped referrals: a few per month (fax) → near zero, locatable in minutes not days"
-  verified: true
-  status: archived  # superseded by bullet.prc-digital-workflow-v2 (2026-10-22 site register pass)
 
 - id: bullet.prc-digital-workflow-v2
   role_id: role.prc-baker-intake
   text: >
-    Built the digital intake workflow: online forms, Teams routing, email and
-    website updates across four houses, partner jails and SF DPH, on top of the
-    agency's referral database, which I extended to carry it. It replaced a fax
-    process.
-  tags: [process-improvement, data-analysis, clinical-documentation, stakeholder-management]
+    Built the digital referral process that moved four houses, partner jails and SF DPH
+    off fax, published on the website and updated each round. Placements got 25–50%
+    faster.
+  tags: [data-analysis, clinical-documentation]
   skills: [skill.process-improvement, skill.data-analysis, skill.microsoft-365]
-  audience: [clinical, nonprofit, exec, tech]
-  themes: [0-to-1, research-to-decision, scaling]
-  metrics: [client placement 25–50% faster, 'referral-receipt confirmation: a few business days → a few hours', 'missed/dropped referrals: a few per month (fax) → near zero, locatable in minutes not days']
+  audience: [health-ops, pm]
+  metrics:
+    - "client placement 25–50% faster"
+    - "referral-receipt confirmation: a few business days → a few hours"
+    - "missed/dropped referrals: a few per month (fax) → near zero, locatable in minutes not days"
+    - "13–14 page packet → consolidated form"
+    - "receipt confirmed < 24h"
   status: active
-
-- id: bullet.prc-epic-superuser
-  role_id: role.prc-baker-intake
-  text: >
-    Named by the program manager as the site's Epic resource: formally trained
-    three clinicians on documentation workflows and served as the standing
-    escalation point for Epic questions across the residential program.
-  tags: [health-it, clinical-documentation, mentorship, process-improvement]
-  skills: [skill.epic-superuser, skill.people-development, skill.clinical-documentation]
-  audience: [clinical, nonprofit, leadership]
-  themes: [people-development, craft]
-  metrics: ["3 clinicians formally trained"]
-  verified: true
-  status: active
-- id: bullet.prc-utilization-reporting
-  role_id: role.prc-baker-intake
-  text: >
-    Built the program's utilization reporting: same-day census from Epic, longitudinal
-    trends in Access and Excel, read by agency leadership and SF DPH.
-  tags: [health-it, data-analysis, process-improvement, stakeholder-management]
-  skills: [skill.epic-superuser, skill.data-analysis, skill.microsoft-365]
-  audience: [clinical, exec, leadership, nonprofit, civic]
-  themes: [research-to-decision]
-  verified: true
-  status: active
-- id: bullet.prc-capacity-forecast
-  role_id: role.prc-baker-intake
-  text: >
-    Rebuilt the bed census as a forecast instead of a daily count. Bucketed admitted
-    clients at 45, 90, and 120 days of stay, flagged stays past 90 as extensions that
-    would not free on the standard cycle, and joined the census on medical record number
-    to the clearance and authorization records so each referral showed what documentation
-    was still missing. Refreshed daily and read by the CEO, clinical leadership, and the
-    San Francisco Department of Public Health.
-  tags: [health-it, data-analysis, process-improvement, stakeholder-management, intake-assessment]
-  skills: [skill.data-analysis, skill.microsoft-365, skill.process-improvement, skill.clinical-data-translation]
-  audience: [clinical, exec, leadership, nonprofit, civic, tech]
-  themes: [research-to-decision, 0-to-1]
-  metrics: ["4 houses", "length-of-stay buckets at 45 / 90 / 120 days", "daily refresh"]
-  verified: true
-  status: archived  # superseded by bullet.prc-capacity-forecast-v2 (2026-10-22 register pass)
 
 - id: bullet.prc-capacity-forecast-v2
   role_id: role.prc-baker-intake
   text: >
-    Built the 90-day bed forecast SF DPH used to route clients and track treatment
-    wait times. Stays bucketed at 45, 90, and 120 days so extensions showed before
-    they blocked a bed. Each referral showed which clearances were still missing.
-    Refreshed daily.
-  tags: [health-it, data-analysis, process-improvement, stakeholder-management, intake-assessment]
+    Built the bed forecast, referral board and compliance roll-up as separate reports,
+    later combined into one that leadership carried to SF DPH each morning.
+  tags: [health-it, data-analysis, intake-assessment]
   skills: [skill.data-analysis, skill.microsoft-365, skill.process-improvement, skill.clinical-data-translation]
-  audience: [clinical, exec, leadership, nonprofit, civic, tech]
-  themes: [research-to-decision, 0-to-1]
-  metrics: ["4 houses", "length-of-stay buckets at 45 / 90 / 120 days", "daily refresh"]
+  audience: [health-ops, clinical, pm]
+  metrics:
+    - "4 houses"
+    - "length-of-stay buckets at 45 / 90 / 120 days"
+    - "daily refresh"
+    - "morning open-bed / stale-referral flags"
+    - "referral-to-admission ~6 weeks → ~3 weeks in some cases"
+    - "~1 week → days when a bed was open"
+    - "wait target < 1 month"
+    - "daily cadence"
+    - "checksum-verified"
   status: active
 
 - id: bullet.prc-billable-documentation
   role_id: role.prc-baker-intake
   text: >
-    Owned documentation compliance for intake. Turned Medi-Cal medical-necessity rules
-    into criteria and templates clinicians could apply, audited against them, and fixed
-    what failed. No client of mine went unbilled for want of documentation.
+    Owned documentation compliance for intake: turned Medi-Cal medical-necessity rules
+    into criteria and Epic templates, audited against them and fixed what failed.
+    Trained three clinicians as the site's Epic resource.
   tags: [compliance, clinical-documentation, intake-assessment]
   skills: [skill.billable-documentation, skill.clinical-note-formats, skill.clinical-documentation]
-  audience: [clinical, nonprofit]
-  themes: [craft]
+  audience: [health-ops, clinical]
+  metrics:
+    - "3 clinicians formally trained"
+    - "typical note time ~30 min → toward a 5-min target; adoption varied by clinician"
   verified: true
   status: active
+
 - id: bullet.prc-referral-intake
   role_id: role.prc-baker-intake
   text: >
-    Conducted in-person and virtual intake consultations at jails, hospitals, and
-    inpatient clinics for dual-diagnosis clients; administered ANSA, AOA-07, SDOH,
-    MSE, and ACE assessments, working from a stance of unconditional positive regard,
-    and translated each assessment directly into a treatment plan.
+    Ran intake for four residential houses: 32–48 assessments a month at jails,
+    hospitals and inpatient clinics, using the ANSA, AOA-07, SDOH, MSE and ACE.
   tags: [intake-assessment, dual-diagnosis, case-management]
   skills: [skill.clinical-intake, skill.case-management]
   audience: [clinical, academic]
-  themes: [service]
-  metrics: ["~32–48 intakes/mo across 4 houses (intake phase)"]
+  metrics:
+    - "~32–48 intakes/mo across 4 houses (intake phase)"
+    - "3–5 outside providers reconciled per client"
+    - "assessment turnaround ~7 days → 24–72 hours"
   verified: true
   status: active
-- id: bullet.prc-epic-documentation
-  role_id: role.prc-baker-intake
-  text: >
-    Managed and reconciled referral data across Epic and Avatar EHR systems;
-    served as Epic power-user and resource for counseling staff.
-  tags: [clinical-documentation, case-management]
-  skills: [skill.clinical-documentation]
-  audience: [clinical]
-  themes: [service]
-  verified: true
-  status: active
-- id: bullet.prc-note-systems
-  role_id: role.prc-baker-intake
-  text: >
-    Wrote the program's Epic template and SmartPhrase library: census capture, daily,
-    monthly, and closing notes, and keystroke shortcuts for the high-frequency
-    documentation. Typical note time fell from about 30 minutes toward a 5-minute target,
-    and some clinicians hit it consistently.
-  tags: [clinical-documentation, process-improvement, health-it]
-  skills: [skill.epic-superuser, skill.clinical-documentation, skill.process-improvement]
-  audience: [clinical, nonprofit, leadership]
-  themes: [craft, research-to-decision]
-  metrics: ["typical note time ~30 min → toward a 5-min target; adoption varied by clinician"]
-  verified: true
-  status: active
+
 - id: bullet.prc-acting-asst-director
   role_id: role.prc-baker-intake
   text: >
-    Served as acting Assistant Director of a residential house while a Residential
-    Counselor (Feb–Aug 2024), overseeing house operations alongside a primary
-    caseload of dual-diagnosis clients.
+    Served as acting Assistant Director of a residential house (Feb–Aug 2024) while
+    counseling and coordinating care for a dual-diagnosis caseload and leading five to
+    six groups a week.
   tags: [leadership, case-management]
   skills: [skill.case-management]
-  audience: [clinical, nonprofit, leadership]
-  themes: [service, people-development]
+  audience: [health-ops, clinical, pm]
+  metrics: ["5–6 groups/week", group-count]
   verified: true
   status: active
-- id: bullet.prc-care-coordination
-  role_id: role.prc-baker-intake
-  text: >
-    Coordinated care for primary clients — managing appointments, housing
-    arrangements, and transitions to further treatment, including direct transport
-    to the buprenorphine clinic for medication-assisted treatment.
-  tags: [case-management, substance-use, harm-reduction]
-  skills: [skill.case-management]
-  audience: [clinical, nonprofit]
-  themes: [service, harm-reduction]
-  verified: true
-  status: active
-- id: bullet.prc-treatment-plans
-  role_id: role.prc-baker-intake
-  text: >
-    Delivered and revised client treatment plans co-signed by a supervising LMFT,
-    and wrote progress reports and closing summaries within three days of the
-    corresponding daily notes.
-  tags: [clinical-documentation, case-management]
-  skills: [skill.clinical-documentation, skill.case-management]
-  audience: [clinical, academic]
-  themes: [service, craft]
-  verified: true
-  status: active
-- id: bullet.prc-group-programming
-  role_id: role.prc-baker-intake
-  text: >
-    Built weekly group programming schedules and operationalized 20+ groups per
-    week across psychoeducation, ADLs, social skills, and mindfulness.
-  tags: [group-facilitation, psychoeducation, program-design]
-  skills: [skill.group-facilitation, skill.program-design]
-  audience: [clinical, nonprofit]
-  themes: [0-to-1, community-building]
-  metrics: [group-count]
-  verified: true
-  status: active
-- id: bullet.prc-group-facilitation
-  role_id: role.prc-baker-intake
-  text: >
-    Led 5–6 groups per week for dual-diagnosis residential clients, spanning
-    psychoeducation, activities of daily living (cooking, cleaning, hygiene,
-    self-organization, scheduling, job search), DBT and interpersonal-effectiveness
-    skills, and emotional process groups.
-  tags: [group-facilitation, psychoeducation, dual-diagnosis]
-  skills: [skill.group-facilitation, skill.psychoeducation]
-  audience: [clinical, academic]
-  themes: [service]
-  metrics: ["5–6 groups/week"]
-  verified: true
-  status: active
-- id: bullet.prc-dph-advocacy
-  role_id: role.prc-baker-intake
-  text: >
-    Advocated directly with the SF Department of Public Health to place clients
-    at the appropriate level of care, coordinating across multiple systems to
-    secure correct placements.
-  tags: [case-management, stakeholder-management, intake-assessment]
-  skills: [skill.case-management, skill.stakeholder-management]
-  audience: [clinical, nonprofit]
-  themes: [service, research-to-decision]
-  verified: true
-  status: active
-- id: bullet.prc-referral-comms
-  role_id: role.prc-baker-intake
-  text: >
-    Updated agency intake application to more clearly communicate eligibility
-    and timelines to referring clients and providers, reducing confusion in the
-    admissions funnel.
-  tags: [intake-assessment, process-improvement, stakeholder-management]
-  skills: [skill.process-improvement, skill.stakeholder-management]
-  audience: [clinical, nonprofit]
-  themes: [research-to-decision]
-  verified: true
-  status: active
+
 - id: bullet.prc-staff-training
   role_id: role.prc-baker-intake
   text: >
-    Authored process documentation for the new intake workflow and delivered
-    training presentations to all four residential houses and senior staff.
-  tags: [process-improvement, stakeholder-management, group-facilitation]
+    Trained all four houses on a new intake workflow and built the two-layer knowledge
+    system they used to get unstuck. Packet review went from a week to 72 hours.
+  tags: [group-facilitation]
   skills: [skill.process-improvement, skill.stakeholder-management]
-  audience: [clinical, nonprofit, exec]
-  themes: [people-development, research-to-decision]
+  audience: [health-ops, clinical, pm]
+  metrics:
+    - "fax referrals + phone follow-ups: 5+/week → 1–2/week"
+    - "referral sent → confirmed received: 1–2 days → hours"
+    - "packet review: 1 week → 72 hours"
+    - "calls about unreceived packets: about 1/day → 1/week"
+    - "about 80 staff, four houses"
   verified: true
-  status: active
-- id: bullet.prc-phi-security
-  role_id: role.prc-baker-intake
-  text: >
-    Strengthened the security of handled PHI as part of the initiative to digitize
-    the intake process across four residential programs.
-  tags: [clinical-documentation, process-improvement, data-analysis]
-  skills: [skill.clinical-documentation, skill.process-improvement]
-  audience: [clinical, nonprofit, exec]
-  themes: [research-to-decision, service]
-  verified: false
-  status: active
-- id: bullet.prc-compliance-rollup
-  role_id: role.prc-baker-intake
-  text: >
-    Built and ran the daily compliance roll-up: every current client across four houses
-    and what was outstanding on each, from assessments and notes to medical clearances.
-    Leadership carried it to SF DPH each morning to expedite coverage. A built-in checksum
-    caught errors against the source systems.
-  variants:
-    - audience: exec
-      text: >
-        Built a self-checking daily roll-up of outstanding clinical and medical
-        clearances per client across four houses — the report leadership carried to
-        SF DPH to expedite provider coverage — cross-checked each morning with a
-        built-in checksum.
-  tags: [compliance, data-analysis, clinical-documentation, health-it, stakeholder-management]
-  skills: [skill.microsoft-365, skill.data-analysis, skill.billable-documentation]
-  audience: [clinical, nonprofit, exec, civic, tech]
-  themes: [research-to-decision, craft, service]
-  metrics: ["daily cadence", "4 houses", "checksum-verified"]
-  verified: true
-  status: draft
-- id: bullet.prc-census-coverage
-  role_id: role.prc-baker-intake
-  text: >
-    Tracked census and coverage across four houses for a dual-diagnosis
-    population — flagged open beds and stale referrals in a morning report,
-    coordinated referrals in and client transitions from inpatient facilities and
-    jails, and kept the trackers the whole program worked from current.
-  tags: [case-management, data-analysis, intake-assessment, process-improvement, dual-diagnosis]
-  skills: [skill.case-management, skill.microsoft-365, skill.clinical-intake]
-  audience: [clinical, nonprofit, exec]
-  themes: [service, research-to-decision]
-  metrics: ["4 houses", "morning open-bed / stale-referral flags"]
-  verified: true
-  status: draft
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.baaahs-harm-reduction
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.baaahs-hr-program-design
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Designed the harm reduction program for BAAAHS, a large-scale queer arts
-    community at festivals of ~200–800 attendees, including protocols for risk
-    recognition, supportive engagement, and referral-to-care.
-  tags: [harm-reduction, program-design, event-production, outreach]
-  skills: [skill.harm-reduction, skill.program-design]
-  audience: [clinical, nonprofit]
-  themes: [harm-reduction, community-building, 0-to-1]
-  metrics: ["events ~200–800 attendees"]
-  verified: true
-  status: archived  # superseded by bullet.baaahs-hr-program-design-v2 (2026-10-22 site register pass)
-
-- id: bullet.baaahs-hr-program-design-v2
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Designed the harm reduction program for BAAAHS, a queer arts community whose
-    events draw 200–800 people.
-  tags: [harm-reduction, program-design, event-production, outreach]
-  skills: [skill.harm-reduction, skill.program-design]
-  audience: [clinical, nonprofit]
-  themes: [harm-reduction, community-building, 0-to-1]
-  metrics: [events ~200–800 attendees]
   status: active
 
 - id: bullet.baaahs-hr-escalation-protocol
   role_id: role.baaahs-harm-reduction
   text: >
-    Wrote the escalation protocol the harm reduction team worked from. Five tiers, from
-    disoriented-but-well through medical need to a 911 call, each with a defined response
-    and a defined handoff. Standing rules across every tier: work in pairs, stay on radio
-    with event and venue leads, and check back on anyone who was handed off.
-  tags: [harm-reduction, crisis-response, program-design, process-improvement, policy-design]
+    Designed the harm reduction program for BAAAHS events of 200–800 people and wrote
+    its five-tier escalation protocol. Changed the plan to contract EMTs after a crisis
+    was covered only by attending doctors.
+  tags: [harm-reduction, crisis-response, program-design, policy-design]
   skills: [skill.harm-reduction, skill.program-design, skill.crisis-communication]
-  audience: [clinical, nonprofit, tech, product]
-  themes: [harm-reduction, research-to-decision, 0-to-1]
-  metrics: ["5 escalation tiers", "events ~200-800 attendees"]
+  audience: [trust-safety, health-ops, clinical]
+  metrics: ["5 escalation tiers", "events ~200-800 attendees", "events ~200–800 attendees"]
   verified: true
-  status: active
-- id: bullet.baaahs-hr-volunteer-training
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Trained 3 volunteer "rangers" at BAAAHS in risk recognition, supportive
-    engagement, and referral-to-care protocols for large-scale queer arts events.
-  tags: [harm-reduction, outreach, leadership, queer-competency]
-  skills: [skill.harm-reduction, skill.group-facilitation]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, people-development]
-  metrics: ["3 rangers trained"]
-  verified: true
-  status: archived  # superseded by bullet.baaahs-hr-volunteer-training-v2 (2026-10-22 site register pass)
-
-- id: bullet.baaahs-hr-volunteer-training-v2
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Trained three volunteer rangers on the protocol in person.
-  tags: [harm-reduction, outreach, leadership, queer-competency]
-  skills: [skill.harm-reduction, skill.group-facilitation]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, people-development]
-  metrics: [3 rangers trained]
   status: active
 
 - id: bullet.baaahs-hr-scope-boundary
   role_id: role.baaahs-harm-reduction
   text: >
-    Narrowed what frontline volunteers were expected to carry. Before the protocol,
-    rangers felt obligated to talk people through crises themselves. The written tiers
-    gave them a response for each situation and a person to route it to, so their job
-    was to stabilize and hand off rather than to fix. One said it was much easier than
-    they had thought.
-  tags: [harm-reduction, program-design, leadership, people-development, policy-design]
+    Trained three volunteer rangers in person on the protocol and narrowed their job to
+    stabilize, affirm and route. After hard events, they got a guaranteed check-in.
+  tags: [harm-reduction, program-design, leadership, mentorship, policy-design]
   skills: [skill.harm-reduction, skill.program-design, skill.people-development]
-  audience: [clinical, nonprofit, tech, product, leadership]
-  themes: [harm-reduction, people-development, service]
+  audience: [trust-safety, health-ops, clinical, pm]
   metrics: ["3 rangers trained"]
   verified: true
   status: active
+
 - id: bullet.baaahs-hr-frontline-ranger
   role_id: role.baaahs-harm-reduction
   text: >
-    Serve as a frontline harm-reduction ranger at festivals — sitting with people
-    in altered states, providing psychological first aid and de-escalation,
-    administering naloxone, and executing referral protocols.
+    Served as a frontline ranger on four festival teams, leading one, giving
+    psychological first aid and naloxone.
   tags: [harm-reduction, crisis-response, substance-use, peer-support]
   skills: [skill.harm-reduction, skill.crisis-communication, skill.overdose-response]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, service]
-  metrics: ["led the program at 1 festival; volunteered on 3 other festivals' teams", "assisted in psychiatric and medical crises"]
+  audience: [health-ops, clinical, arts-admin]
+  metrics:
+    - "led the program at 1 festival; volunteered on 3 other festivals' teams"
+    - "assisted in psychiatric and medical crises"
   verified: true
   status: active
-- id: bullet.baaahs-hr-psychopharm-workshops
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Organize and run on-site psychopharmacoeducation workshops on drug safety
-    (DanceSafe-style), giving festival attendees practical risk-reduction information.
-  tags: [harm-reduction, psychoeducation, substance-use, outreach]
-  skills: [skill.harm-reduction, skill.psychoeducation, skill.program-design]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, community-building]
-  verified: true
-  status: active
-- id: bullet.baaahs-hr-sexual-health
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Provide sexual harm reduction and referrals on-site — distributing condoms and
-    connecting attendees to doxy-PEP and PrEP resources.
-  tags: [harm-reduction, queer-competency, peer-support, outreach]
-  skills: [skill.harm-reduction]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, service]
-  verified: true
-  status: active
-- id: bullet.baaahs-hr-environmental
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Provide environmental harm reduction at outdoor festivals — addressing cold,
-    insects, dehydration and dryness, and basic first aid alongside substance and
-    psychological support.
-  tags: [harm-reduction, outreach, peer-support]
-  skills: [skill.harm-reduction]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, service]
-  verified: true
-  status: active
-- id: bullet.baaahs-hr-advising
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Advise and mentor emerging harm-reduction leaders, helping them develop
-    programs and on-the-ground practice for their own events.
-  tags: [harm-reduction, mentorship, leadership]
-  skills: [skill.harm-reduction, skill.program-design]
-  audience: [clinical, nonprofit, art-grant]
-  themes: [harm-reduction, people-development]
-  verified: true
-  status: active
-- id: bullet.baaahs-hr-breadth
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Practiced harm reduction for over 15 years across public-health outreach
-    (Lifelong AIDS Alliance, 2006–2012) and festival harm-reduction teams
-    (2023–2026), spanning substance use, sexual health, psychological first aid,
-    and crisis response.
-  tags: [harm-reduction, substance-use, peer-support, queer-competency]
-  skills: [skill.harm-reduction]
-  audience: [clinical, nonprofit, art-grant, bio]
-  themes: [harm-reduction, service, resilience]
-  metrics: ["15+ years of harm-reduction practice"]
-  verified: true
-  status: active
-- id: bullet.baaahs-hr-crisis-support
-  role_id: role.baaahs-harm-reduction
-  text: >
-    Supported psychedelic crisis response within a defined scope under MD/LMFT
-    observation at community events.
-  tags: [harm-reduction, crisis-response, substance-use]
-  skills: [skill.harm-reduction, skill.crisis-communication]
-  audience: [clinical]
-  themes: [harm-reduction, service]
-  verified: true
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.lifelong-outreach
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.lifelong-venue-outreach
-  role_id: role.lifelong-outreach
-  text: >
-    Ran late-night volunteer HIV/STI prevention outreach (10pm–2am, 1–2 nights/week
-    over 5 years) in Seattle bathhouses and bars, distributing condoms, lube, and
-    safer-sex materials and engaging ~20–50 men per night — roughly 2,000+ contacts
-    per year sustained.
-  tags: [outreach, harm-reduction, queer-competency, community]
-  skills: [skill.community-outreach, skill.harm-reduction]
-  audience: [clinical, nonprofit]
-  themes: [service, community-building, scaling]
-  metrics: ["~20–50 contacts/night", "~2,000+ contacts/year", "5 years, 1–2 nights/week"]
-  verified: true
-  status: archived  # superseded by bullet.lifelong-venue-outreach-v2 (2026-10-22 site register pass)
 
 - id: bullet.lifelong-venue-outreach-v2
   role_id: role.lifelong-outreach
   text: >
-    Ran late-night HIV/STI prevention outreach in Seattle bathhouses and bars, one
-    or two nights a week for five years. Handed out condoms and safer-sex materials
-    and talked with 20–50 men a night.
+    Did late-night HIV/STI prevention outreach in Seattle bathhouses and bars for five
+    years, talking with 20–50 men a night, with one-on-one harm reduction counseling.
   tags: [outreach, harm-reduction, queer-competency, community]
   skills: [skill.community-outreach, skill.harm-reduction]
-  audience: [clinical, nonprofit]
-  themes: [service, community-building, scaling]
-  metrics: [~20–50 contacts/night, '~2,000+ contacts/year', '5 years, 1–2 nights/week']
-  status: active
-
-- id: bullet.lifelong-surveillance-data
-  role_id: role.lifelong-outreach
-  text: >
-    Collected nightly venue census and referral tally data and submitted it to
-    Lifelong AIDS Alliance, feeding Public Health–Seattle & King County MSM
-    sexual-health surveillance informing HIV/STI prevention and early PrEP research
-    and recruitment.
-  tags: [outreach, data-analysis, queer-competency, community]
-  skills: [skill.community-outreach]
-  audience: [clinical, nonprofit]
-  themes: [research-to-decision, service]
-  metrics: ["nightly census of ~20–50/venue", "field data into county MSM surveillance"]
-  verified: true
-  status: archived  # superseded by bullet.lifelong-surveillance-data-v2 (2026-10-22 site register pass)
-
-- id: bullet.lifelong-surveillance-data-v2
-  role_id: role.lifelong-outreach
-  text: >
-    Logged a venue census and referral tally every night for Lifelong. The data fed
-    Public Health – Seattle & King County's HIV/STI surveillance and early PrEP
-    recruitment.
-  tags: [outreach, data-analysis, queer-competency, community]
-  skills: [skill.community-outreach]
-  audience: [clinical, nonprofit]
-  themes: [research-to-decision, service]
-  metrics: [nightly census of ~20–50/venue, field data into county MSM surveillance]
+  audience: [health-ops, clinical]
+  metrics: ["~20–50 contacts/night", "~2,000+ contacts/year", "5 years, 1–2 nights/week"]
   status: active
 
 - id: bullet.lifelong-sti-navigation
   role_id: role.lifelong-outreach
   text: >
-    Provided on-site resource navigation and referrals — ~5–10 per night — connecting
-    men to STI testing, housing, and support services in queer community venues.
+    Made about 5–10 referrals a night to STI testing, housing and support services, and
+    signed people up for PrEP trials before PrEP was approved.
   tags: [outreach, peer-support, case-management, queer-competency]
   skills: [skill.case-management, skill.harm-reduction]
-  audience: [clinical, nonprofit]
-  themes: [service, harm-reduction]
-  metrics: ["~5–10 referrals/night"]
+  audience: [health-ops, clinical]
+  metrics: ["~5–10 referrals/night", "nightly census of ~20–50/venue", "field data into county MSM surveillance"]
   verified: true
-  status: active
-- id: bullet.lifelong-harm-reduction-counseling
-  role_id: role.lifelong-outreach
-  text: >
-    Provided 1:1 harm-reduction counseling on safer sex and substance use risk
-    reduction in bathhouse and community settings, listening to client concerns and
-    tailoring information to each conversation.
-  tags: [harm-reduction, substance-use, peer-support, queer-competency]
-  skills: [skill.harm-reduction]
-  audience: [clinical, nonprofit]
-  themes: [harm-reduction, service]
-  verified: true
-  status: archived  # superseded by bullet.lifelong-harm-reduction-counseling-v2 (2026-10-22 site register pass)
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.sleep-nod-producer
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.lifelong-harm-reduction-counseling-v2
-  role_id: role.lifelong-outreach
-  text: >
-    Gave 1:1 harm-reduction counseling on safer sex and substance use in bathhouses
-    and community venues.
-  tags: [harm-reduction, substance-use, peer-support, queer-competency]
-  skills: [skill.harm-reduction]
-  audience: [clinical, nonprofit]
-  themes: [harm-reduction, service]
   status: active
 
 - id: bullet.sleep-nod-documentary
   role_id: role.sleep-nod-producer
   text: >
-    Produced multi-camera documentaries of live performances for nationally touring
-    artists to stream on OtBTV (On the Boards TV).
+    Produced multi-camera documentaries of live performance for nationally touring
+    artists, streamed on On the Boards TV, with sound synced and mixed from cameras,
+    mics and the main mix.
   tags: [documentary, video-direction, arts-administration, event-production]
   skills: [skill.video-production, skill.event-production]
-  audience: [art-grant, creative, residency]
-  themes: [craft, design]
+  audience: [arts-production, arts-admin]
   verified: true
   status: active
+
 - id: bullet.sleep-nod-grants
   role_id: role.sleep-nod-producer
   text: >
-    Obtained and administered public grants to produce performances, films, and
-    workshops with local artists; reported on use of public and private grant funds.
+    Founded Sleep Nod, fiscally sponsored by FACT/SF. Obtained and administered public
+    grants for its performances, films and workshops, and raised up to $10K per
+    fundraiser.
   tags: [grant-administration, arts-administration, event-production]
   skills: [skill.grant-administration, skill.arts-administration]
-  audience: [art-grant, nonprofit, residency]
-  themes: [service, community-building]
+  audience: [arts-admin]
+  metrics:
+    - "fundraisers: $5K (2015), $10K (2016)"
+    - "annual production budgets $10–25K (grants + fundraisers + crowdsourcing and individual contributions)"
   verified: true
   status: active
+
 - id: bullet.sleep-nod-election-reporting
   role_id: role.sleep-nod-producer
   text: >
-    Produced ~450 unique assets within 3 weeks for time-sensitive political
-    reporting during the 2020 election season.
+    Produced ~450 unique assets in 3 weeks for time-sensitive political reporting during
+    the 2020 election season.
   tags: [documentary, event-production, project-management]
   skills: [skill.event-production, skill.project-management]
-  audience: [creative, exec]
-  themes: [0-to-1, craft]
+  audience: [pm, arts-production]
   metrics: [asset-count]
   verified: true
   status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.edelman-spm
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.edelman-sow-scoping
   role_id: role.edelman-spm
   text: >
-    Captured requirements, estimated fees, and developed SOWs for creative, media,
-    and measurement services valued up to $2.2M.
-  tags: [project-management, budget-management, stakeholder-management]
+    Captured requirements, estimated fees and developed SOWs valued up to $2.2M, and
+    helped onboard and launch the McKinsey account.
+  tags: [project-management, budget-management]
   skills: [skill.project-management, skill.budget-management, skill.stakeholder-management]
-  audience: [exec, tech]
-  themes: [research-to-decision]
-  metrics: [sow-value]
+  audience: [pm]
+  metrics: [sow-value, "$1–3M project engagements"]
   verified: true
   status: active
+
 - id: bullet.edelman-standup-coaching
   role_id: role.edelman-spm
   text: >
-    Coached account team on emceeing and running effective standups, reducing
-    time spent in meetings by 30–50%.
-  tags: [agile, leadership, process-improvement, stakeholder-management]
+    Coached the account team on running standups, cutting meeting time 30–50%, and
+    reorganized how the merged teams met and reviewed work in Monday.com.
+  tags: [agile, leadership]
   skills: [skill.agile-scrum, skill.people-development]
-  audience: [exec, leadership]
-  themes: [people-development]
+  audience: [pm]
   metrics: [meeting-time-reduction]
   verified: true
   status: active
-- id: bullet.edelman-margin-improvement
-  role_id: role.edelman-spm
-  text: >
-    Identified senior-labor utilization trending 10–15% above target and delivered
-    quarterly staffing recommendations to the portfolio VP from actual-vs-expected
-    hour analysis (Edelman's reporting platform and Tableau), bringing
-    utilization back to target and advancing portfolio margin +10% YoY.
-  tags: [data-analysis, budget-management, stakeholder-management]
-  skills: [skill.data-analysis, skill.budget-management, skill.martech-analytics]
-  audience: [exec, leadership]
-  themes: [research-to-decision, scaling]
-  metrics: [margin-improvement, "senior-labor utilization 10–15% over target → back to target"]
-  verified: true
-  status: archived  # superseded by bullet.edelman-margin-improvement-v2 (2026-10-22 site register pass)
 
 - id: bullet.edelman-margin-improvement-v2
   role_id: role.edelman-spm
   text: >
-    Found senior-labor utilization running 10–15% over target in Edelman's reporting
-    platform and Tableau. Took quarterly staffing recommendations to the portfolio
-    VP. Utilization came back to target and portfolio margin rose 10% year over
-    year.
-  tags: [data-analysis, budget-management, stakeholder-management]
+    Found senior-labor utilization running over target and brought the portfolio VP
+    quarterly staffing recommendations. Utilization came back to target and portfolio
+    margin rose 10% year over year.
+  tags: [data-analysis, budget-management]
   skills: [skill.data-analysis, skill.budget-management, skill.martech-analytics]
-  audience: [exec, leadership]
-  themes: [research-to-decision, scaling]
-  metrics: [margin-improvement, senior-labor utilization 10–15% over target → back to target]
+  audience: [pm]
+  metrics: [margin-improvement, "senior-labor utilization 10–15% over target → back to target", "budgets $200K to $2M"]
   status: active
 
-- id: bullet.edelman-focus-group-program
-  role_id: role.edelman-spm
-  text: >
-    Scheduled and executed a tightly coordinated program comparing a focus group's
-    reaction to OTT concepts, producing the winning concept within 120 days.
-  tags: [project-management, stakeholder-management, event-production]
-  skills: [skill.project-management, skill.stakeholder-management]
-  audience: [exec, creative]
-  themes: [research-to-decision, 0-to-1]
-  verified: true
-  status: active
 - id: bullet.edelman-melissa-doug
   role_id: role.edelman-spm
   text: >
-    Owned the Melissa & Doug account, a ~$2M digital advertising program across paid
-    social and banner creative. Managed teams of 5–10 reporting through five senior
-    directors, running three or four projects at a time, including three television
-    production scopes.
-  tags: [project-management, budget-management, stakeholder-management, leadership]
+    Owned the Melissa & Doug account, a ~$2M digital advertising program, and managed
+    its teams of 5–10. Helped produce its television commercial.
+  tags: [project-management, budget-management, leadership]
   skills: [skill.project-management, skill.budget-management, skill.stakeholder-management]
-  audience: [exec, tech, leadership]
-  themes: [scaling, service]
-  metrics: ["~$2M account / budget", "teams of 5–10 under 5 senior directors", "3–4 concurrent projects"]
+  audience: [pm]
+  metrics: ["~$2M account / budget", "teams of 5–10 under 5 senior directors", "3–4 concurrent projects", "$1M budget"]
   verified: true
-  status: active
-- id: bullet.edelman-comms-consolidation
-  role_id: role.edelman-spm
-  text: >
-    Reorganized cross-team communication, meeting, review, and labor-tracking
-    processes across consolidated creative, account, digital, and media teams,
-    standardizing how work moved and was reviewed in Monday.com.
-  tags: [process-improvement, stakeholder-management, project-management, leadership]
-  skills: [skill.process-improvement, skill.stakeholder-management, skill.pm-tooling]
-  audience: [exec, leadership]
-  themes: [0-to-1, people-development]
-  verified: true
-  status: archived  # superseded by bullet.edelman-comms-consolidation-v2 (2026-10-22 site register pass)
-
-- id: bullet.edelman-comms-consolidation-v2
-  role_id: role.edelman-spm
-  text: >
-    Reorganized how the merged creative, account, digital and media teams met,
-    reviewed work and tracked hours, and standardized it in Monday.com.
-  tags: [process-improvement, stakeholder-management, project-management, leadership]
-  skills: [skill.process-improvement, skill.stakeholder-management, skill.pm-tooling]
-  audience: [exec, leadership]
-  themes: [0-to-1, people-development]
   status: active
 
 - id: bullet.edelman-starbucks-reporting
   role_id: role.edelman-spm
   text: >
-    Streamlined intra-company communications reporting for Starbucks, replacing a
-    three-tool, ~two-week preparation cycle with a single-tool weekly report built
-    on available data.
-  tags: [process-improvement, data-analysis, stakeholder-management]
+    Replaced a three-tool, ~two-week preparation cycle for Starbucks' intra-company
+    communications reporting with a single-tool weekly report built on available data.
+  tags: [data-analysis]
   skills: [skill.process-improvement, skill.data-analysis]
-  audience: [exec, tech]
-  themes: [research-to-decision, scaling]
+  audience: [pm]
   metrics: ["report prep: 3 tools / ~2 weeks → 1 tool, weekly"]
   verified: true
   status: active
-- id: bullet.edelman-grocery-dashboard
-  role_id: role.edelman-spm
-  text: >
-    Built a Tableau campaign dashboard for a grocery client that broke an entire
-    multi-brand campaign into a single rollup view, letting senior leadership
-    review the whole portfolio in one place.
-  tags: [data-analysis, project-management, stakeholder-management]
-  skills: [skill.data-analysis, skill.project-management, skill.martech-analytics]
-  audience: [exec, tech]
-  themes: [research-to-decision]
-  verified: true
-  status: active
-- id: bullet.edelman-mckinsey-onboarding
-  role_id: role.edelman-spm
-  text: >
-    Helped onboard and launch the McKinsey account, standing up its first
-    multimillion-dollar ($1–3M) project engagements.
-  tags: [project-management, stakeholder-management, budget-management]
-  skills: [skill.project-management, skill.stakeholder-management]
-  audience: [exec, leadership]
-  themes: [0-to-1]
-  metrics: ["$1–3M project engagements"]
-  verified: true
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.ab-scrum
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.ab-team-consolidation
   role_id: role.ab-scrum
   text: >
-    Led the Scrum transition for Anheuser-Busch's Beyond Beer division, consolidating its
-    twelve brand teams into one operating unit. Shared agile routines were documented in
-    Microsoft Project and Azure DevOps with the portfolio VPs.
-  tags: [agile, scrum, leadership, process-improvement]
+    Led the Scrum transition for Anheuser-Busch's Beyond Beer division, consolidating
+    its twelve brand teams into one operating unit, and trained teams across the country
+    on agile.
+  tags: [agile, leadership]
   skills: [skill.agile-scrum, skill.process-improvement, skill.pm-tooling]
-  audience: [tech, exec]
-  themes: [0-to-1, scaling]
-  metrics: [team-count]
+  audience: [pm]
+  metrics: [team-count, teams-trained]
   verified: true
   status: active
-- id: bullet.ab-national-training
-  role_id: role.ab-scrum
-  text: >
-    Traveled nationally to train 6 teams of 5–7 people on agile methodology and
-    effective agile ceremonies.
-  tags: [agile, scrum, leadership, mentorship]
-  skills: [skill.agile-scrum, skill.group-facilitation]
-  audience: [tech, exec, leadership]
-  themes: [people-development]
-  metrics: [teams-trained]
-  verified: true
-  status: active
-- id: bullet.ab-routine-consolidation
-  role_id: role.ab-scrum
-  text: >
-    Consolidated 7 independent team routines into 3 coordinated agile routines
-    across the division and leaned heavily into Scrum, cutting the
-    data-gathering-to-insight pipeline from ~3 days of email back-and-forth to
-    under 24 hours.
-  tags: [agile, scrum, process-improvement, leadership]
-  skills: [skill.agile-scrum, skill.process-improvement]
-  audience: [tech, exec]
-  themes: [scaling, 0-to-1]
-  metrics: ["7 routines → 3", "data-to-insight ~3 days → <24h"]
-  verified: true
-  status: archived  # superseded by bullet.ab-routine-consolidation-v2 (2026-10-22 site register pass)
 
 - id: bullet.ab-routine-consolidation-v2
   role_id: role.ab-scrum
   text: >
-    Consolidated seven team routines into three across the division. Getting from
-    data to a decision went from about three days of email to under 24 hours.
-  tags: [agile, scrum, process-improvement, leadership]
+    Consolidated the division's routines and moved the brand teams off their own
+    spreadsheets into one live view in Azure DevOps. Deliverables and data-to-decision
+    time both fell from about three days to under 24 hours.
+  tags: [agile, leadership]
   skills: [skill.agile-scrum, skill.process-improvement]
-  audience: [tech, exec]
-  themes: [scaling, 0-to-1]
-  metrics: [7 routines → 3, data-to-insight ~3 days → <24h]
+  audience: [pm]
+  metrics:
+    - "7 routines → 3"
+    - "data-to-insight ~3 days → <24h"
+    - "5 brands tracked in one view"
+    - "shared-resource allocation visible live"
   status: active
-
-- id: bullet.ab-portfolio-trackers
-  role_id: role.ab-scrum
-  text: >
-    Built cross-portfolio tracking in Azure DevOps across five brands: one live view of
-    progress and shared staffing, so leadership could shift focus to whichever brand was
-    generating demand without waiting on status meetings.
-  tags: [automation, project-management, agile, stakeholder-management, leadership]
-  skills: [skill.workflow-automation, skill.pm-tooling, skill.agile-scrum, skill.stakeholder-management]
-  audience: [exec, leadership, product]
-  themes: [research-to-decision, scaling]
-  metrics: ["5 brands tracked in one view", "shared-resource allocation visible live"]
-  verified: true
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.jump450-spm
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.jump450-pmo
-  role_id: role.jump450-spm
-  text: >
-    Co-founded agency PMO with SPMs and CCO; documented and distributed best
-    practices across the agency.
-  tags: [project-management, process-improvement, leadership]
-  skills: [skill.project-management, skill.process-improvement]
-  audience: [exec, leadership]
-  themes: [0-to-1]
-  verified: true
-  status: archived  # superseded by bullet.jump450-pmo-v2 (2026-10-22 site register pass)
 
 - id: bullet.jump450-pmo-v2
   role_id: role.jump450-spm
   text: >
     Co-founded the agency PMO with the other senior PMs and the CCO. Documented the
     practices and shared them across the agency.
-  tags: [project-management, process-improvement, leadership]
+  tags: [project-management, leadership]
   skills: [skill.project-management, skill.process-improvement]
-  audience: [exec, leadership]
-  themes: [0-to-1]
+  audience: [pm]
   status: active
-
-- id: bullet.jump450-automation
-  role_id: role.jump450-spm
-  text: >
-    Built an automated, Slack-integrated approval pipeline between Wegmans and
-    Jump450 using Zapier, Slack, and Airtable — assets submitted to a single
-    Slack channel landed in an organized Airtable database for quick approvals,
-    shortening asset time-to-market from 2–3 weeks to 3–4 days and giving the
-    team granular data on each asset's social and digital ad performance.
-  tags: [process-improvement, project-management, data-analysis]
-  skills: [skill.process-improvement, skill.data-analysis, skill.pm-tooling, skill.martech-analytics]
-  audience: [tech, exec]
-  themes: [tinkering, 0-to-1]
-  metrics: ["asset approval: 2–3 weeks → 3–4 days"]
-  verified: true
-  status: archived  # superseded by bullet.jump450-automation-v2 (2026-10-22 register pass)
 
 - id: bullet.jump450-automation-v2
   role_id: role.jump450-spm
   text: >
-    Built an approval pipeline with Wegmans in Slack, Zapier, and Airtable. Assets
-    went into one Slack channel and landed in Airtable for approval. Time-to-market
-    fell from 2–3 weeks to 3–4 days.
-  tags: [process-improvement, project-management, data-analysis]
+    Built an automated Slack, Zapier and Airtable approval pipeline with Wegmans that
+    cut asset time-to-market from 2–3 weeks to 3–4 days.
+  tags: [project-management, data-analysis]
   skills: [skill.process-improvement, skill.data-analysis, skill.pm-tooling, skill.martech-analytics]
-  audience: [tech, exec]
-  themes: [tinkering, 0-to-1]
+  audience: [pm]
   metrics: ["asset approval: 2–3 weeks → 3–4 days"]
   status: active
-
-- id: bullet.jump450-analytics-report
-  role_id: role.jump450-spm
-  text: >
-    Re-engineered analytics reporting on a Tableau stack fed from Airtable and all
-    of Wegmans' social, Google, and ad-tracker data, shifting biweekly output to
-    quick screenshots instead of manual report-gathering — saving each team member
-    4–6 hours per week and cutting media-team labor on the account by ~one third
-    while maintaining or increasing productivity.
-  tags: [data-analysis, process-improvement]
-  skills: [skill.data-analysis, skill.process-improvement, skill.martech-analytics]
-  audience: [tech, exec]
-  themes: [research-to-decision]
-  metrics: [time-saved, "media-team labor −~1/3"]
-  verified: true
-  status: archived  # superseded by bullet.jump450-analytics-report-v2 (2026-10-22 register pass)
 
 - id: bullet.jump450-analytics-report-v2
   role_id: role.jump450-spm
   text: >
-    Rebuilt campaign reporting in Tableau, fed from Airtable and Wegmans' social,
-    Google, and ad-tracker data. Biweekly reports became screenshots instead of
-    hand-gathered decks. Saved each team member 4–6 hours a week.
-  tags: [data-analysis, process-improvement]
+    Moved Wegmans reporting off one account manager's Excel file onto an IT-supported
+    Tableau stack in several changes, with a bridge process to make sure we had a source
+    of truth. Saved each team member 4–6 hours a week.
+  tags: [data-analysis]
   skills: [skill.data-analysis, skill.process-improvement, skill.martech-analytics]
-  audience: [tech, exec]
-  themes: [research-to-decision]
-  metrics: [time-saved, "media-team labor −~1/3"]
+  audience: [pm]
+  metrics:
+    - "time-saved"
+    - "media-team labor −~1/3"
+    - "5 attributes -> 12"
+    - "single-owner spreadsheet -> IT-supported stack"
   status: active
 
-- id: bullet.jump450-dashboard-migration
-  role_id: role.jump450-spm
-  text: >
-    Moved a business-critical reporting dataset off a single account manager's Excel
-    file and onto an IT-supported Tableau stack drawing from a metadata table, Airtable,
-    and the full asset table. Reporting went from 5 attributes to 12.
-  tags: [data-analysis, project-management, process-improvement]
-  skills: [skill.data-analysis, skill.project-management, skill.martech-analytics]
-  audience: [tech, exec, product]
-  themes: [scaling, research-to-decision]
-  metrics: ["5 attributes -> 12", "single-owner spreadsheet -> IT-supported stack"]
-  verified: true
-  status: active
-- id: bullet.jump450-client-revenue
-  role_id: role.jump450-spm
-  text: >
-    Advised account teams on building client relationships; team improved
-    commission revenue +115% YoY.
-  tags: [stakeholder-management, mentorship, revenue]
-  skills: [skill.stakeholder-management]
-  audience: [exec, leadership]
-  themes: [people-development, scaling]
-  metrics: [revenue-growth]
-  verified: true
-  status: active
 - id: bullet.jump450-wegmans-growth
   role_id: role.jump450-spm
   text: >
     Wegmans' monthly ad spend grew from about $500K to $1M–1.5M while I ran the account,
-    moving them from the agency's #5 client to its #1 — the core account before Jump450's
-    acquisition by Omnicom.
-  tags: [stakeholder-management, revenue, data-analysis]
+    and it became the agency's top client before Omnicom bought Jump450.
+  tags: [revenue, data-analysis]
   skills: [skill.stakeholder-management, skill.data-analysis]
-  audience: [exec, leadership]
-  themes: [scaling, people-development]
+  audience: [pm]
   metrics: ["Wegmans spend ~$500K → ~$1M–$1.5M/mo, seasonal (2–3×)", "#5 → #1 client"]
   verified: true
   status: active
-- id: bullet.jump450-asset-taxonomy
+
+- id: bullet.jump450-asset-taxonomy-v2
   role_id: role.jump450-spm
+  parent_bullet_id: bullet.jump450-asset-taxonomy
   text: >
-    Designed the tagging schema behind the Wegmans asset pipeline. Every creative was
-    auto-tagged on intake against campaign, store set, and eleven other attributes. For
-    the first time, Wegmans' marketing team could see how their own creative iterations
-    performed.
-  tags: [automation, data-analysis, process-improvement, project-management]
-  skills: [skill.workflow-automation, skill.data-analysis, skill.martech-analytics]
-  audience: [exec, product, tech, leadership]
-  themes: [0-to-1, research-to-decision]
+    Helped design and iterate on the original Wegmans tagging schema, helped lead the
+    conversation that combined Jump450's and Wegmans' versions, and enforced the result
+    so Wegmans could see how its own creative performed.
+  tags: [automation, data-analysis, project-management]
+  skills: [skill.workflow-automation, skill.data-analysis, skill.martech-analytics, skill.stakeholder-management]
+  audience: [pm]
   metrics: ["13+ attributes auto-tagged per asset"]
   verified: true
   status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.future-colossal-cpm
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.fc-arctic-refuge
   role_id: role.future-colossal-cpm
   text: >
-    Managed logistics, budget, and procurement for "The Arctic Refuge Experience," a
-    two-story immersive installation simulating the Arctic National Wildlife Refuge before
-    oil drilling, with a call-your-senator station for ANWR and the Gwich'in Nation.
-    Toured New York, San Francisco, and Washington DC with Wallplay; project valued around
-    $1.1–1.5M.
-  tags: [project-management, immersive, budget-management, event-production, installation]
+    Managed logistics, budget and procurement for The Arctic Refuge Experience, a
+    touring immersive installation, and worked directly with Gwich'in representatives
+    who tested the room and advised on its elements.
+  tags: [project-management, immersive, budget-management, event-production]
   skills: [skill.project-management, skill.budget-management, skill.event-production]
-  audience: [creative, exec, art-grant]
-  themes: [0-to-1, craft, place]
+  audience: [pm, arts-production, arts-admin]
   metrics: ["$70K secured donation + donated DC/SF space", "project ~$1.1–1.5M"]
   verified: true
   status: active
-- id: bullet.fc-arctic-refuge-sound
-  role_id: role.future-colossal-cpm
-  text: >
-    Contributed sound design ideation to "The Arctic Refuge Experience," a
-    multi-sensory immersive installation incorporating 14-channel audio,
-    custom scent, wind, and fog effects.
-  tags: [sound-design, immersive, installation]
-  skills: [skill.sound-design, skill.event-production]
-  audience: [art-grant, creative, residency]
-  themes: [craft, design, place]
-  verified: true
-  status: active
-- id: bullet.fc-exhibit-installation
-  role_id: role.future-colossal-cpm
-  text: >
-    Traveled nationally to manage onsite staff and vendor installation of client
-    exhibitions for Future Colossal.
-  tags: [event-production, stakeholder-management, project-management]
-  skills: [skill.event-production, skill.stakeholder-management]
-  audience: [creative, exec]
-  themes: [craft]
-  verified: true
-  status: active
+
 - id: bullet.fc-sow-management
   role_id: role.future-colossal-cpm
   text: >
-    Led vendors and nonprofit partners through SOWs up to $1.4M on projects budgeted
-    $500K–$15M: two or three vendors per project, from fabrication contractors to remote
-    QA technicians. Tracked proposed vs. actual spend weekly.
-  tags: [project-management, budget-management, stakeholder-management]
+    Led vendors and nonprofit partners through SOWs up to $1.4M, from fabrication
+    contractors to remote QA technicians, and tracked proposed against actual spend
+    weekly.
+  tags: [project-management, budget-management]
   skills: [skill.project-management, skill.budget-management, skill.stakeholder-management, skill.pm-tooling]
-  audience: [exec, nonprofit]
-  themes: [research-to-decision]
+  audience: [pm]
   metrics: [sow-value, "project budgets $500K–$15M", "crews of 5–7", "~2–3 vendors/project"]
   verified: true
   status: active
+
 - id: bullet.fc-ey-megatrends
   role_id: role.future-colossal-cpm
   text: >
-    Produced two installations for EY at the 2019 Innovation Realized Conference: an
-    interactive "Megatrends" screen that connected EY's concepts as participants
-    approached, and the "Innovation Realized" wheel, where attendees explored offerings
-    and talked with representatives. About one or two of every fifteen passersby stopped.
-  tags: [project-management, immersive, event-production, installation, stakeholder-management]
+    Produced two installations for EY at the 2019 Innovation Realized Conference in
+    Boston, including an interactive Megatrends screen that responded as people
+    approached.
+  tags: [project-management, immersive, event-production]
   skills: [skill.project-management, skill.event-production, skill.stakeholder-management]
-  audience: [creative, exec, tech]
-  themes: [craft, 0-to-1]
+  audience: [pm, arts-production]
   metrics: ["~1–2 of every 15 passersby engaged"]
   verified: true
   status: active
+
 - id: bullet.fc-windows-1-11
   role_id: role.future-colossal-cpm
   text: >
-    QA project manager on "Windows 1.11," a Netflix × Microsoft × Wunderman analog-horror
-    game tied to Stranger Things: a clickable Windows parody ending in a boss fight. It
-    went viral and earned press coverage.
+    Served as QA Project Manager on "Windows 1.11," a viral Netflix × Microsoft ×
+    Wunderman analog-horror game tied to Stranger Things.
   tags: [project-management, immersive, event-production]
   skills: [skill.project-management, skill.event-production]
-  audience: [creative, tech, exec]
-  themes: [craft, 0-to-1]
+  audience: [pm, arts-production]
   verified: true
   status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.evia-producer
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.evia-video-team-lead
   role_id: role.evia-producer
   text: >
-    Led up to 17 junior editors producing blocks of 500 videos daily within
-    24-hour turnaround times for large-scale tech conferences.
+    Led up to 17 junior editors producing 500 videos a day for large tech conferences.
   tags: [leadership, video-direction, documentary, event-production, project-management]
   skills: [skill.video-production, skill.event-production, skill.people-development]
-  audience: [exec, creative, leadership]
-  themes: [scaling, people-development]
+  audience: [pm, arts-production]
   metrics: [video-count, team-size]
   verified: true
   status: active
-- id: bullet.evia-production-time
-  role_id: role.evia-producer
-  text: >
-    Implemented onsite communication practices using Skype for Business, reducing
-    average production time by 25% at large events.
-  tags: [process-improvement, event-production, project-management]
-  skills: [skill.process-improvement, skill.event-production]
-  audience: [exec]
-  themes: [scaling]
-  metrics: [production-time-reduction]
-  verified: true
-  status: archived  # superseded by bullet.evia-production-time-v2 (2026-10-22 site register pass)
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.easy-street-producer
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.evia-production-time-v2
   role_id: role.evia-producer
   text: >
-    Set up onsite communication on Skype for Business. Average production time fell
-    25% at large events.
-  tags: [process-improvement, event-production, project-management]
+    Set up onsite communication on Skype for Business. Average production time fell 25%
+    at large events.
+  tags: [event-production, project-management]
   skills: [skill.process-improvement, skill.event-production]
-  audience: [exec]
-  themes: [scaling]
+  audience: [pm]
   metrics: [production-time-reduction]
   status: active
 
 - id: bullet.easy-street-theater
   role_id: role.easy-street-producer
   text: >
-    Produced sold-out, site-specific theater pieces and concerts of 75–100
-    attendees with artists local to West Seattle.
+    Produced sold-out, site-specific theater pieces and concerts of 75–100 attendees
+    with artists local to West Seattle.
   tags: [event-production, performance, community, arts-administration]
   skills: [skill.event-production, skill.arts-administration]
-  audience: [art-grant, creative, residency]
-  themes: [community-building, 0-to-1]
+  audience: [arts-production, arts-admin]
+  metrics: [sales-growth, "~300 covers/day", "~$3,000 daily sales"]
   verified: true
   status: active
-- id: bullet.easy-street-sales-growth
-  role_id: role.easy-street-producer
-  text: >
-    Streamlined service processes and mise en place, raising daily sales by 35%
-    within three years of hire.
-  tags: [process-improvement, revenue]
-  skills: [skill.process-improvement]
-  audience: [exec]
-  themes: [scaling]
-  metrics: [sales-growth]
-  verified: true
-  status: archived  # superseded by bullet.easy-street-sales-growth-v2 (2026-10-22 site register pass)
-
-- id: bullet.easy-street-sales-growth-v2
-  role_id: role.easy-street-producer
-  text: >
-    Reworked the service flow and mise en place. Daily sales rose 35% within three
-    years.
-  tags: [process-improvement, revenue]
-  skills: [skill.process-improvement]
-  audience: [exec]
-  themes: [scaling]
-  metrics: [sales-growth]
-  status: active
-
-- id: bullet.easy-street-cafe-volume
-  role_id: role.easy-street-producer
-  text: >
-    Served espresso drinks and breakfast to ~300 covers daily (~$3,000 in daily sales).
-  tags: [hospitality]
-  skills: []
-  audience: [general, exec]
-  themes: [service, scaling]
-  metrics: ["~300 covers/day", "~$3,000 daily sales"]
-  verified: false
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.baaahs-food-director (volunteer)
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.baaahs-fundraiser
   role_id: role.baaahs-food-director
   text: >
-    Planned, marketed, and executed a fundraising event of 750 attendees, raising
-    $14k for San Francisco artists.
+    Ran a 750-person fundraiser party that raised $14k for San Francisco artists.
   tags: [event-production, community, arts-administration, grant-administration]
   skills: [skill.event-production, skill.arts-administration]
-  audience: [art-grant, nonprofit]
-  themes: [community-building]
+  audience: [arts-admin]
   metrics: [attendees, revenue]
   verified: true
   status: active
-- id: bullet.baaahs-food-program
-  role_id: role.baaahs-food-director
-  text: >
-    Designed and led a vegan-friendly fresh food program for a 3-day campout of
-    125 attendees and staff in a remote wilderness setting, managing all transport,
-    purchasing, storage, and safety logistics.
-  tags: [event-production, mutual-aid, community, organizing]
-  skills: [skill.event-production]
-  audience: [art-grant, creative]
-  themes: [community-building, 0-to-1]
-  verified: true
-  status: archived  # superseded by bullet.baaahs-food-program-v2 (2026-10-22 site register pass)
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.crfw-consultant (volunteer)
-# ═══════════════════════════════════════════════════════════════════════════════
 
 - id: bullet.baaahs-food-program-v2
   role_id: role.baaahs-food-director
   text: >
-    Designed and ran the fresh-food program for a three-day campout of 125 people in
-    a remote setting: transport, purchasing, storage and safety.
-  tags: [event-production, mutual-aid, community, organizing]
+    Designed and ran the fresh-food program for a three-day campout of 125 people in a
+    remote setting: transport, purchasing, storage and safety.
+  tags: [event-production, mutual-aid, community]
   skills: [skill.event-production]
-  audience: [art-grant, creative]
-  themes: [community-building, 0-to-1]
+  audience: [arts-production, arts-admin]
   status: active
-
-- id: bullet.crfw-estate-grants
-  role_id: role.crfw-consultant
-  text: >
-    Advised the use of income streams from an artist's intellectual estate,
-    providing micro-grants supporting Denver-area artists.
-  tags: [grant-administration, arts-administration, community]
-  skills: [skill.grant-administration, skill.arts-administration]
-  audience: [art-grant, nonprofit]
-  themes: [service, community-building]
-  verified: true
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.base-arts-coordinator (volunteer)
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.base-arts-countertechnique
-  role_id: role.base-arts-coordinator
-  text: >
-    Made Countertechnique classes available to Seattle artists by inviting and
-    hosting faculty from San Francisco; underwrote a scholarship and work-study
-    program to subsidize enrollment.
-  tags: [arts-administration, community, organizing, event-production]
-  skills: [skill.arts-administration, skill.event-production]
-  audience: [art-grant, residency]
-  themes: [community-building, service]
-  verified: true
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.velocity-production (volunteer)
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.velocity-gala
-  role_id: role.velocity-production
-  text: >
-    Contributed to collaborative planning for fundraising galas raising up to
-    $500k; partnered with Velocity to approach individual patrons to fund new
-    production grants for emerging dance artists.
-  tags: [arts-administration, event-production, community]
-  skills: [skill.arts-administration, skill.stakeholder-management]
-  audience: [art-grant, nonprofit]
-  themes: [community-building, service]
-  metrics: [funds-raised]
-  verified: true
-  status: archived  # superseded by bullet.velocity-gala-v2 (2026-10-22 site register pass)
 
 - id: bullet.velocity-gala-v2
   role_id: role.velocity-production
   text: >
-    Helped plan fundraising galas that raised up to $500k. Approached individual
-    patrons with Velocity to fund production grants for emerging dance artists.
+    Helped plan fundraising galas that raised up to $500k. Approached individual patrons
+    with Velocity to fund production grants for emerging dance artists.
   tags: [arts-administration, event-production, community]
   skills: [skill.arts-administration, skill.stakeholder-management]
-  audience: [art-grant, nonprofit]
-  themes: [community-building, service]
+  audience: [arts-admin]
   metrics: [funds-raised]
   status: active
-
-- id: bullet.velocity-documentary
-  role_id: role.velocity-production
-  text: >
-    Produced multi-camera documentaries and sound design files on QLab for
-    Velocity Dance Center's dance events.
-  tags: [documentary, video-direction, sound-design, event-production]
-  skills: [skill.video-production, skill.sound-design]
-  audience: [art-grant, creative, residency]
-  themes: [craft, design]
-  verified: true
-  status: active
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.cafe-suspiro-biz-dev
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.suspiro-sales-analysis
-  role_id: role.cafe-suspiro-biz-dev
-  text: >
-    Analyzed 2023 sales (~$150k gross) for trends; developed strategic plan
-    targeting 50%+ growth in 2024.
-  tags: [data-analysis, budget-management]
-  skills: [skill.data-analysis]
-  audience: [exec]
-  themes: [research-to-decision]
-  metrics: [sales-volume]
-  verified: true
-  status: active
-- id: bullet.suspiro-gp-optimization
-  role_id: role.cafe-suspiro-biz-dev
-  text: >
-    Identified menu items under 0.7 gross-profit margin and ran a profitability
-    analysis of the owner's best-selling, most-focused items; recommended adjusting
-    recipes, pricing, and sales mix toward comparable higher-margin items to lift
-    overall profit margin from ~40% toward 60%.
-  tags: [data-analysis, budget-management, process-improvement]
-  skills: [skill.data-analysis, skill.budget-management]
-  audience: [exec]
-  themes: [research-to-decision]
-  metrics: ["profit margin ~40% → target 60%"]
-  verified: true
-  status: archived  # superseded by bullet.suspiro-gp-optimization-v2 (2026-10-22 site register pass)
-
-- id: bullet.suspiro-gp-optimization-v2
-  role_id: role.cafe-suspiro-biz-dev
-  text: >
-    Found the menu items under a 0.7 gross-profit margin and ran a profitability
-    analysis on the owner's best sellers. Recommended recipe, price and sales-mix
-    changes to move overall margin from about 40% toward 60%.
-  tags: [data-analysis, budget-management, process-improvement]
-  skills: [skill.data-analysis, skill.budget-management]
-  audience: [exec]
-  themes: [research-to-decision]
-  metrics: [profit margin ~40% → target 60%]
-  status: active
-
-- id: bullet.suspiro-barista
-  role_id: role.cafe-suspiro-biz-dev
-  text: >
-    Made custom, luxury espresso drinks in a laid-back environment, covering up to
-    75–100 customers daily.
-  tags: [hospitality]
-  skills: []
-  audience: [general]
-  themes: [service, craft]
-  metrics: ["up to 75–100 customers/day"]
-  verified: false
-  status: archived  # hidden from renders 2026-10-22 (Dyl: go all) — barista duty was printing under the Business Development Consultant role on the All panel
-
-# ═══════════════════════════════════════════════════════════════════════════════
-# role.crfw-archive-lead (volunteer / independent estate project)
-# Added 2026-09-02 from the CRFW Résumé Work Inventory.
-# NAMING RULE: never name the subject or the family relationship in bullet text.
-# CLAIMS CEILING: "designed / specified / directed / verified" for engineering;
-# "shipped / live" only for the site, domain, audio bucket, manifest, vault,
-# triage and quarantine. Everything else is "designed", "scoped", or
-# "runbook written". Never claim hand-authored code volume.
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.crfw-archive-manifest
-  role_id: role.crfw-archive-lead
-  text: >
-    Inventoried a 304 GB, 48,538-file digital estate into a queryable SQLite
-    manifest with SHA-256 fixity on all 35,866 on-disk files, surfacing 179 GB
-    that existed only as cloud placeholders as the archive's largest custody risk.
-  variants:
-    - audience: exec
-      text: >
-        Turned an undocumented 304 GB inheritance into a measured, checksummed
-        asset register, and identified the single largest risk of permanent loss.
-  tags: [digital-preservation, data-analysis, infrastructure]
-  skills: [skill.digital-preservation, skill.data-modeling]
-  audience: [tech, product, art-grant, nonprofit]
-  themes: [memory, 0-to-1, research-to-decision]
-  metrics: [volume, file-count, coverage]
-  verified: true
-  status: archived  # superseded by bullet.crfw-archive-manifest-v2 (2026-10-22 site register pass)
-
-- id: bullet.crfw-archive-manifest-v2
-  role_id: role.crfw-archive-lead
-  text: >
-    Inventoried a 304 GB, 48,538-file digital estate into a SQLite manifest, with
-    SHA-256 checksums on the 35,866 files actually on disk. 179 GB existed only as
-    cloud placeholders; that was the archive's biggest custody risk.
-  tags: [digital-preservation, data-analysis, infrastructure]
-  skills: [skill.digital-preservation, skill.data-modeling]
-  audience: [tech, product, art-grant, nonprofit]
-  themes: [memory, 0-to-1, research-to-decision]
-  metrics: [volume, file-count, coverage]
-  status: active
-
-- id: bullet.crfw-quarantine-provenance
-  role_id: role.crfw-archive-lead
-  text: >
-    Moved 32,652 files (17.7 GB) into quarantine across five batches under a
-    never-delete rule, logging every original path so any decision stays
-    reversible; re-pathed the entire archive and repointed every tool and
-    catalog entry with zero stale references.
-  tags: [digital-preservation, process-improvement, infrastructure]
-  skills: [skill.digital-preservation, skill.process-improvement]
-  audience: [tech, product, nonprofit, art-grant]
-  themes: [memory, craft]
-  metrics: [file-count, error-rate]
-  verified: true
-  status: archived  # superseded by bullet.crfw-quarantine-provenance-v2 (2026-10-22 site register pass)
-
-- id: bullet.crfw-quarantine-provenance-v2
-  role_id: role.crfw-archive-lead
-  text: >
-    Moved 32,652 files (17.7 GB) into quarantine in five batches. Nothing was
-    deleted and every original path was logged, so any decision can be reversed. Re-
-    pathed the whole archive and repointed every tool and catalog entry.
-  tags: [digital-preservation, process-improvement, infrastructure]
-  skills: [skill.digital-preservation, skill.process-improvement]
-  audience: [tech, product, nonprofit, art-grant]
-  themes: [memory, craft]
-  metrics: [file-count, error-rate]
-  status: active
-
-- id: bullet.crfw-vault-schema
-  role_id: role.crfw-archive-lead
-  text: >
-    Designed a 2,300-record knowledge base across 18 entity types as the archive's
-    single source of truth — YAML schema with provenance, confidence, sensitivity
-    tiers and a publish gate — so the public site, database and browsable explorer
-    all regenerate from it rather than being edited by hand.
-  variants:
-    - audience: product
-      text: >
-        Established one source of truth for 2,300 records and made every downstream
-        surface a regenerated projection of it, eliminating drift between them.
-  tags: [digital-preservation, data-analysis, program-design]
-  skills: [skill.data-modeling, skill.digital-preservation]
-  audience: [tech, product, academic, art-grant]
-  themes: [0-to-1, craft, memory]
-  metrics: [record-count]
-  verified: true
-  status: archived  # superseded by bullet.crfw-vault-schema-v2 (2026-10-22 site register pass)
 
 - id: bullet.crfw-vault-schema-v2
   role_id: role.crfw-archive-lead
   text: >
-    Designed the archive's knowledge base: 2,300 records across 18 entity types,
-    each with provenance, confidence, a sensitivity tier and a publish gate. The
-    public site, the database and the explorer are all generated from it.
+    Designed the archive's 2,300-record catalog, each record with its provenance and a
+    publish gate, and a custody handoff gated on a non-technical family member using it
+    unaided.
   tags: [digital-preservation, data-analysis, program-design]
   skills: [skill.data-modeling, skill.digital-preservation]
-  audience: [tech, product, academic, art-grant]
-  themes: [0-to-1, craft, memory]
-  metrics: [record-count]
+  audience: [trust-safety, pm, arts-admin, academic]
+  metrics: [record-count, volume, cost, file-count, coverage, error-rate]
   status: active
-
-- id: bullet.crfw-content-policy
-  role_id: role.crfw-archive-lead
-  text: >
-    Authored and enforced the publishing policy for a dead person's personal
-    material: verbatim-only sourcing, no machine-generated interpretation, and
-    privacy holds on 89 of 866 archived posts because they named living people
-    who had not consented — shipping 1,420 pages with zero restricted content
-    reaching the public build.
-  variants:
-    - audience: clinical
-      text: >
-        Wrote and enforced the rules governing what may be published from a
-        deceased person's private material, including consent routing for third
-        parties named in it and a default of withholding when consent is unclear.
-  tags: [trust-and-safety, policy-design, digital-preservation]
-  skills: [skill.content-policy-triage]
-  audience: [tech, product, clinical, nonprofit, academic]
-  themes: [service, craft, resilience]
-  metrics: [coverage, error-rate]
-  verified: true
-  status: archived  # superseded by bullet.crfw-content-policy-v2 (2026-10-22 site register pass)
 
 - id: bullet.crfw-content-policy-v2
   role_id: role.crfw-archive-lead
   text: >
-    Wrote the publishing policy for a dead person's personal material: quote it
-    verbatim, no machine interpretation, and hold anything that names a living
-    person who hasn't consented. 89 of 866 posts stayed private. 1,420 pages shipped
-    with none of them in it.
+    Wrote and enforced the publishing rules for a deceased artist's personal material,
+    holding back posts that named living people without consent. 1,420 pages shipped at
+    crfw.place without them.
   tags: [trust-and-safety, policy-design, digital-preservation]
   skills: [skill.content-policy-triage]
-  audience: [tech, product, clinical, nonprofit, academic]
-  themes: [service, craft, resilience]
-  metrics: [coverage, error-rate]
+  audience: [trust-safety, pm, academic]
+  metrics: [coverage, error-rate, page-count]
   status: active
-
-- id: bullet.crfw-voice-memo-triage
-  role_id: role.crfw-archive-lead
-  text: >
-    Classified 317 private voice recordings for type and sensitivity against
-    written handling rules — never characterize the subject's state of mind, flag
-    rather than interpret, describe in eight words or fewer, name no living
-    person — escalating 21 files to human review and producing an access tier
-    recommendation of none-by-default for public.
-  variants:
-    - audience: clinical
-      text: >
-        Built and applied a sensitivity triage for 317 private recordings,
-        including handling rules for slurs and self-harm references, with explicit
-        escalation to a human reader rather than an automated ruling.
-  tags: [trust-and-safety, policy-design, digital-preservation]
-  skills: [skill.content-policy-triage, skill.agent-direction]
-  audience: [tech, product, clinical, academic, nonprofit]
-  themes: [service, resilience, memory]
-  metrics: [file-count, coverage]
-  verified: true
-  status: archived  # superseded by bullet.crfw-voice-memo-triage-v2 (2026-10-22 register pass)
 
 - id: bullet.crfw-voice-memo-triage-v2
   role_id: role.crfw-archive-lead
   text: >
-    Wrote the handling rules for 317 private voice recordings: flag, don't
-    interpret; name no living person. Directed the classification pass across
-    isolated review agents. Escalated 21 to human review. Recommended no public
-    access by default.
+    Wrote the handling rules for 317 private recordings: flag, don't interpret. AI
+    agents ran the first pass under them, and I read the ones they escalated.
   tags: [trust-and-safety, policy-design, digital-preservation]
   skills: [skill.content-policy-triage, skill.agent-direction]
-  audience: [tech, product, clinical, academic, nonprofit]
-  themes: [service, resilience, memory]
+  audience: [trust-safety, pm, academic]
   metrics: [file-count, coverage]
   status: active
-
-
-- id: bullet.crfw-site-shipped
-  role_id: role.crfw-archive-lead
-  text: >
-    Shipped the public archive at crfw.place — 1,420 pages generated from the
-    catalog through a Python content pipeline, deployed on Cloudflare Pages, with
-    the custom domain, apex and www redirect and canonical URLs configured and
-    externally verified the same day.
-  variants:
-    - audience: exec
-      text: >
-        Took an inaccessible private archive to a live public site with a custom
-        domain, cutting the information architecture to five entry points a
-        non-technical visitor can navigate.
-  tags: [infrastructure, programming, digital-preservation]
-  skills: [skill.cloud-infrastructure]
-  audience: [tech, product, creative, art-grant, bio]
-  themes: [0-to-1, craft, design]
-  metrics: [page-count]
-  verified: true
-  status: active
-
-- id: bullet.crfw-scope-reduction
-  role_id: role.crfw-archive-lead
-  text: >
-    Retired a working 193-commit site after recognizing it had outgrown a single
-    maintainer, and deliberately replaced it with a smaller system organized
-    around five entry points — trading built features for something that can be
-    operated by someone other than its author.
-  variants:
-    - audience: product
-      text: >
-        Chose to replace a shipped system I had built with a simpler one, on the
-        grounds that maintainability by a non-author mattered more than feature
-        coverage.
-  tags: [process-improvement, project-management, program-design]
-  skills: [skill.project-management]
-  audience: [tech, product, exec, leadership]
-  themes: [research-to-decision, craft, reinvention]
-  verified: true
-  status: active
-- id: bullet.crfw-audio-hosting
-  role_id: role.crfw-archive-lead
-  text: >
-    Stood up object storage serving 848 verified audio files (3.4 GB) to the
-    public archive, building two upload paths to work around cloud-placeholder
-    files and verifying every object against its source size with zero mismatches.
-  tags: [infrastructure, programming, digital-preservation]
-  skills: [skill.cloud-infrastructure]
-  audience: [tech, product, creative]
-  themes: [craft, tinkering]
-  metrics: [file-count, volume, error-rate]
-  verified: true
-  status: active
-
-- id: bullet.crfw-catalog-reconciliation
-  role_id: role.crfw-archive-lead
-  text: >
-    Reconciled 288 catalogued releases against 57 live on the artist's store by
-    fingerprinting archive folders against published tracklists, establishing a
-    true gap of 15 releases and 59 tracks, and prepared every missing release for
-    upload with lossless conversion, end-to-end decode verification and a
-    facts-only submission sheet citing the source of each date.
-  tags: [digital-preservation, arts-administration, data-analysis]
-  skills: [skill.digital-preservation, skill.arts-administration]
-  audience: [tech, art-grant, creative, nonprofit]
-  themes: [craft, memory]
-  metrics: [record-count]
-  verified: true
-  status: active
-- id: bullet.crfw-video-catalog
-  role_id: role.crfw-archive-lead
-  text: >
-    Built the catalog of record for 581 video works, archived 123 files across
-    eight channels, matched 74 previously unlinked videos to catalog entries, and
-    recovered two works an earlier inventory had declared nonexistent — including
-    identifying an installation built from the artist's proposal after his death.
-  tags: [digital-preservation, documentary, time-based-media, data-analysis]
-  skills: [skill.digital-preservation]
-  audience: [art-grant, creative, tech, academic]
-  themes: [memory, craft]
-  metrics: [record-count, file-count]
-  verified: true
-  status: active
-
-- id: bullet.crfw-custody-plan
-  role_id: role.crfw-archive-lead
-  text: >
-    Designed the custody handoff that removes me as the archive's single point of
-    failure: a three-copy backup model with four access tiers, a 193.5 GB cloud
-    migration runbook with a cost model, account-recovery hardening across roughly
-    15 platform identities sequenced by irreversibility, and a catalog service
-    gated on a non-technical family member being able to use it unaided.
-  variants:
-    - audience: exec
-      text: >
-        Planned business continuity for an archive whose only operator was me —
-        ownership transfer, recovery paths, and a usability gate before the paid
-        account can be cancelled.
-  tags: [infrastructure, digital-preservation, project-management, stakeholder-management]
-  skills: [skill.digital-preservation, skill.cloud-infrastructure, skill.project-management]
-  audience: [tech, product, exec, leadership, nonprofit]
-  themes: [service, research-to-decision, resilience]
-  metrics: [volume, cost]
-  verified: true
-  status: active
-- id: bullet.crfw-agent-direction
-  role_id: role.crfw-archive-lead
-  text: >
-    Ran the build by directing AI coding agents as the execution layer — writing
-    the operating protocols, hard rules and review queues they work inside,
-    fanning sensitive work out to isolated sub-agents, and scheduling weekly
-    unattended integrity sweeps that report into a session journal.
-  variants:
-    - audience: tech
-      text: >
-        Directed AI coding agents through written protocols and hard rules rather
-        than hand-authoring the code, including a verify-external-state-before-
-        acting rule added after catching three sessions of unverified claims.
-  tags: [agent-direction, ai-tooling, automation, process-improvement]
-  skills: [skill.agent-direction, skill.ai-llm-systems]
-  audience: [tech, product, exec, leadership]
-  themes: [tinkering, curiosity, craft]
-  verified: true
-  status: active
-- id: bullet.crfw-stakeholder-family
-  role_id: role.crfw-archive-lead
-  text: >
-    Managed a bereaved family as the project's stakeholders and reviewers — running
-    two rounds of feedback with the artist's mother, setting up a story-intake
-    channel that defaults to unpublished and forbids automated outreach to
-    grieving people, and drafting the approaches to collaborators, a photographer
-    and a music writer.
-  tags: [stakeholder-management, trust-and-safety, community, arts-administration]
-  skills: [skill.stakeholder-management, skill.content-policy-triage]
-  audience: [clinical, nonprofit, exec, leadership, art-grant, bio]
-  themes: [service, community-building, resilience]
-  verified: true
-  status: archived  # superseded by bullet.crfw-stakeholder-family-v2 (2026-10-22 site register pass)
 
 - id: bullet.crfw-stakeholder-family-v2
   role_id: role.crfw-archive-lead
   text: >
-    The project's stakeholders and reviewers are a bereaved family. Ran two rounds
-    of feedback with the artist's mother. Set up a story-intake channel that
-    defaults to unpublished and never contacts grieving people automatically.
-    Drafted the approaches to a photographer and a music writer.
-  tags: [stakeholder-management, trust-and-safety, community, arts-administration]
+    Ran two feedback rounds with the bereaved family who review the project, and set up
+    a story-intake channel that defaults to unpublished and never contacts grieving
+    people automatically.
+  tags: [trust-and-safety, community, arts-administration]
   skills: [skill.stakeholder-management, skill.content-policy-triage]
-  audience: [clinical, nonprofit, exec, leadership, art-grant, bio]
-  themes: [service, community-building, resilience]
+  audience: [trust-safety, pm, arts-admin, bio]
   status: active
 
 - id: bullet.crfw-program-ops
   role_id: role.crfw-archive-lead
   text: >
-    Ran the program on a self-updating status board with a dependency graph,
-    computed milestones and an explicit list of decisions only the owner can make,
-    backed by session journals, review queues and runbooks ordered by
-    irreversibility so a stranger could pick up any subsystem.
-  tags: [project-management, process-improvement, program-design, agent-direction]
+    Ran the build by directing AI coding agents under written protocols and hard rules,
+    from a status board that listed the decisions only the owner could make.
+  tags: [project-management, program-design, agent-direction]
   skills: [skill.project-management, skill.agent-direction]
-  audience: [tech, product, exec, leadership, nonprofit]
-  themes: [craft, research-to-decision]
+  audience: [trust-safety, pm, arts-admin]
   verified: true
   status: active
 
-# ═══════════════════════════════════════════════════════════════════════════════
-# DRAFTS — voice memo 2026-09-02 (Anthropic a21/a19 prompt set)
-# Appended by Claude via the cv-dump-flow. All status: draft, verified: false
-# until Dyl confirms. Open questions are in each entry's notes:. Raw transcript:
-# research/voice-memo_2026-09-02_anthropic-prompt.md
-# ═══════════════════════════════════════════════════════════════════════════════
-
-- id: bullet.prc-referral-triage-board
-  role_id: role.prc-baker-intake
-  text: >
-    Built the referral triage board leadership worked from each morning: every open
-    referral with its age, its source (inpatient units needing to discharge and jails
-    took priority), the client's housing status, and which of the required clearances
-    (medical, TB, Medi-Cal authorization) were still missing. Target was a wait under a
-    month. Refreshed each morning and cross-checked against live Epic.
-  tags: [health-it, intake-assessment, data-analysis, process-improvement, policy-design]
-  skills: [skill.data-analysis, skill.process-improvement, skill.clinical-data-translation, skill.program-design]
-  audience: [clinical, exec, leadership, nonprofit, civic, tech, product]
-  themes: [research-to-decision, 0-to-1]
-  metrics: ["referral-to-admission ~6 weeks → ~3 weeks in some cases", "~1 week → days when a bed was open", "wait target < 1 month"]
-  verified: false
-  status: draft
 - id: bullet.prc-referral-followup-rule
   role_id: role.prc-baker-intake
   text: >
-    Wrote the rules the intake team applied to every referral: a 72-business-hour
-    rule (no response from a house on a bed review in three business days triggers a
-    follow-up) and an if-then screening path (specific histories — violence, severe
-    substance use, particular diagnoses — trigger an additional check or interview
-    before admission).
-  tags: [intake-assessment, policy-design, process-improvement, compliance]
+    Wrote the rules the intake team applied to every referral, from an answer within 24
+    business hours to a risk-history screen that called for notes or a second visit.
+  tags: [intake-assessment, policy-design, compliance]
   skills: [skill.program-design, skill.process-improvement, skill.clinical-intake]
-  audience: [clinical, nonprofit, tech, product, leadership]
-  themes: [research-to-decision, craft]
-  metrics: ["72-business-hour follow-up rule"]
+  audience: [trust-safety, health-ops, clinical, pm]
+  metrics: ["72-business-hour follow-up rule", "referral receipt confirmed within 24 business hours"]
   verified: false
-  status: draft
+  status: active
+
 - id: bullet.prc-data-verification
   role_id: role.prc-baker-intake
   text: >
-    Kept the intake board honest three ways: a checksum on the form that flagged totals
-    that could not be right, a daily match against Epic census, and source-level
-    verification with the agency data team when anything disagreed. The one recurring
-    error source was referrers using decommissioned fax numbers; fixed by publishing the
-    current submission path and a named contact on the website so referrers could
-    confirm their own submissions.
-  tags: [health-it, data-analysis, compliance, process-improvement]
+    Kept the intake board honest three ways: a checksum on the form, a daily match
+    against Epic census, and the data team's records when the two disagreed.
+  tags: [health-it, data-analysis, compliance]
   skills: [skill.data-analysis, skill.process-improvement, skill.clinical-data-translation]
-  audience: [tech, product, exec, clinical]
-  themes: [research-to-decision, craft]
+  audience: [trust-safety, health-ops, pm]
   verified: false
-  status: draft
+  status: active
 
-- id: bullet.prc-overflow-routing
-  role_id: role.prc-baker-intake
-  text: >
-    Used the forecast to run intake week to week: light weeks went to preparing future
-    intakes, heavy weeks to assessments in front of us, and referrals past forecast
-    capacity went to a partner provider through a standing weekly meeting.
-  tags: [intake-assessment, stakeholder-management, process-improvement]
-  skills: [skill.process-improvement, skill.stakeholder-management, skill.case-management]
-  audience: [clinical, nonprofit, exec, leadership]
-  themes: [research-to-decision, scaling]
-  verified: false
-  status: draft
-- id: bullet.prc-packet-consolidation
-  role_id: role.prc-baker-intake
-  text: >
-    Cut the referral packet from a 13–14 page handwritten fax to a consolidated form
-    sent by email, with receipt confirmed within 24 hours. Removed the fields repeated
-    across forms, trained clinicians across the agency on email, OneDrive, and PHI
-    handling, and kept accepting fax from long-tenured clinicians as long as a director
-    emailed to confirm. Followed up at a few weeks and then monthly, tightening and
-    publishing the instructions each round.
-  tags: [process-improvement, stakeholder-management, intake-assessment, compliance]
-  skills: [skill.process-improvement, skill.change-management, skill.stakeholder-management, skill.hipaa-compliance]
-  audience: [clinical, nonprofit, exec, leadership, product, tech]
-  themes: [research-to-decision, people-development, service]
-  metrics: ["13–14 page packet → consolidated form", "receipt confirmed < 24h"]
-  verified: false
-  status: draft
 - id: bullet.prc-incomplete-referral-enforcement
   role_id: role.prc-baker-intake
   text: >
-    Held the line on incomplete referrals, including from the agency's own acute units,
-    against real pressure to get people off the street faster. An admission without
-    Medi-Cal enrollment and TB/COVID clearance meant the client's case workers could not
-    reach them and their benefits could lapse; the rule protected the client's continuity
-    of care, not just the billing.
+    Held the line on incomplete referrals, even from the agency's own acute units,
+    against real pressure to get people off the street faster.
   tags: [intake-assessment, policy-design, compliance, case-management]
   skills: [skill.clinical-intake, skill.program-design, skill.case-management]
-  audience: [clinical, nonprofit, tech, product, leadership]
-  themes: [service, research-to-decision]
+  audience: [trust-safety, health-ops, clinical, pm]
   verified: false
-  status: draft
-- id: bullet.prc-leadership-presentations
-  role_id: role.prc-baker-intake
-  text: >
-    Presented the intake workflow and the board to senior leadership including the CEO
-    and the leadership of all four houses, and separately to the full staff of the
-    agency's acute unit, the most frequent internal referral source.
-  tags: [stakeholder-management, group-facilitation, process-improvement]
-  skills: [skill.stakeholder-management, skill.people-development]
-  audience: [exec, leadership, clinical, nonprofit]
-  themes: [people-development, research-to-decision]
-  verified: false
-  status: draft
+  status: active
 
 - id: bullet.baaahs-hr-crisis-night
   role_id: role.baaahs-harm-reduction
   text: >
-    Led the response when rangers called for help with a participant who was delirious
-    and unaware of their surroundings, moving in a way that risked harm. With a partner,
-    contained the space away from hazards and other participants, used their name,
-    mirrored their language, redirected when they tried to leave, and got water into
-    them until they calmed and slept under watch. Debriefed the shaken rangers that
-    night, brought in an attending physician to talk through likely cause and protocol,
-    and followed up with the participant after the event.
+    Led the response one night when rangers called for help with a delirious
+    participant, then debriefed the shaken rangers that night.
   tags: [harm-reduction, crisis-response, substance-use, peer-support, leadership]
   skills: [skill.harm-reduction, skill.crisis-communication, skill.people-development]
-  audience: [clinical, nonprofit, tech, product]
-  themes: [harm-reduction, service]
+  audience: [trust-safety, health-ops, clinical]
   verified: false
-  status: draft
+  status: active
 
-- id: bullet.baaahs-hr-aftercare
-  role_id: role.baaahs-harm-reduction
-  text: >
-    After hard events, rangers got a guaranteed check-in, outreach from a clinician or
-    clinician-in-training, and crisis-line information (988) in hand.
-  tags: [harm-reduction, peer-support, people-development, program-design]
-  skills: [skill.harm-reduction, skill.people-development, skill.program-design]
-  audience: [clinical, nonprofit, tech, product, leadership]
-  themes: [harm-reduction, people-development]
-  verified: false
-  status: draft
-- id: bullet.jump450-airtable-pipeline
-  role_id: role.jump450-spm
-  text: >
-    Built the Airtable layer behind the Wegmans reporting stack: linked tables and a
-    Slack-fed ingest that filed data and creative into the shared drive Tableau read
-    from. Specified the Airtable-to-Tableau API connection and the back-end model,
-    built by the technical team, so reporting could slice by any Wegmans identifier —
-    store, time, brand — without a new build per request.
-  tags: [data-analysis, automation, process-improvement, project-management]
-  skills: [skill.pm-tooling, skill.workflow-automation, skill.data-modeling, skill.martech-analytics]
-  audience: [tech, product, exec]
-  themes: [tinkering, scaling]
-  verified: false
-  status: draft
 - id: bullet.jump450-roi-attribution-fix
   role_id: role.jump450-spm
   text: >
-    Caught a too-good number before the client acted on it. After sales data was
-    joined to campaign spend, ROI came back far above expectation and Wegmans was
-    ready to celebrate. Traced it to attribution against total spend instead of
-    per-product spend, had IT flag and exclude awareness-only campaigns from sales
-    ROI, and re-tied sales to the right campaigns. The corrected ROI was lower but
-    real, and it surfaced a product nobody had noticed as a winner.
-  tags: [data-analysis, process-improvement, stakeholder-management]
+    With the account lead, caught a too-good ROI number before Wegmans acted on it. The
+    corrected figure was lower but real, and it surfaced a product nobody had noticed as
+    a winner.
+  tags: [data-analysis]
   skills: [skill.data-analysis, skill.martech-analytics, skill.stakeholder-management, skill.data-modeling]
-  audience: [tech, product, exec, leadership]
-  themes: [research-to-decision, craft]
+  audience: [pm]
   verified: false
-  status: draft
+  status: active
+
+- id: bullet.prc-referral-outreach
+  role_id: role.prc-baker-intake
+  text: >
+    Did outreach to referral sites and insurers, including Kaiser, and was the main
+    point of contact for outside agencies sending referrals.
+  tags: [outreach, intake-assessment]
+  skills: [skill.community-outreach, skill.stakeholder-management]
+  audience: [health-ops, clinical]
+  verified: true
+  status: active
+
+- id: bullet.sgic-provider-outreach
+  role_id: role.pau-sgic-trainee
+  text: >
+    Cold-called and emailed about 10 providers, a few listservs, and community
+    organizations that refer low-income people to therapy, to bring clients to the
+    clinic.
+  tags: [outreach]
+  skills: [skill.community-outreach]
+  audience: [health-ops, clinical]
+  verified: true
+  status: active
+
+- id: bullet.jump450-pandemic-supervision
+  role_id: role.jump450-spm
+  text: >
+    Supervised five to eight people through the pandemic. Early on we met daily on the
+    one big thing for the day, with room to talk about emotions.
+  tags: [leadership, mentorship]
+  skills: [skill.people-development]
+  audience: [pm]
+  metrics: ["team of 5–8"]
+  verified: false
+  status: active
+
+- id: bullet.sleep-nod-crew-timesheets
+  role_id: role.sleep-nod-producer
+  text: >
+    Hired and supervised paid crews: producers, camera people, and sound staff. Built
+    their schedules and approved their timesheets for pay.
+  tags: [event-production, budget-management, leadership]
+  skills: [skill.event-production, skill.budget-management]
+  audience: [pm, arts-production]
+  verified: true
+  status: active
+
+- id: bullet.edelman-hours-audit
+  role_id: role.edelman-spm
+  text: >
+    Audited work logs against logged hours for suspicious discrepancies and suspicious
+    sameness, and approved timesheets for pay.
+  tags: [compliance, data-analysis, trust-and-safety]
+  skills: [skill.data-analysis]
+  audience: [trust-safety, pm]
+  verified: true
+  status: active
+
+- id: bullet.fc-facilities-coordination
+  role_id: role.future-colossal-cpm
+  text: >
+    Traveled nationally to manage onsite staff and vendor installs, coordinating power,
+    network, hardware and facilities with each client's building managers.
+  tags: [immersive, project-management]
+  skills: [skill.event-production, skill.stakeholder-management, skill.project-management]
+  audience: [pm, arts-production]
+  verified: false
+  status: active
+
+- id: bullet.sleep-nod-worth-my-salt-qlab
+  role_id: role.sleep-nod-producer
+  text: >
+    Designed sound in QLab for dance, including Cherdonna's Worth My Salt (about 70 to
+    80 cues) and Whim W'Him's A Disagreeable Tale of Duplicity, a Prokofiev remix.
+  tags: [sound-design, performance, time-based-media]
+  skills: [skill.sound-design, skill.qlab]
+  audience: [arts-production, arts-admin]
+  metrics: ["about 70 to 80 QLab cues (his estimate)", "about 15 QLab cues", "mixers up to eight channels"]
+  verified: false
+  status: active
+
+- id: bullet.factsf-stage-manager-summer-dance-lab
+  role_id: role.sleep-nod-producer
+  text: >
+    Stage managed for dance projects for FACT/SF, including Summer Dance Lab in August
+    2018.
+  tags: []
+  skills: []
+  audience: [arts-production]
+  verified: false
+  status: active
+
+- id: bullet.base-arts-volunteer-coordination
+  role_id: role.base-arts-coordinator
+  text: >
+    Coordinated volunteers to set up, monitor, and tear down live events and
+    fundraisers.
+  tags: []
+  skills: []
+  audience: [arts-production, arts-admin]
+  verified: false
+  status: active
+  visibility: public
+
+- id: bullet.ten-degrees-events
+  role_id: role.ten-degrees-events
+  text: >
+    Did weddings, event management, and catering.
+  tags: [event-production, hospitality]
+  skills: [skill.event-production]
+  audience: [arts-production]
+  status: active
+  visibility: public

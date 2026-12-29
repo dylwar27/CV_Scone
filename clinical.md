@@ -22,11 +22,12 @@ permalink: /clinical/
   <article class="entry">
     <div class="entry__when">Sep 2026 &ndash; Present</div>
     <div class="entry__body">
-      <h3 class="entry__title">MFT Trainee</h3>
-      <p class="entry__org">Sexual and Gender Identities Clinic, Palo Alto University</p>
-      <p class="entry__meta">Mountain View, CA</p>
+      <h3 class="entry__title">Unlicensed Marriage and Family Therapist Trainee</h3>
+      <p class="entry__org">Palo Alto University, Sexual and Gender Identities Clinic (SGIC)</p>
+      <p class="entry__meta">Supervised by a Licensed Psychologist, License #36631. Mountain View, CA</p>
       <ul>
-        <li>Run intake assessments for new clients using the DASS-21 and OQ-45, see individual clients, and write the progress note for each session under two licensed psychologists.</li>
+        <li>Run and shadow intake assessments for new clinic clients using the DASS-21 and OQ-45.</li>
+        <li>See three individual therapy clients under weekly triadic and group supervision by two licensed psychologists (CA #36631, #32558), and write the progress note for each session.</li>
         <li>Train and practice in Acceptance and Commitment Therapy (ACT).</li>
       </ul>
     </div>
@@ -39,25 +40,24 @@ permalink: /clinical/
       <p class="entry__org">PRC Baker Places</p>
       <p class="entry__meta">San Francisco, CA</p>
       <ul>
-        <li>Ran intake for four residential houses: 32&ndash;48 assessments a month, mostly at jails and hospitals, administering ANSA, AOA-07, SDOH, MSE, and ACE assessments, each written into a treatment plan.</li>
-        <li>Digitized intake and referral tracking. Average bed utilization rose from 62% to over 78%.</li>
-        <li>Replaced a fax-based referral process across four houses, partner jails, and SF DPH with a digital workflow: online forms, Teams routing, and the agency&rsquo;s referral database, which I extended to carry it. Placements got 25&ndash;50% faster and missed referrals dropped to near zero.</li>
-        <li>Rebuilt the bed census as a forecast: stays bucketed at 45, 90, and 120 days, joined to clearance and authorization records so each referral showed what was still missing. Refreshed daily and read by the CEO, clinical leadership, and SF DPH.</li>
-        <li>Turned Medi-Cal medical-necessity rules into criteria and templates clinicians could apply, audited against them, and fixed what failed. No client of mine went unbilled for want of documentation.</li>
-        <li>Served as the site&rsquo;s Epic resource: wrote its template and SmartPhrase library and trained three clinicians on documentation workflows.</li>
+        <li>Ran intake for four residential houses: 32&ndash;48 assessments a month at jails, hospitals and inpatient clinics, using the ANSA, AOA-07, SDOH, MSE and ACE.</li>
+        <li>Raised average bed utilization from about 62% to 78%+, against a contract that paid for up to 80%, and set the agency up for a higher cap the next year.</li>
+        <li>Built the digital referral process that moved four houses, partner jails and SF DPH off fax, published on the website and updated each round. Placements got 25&ndash;50% faster.</li>
+        <li>Built the bed forecast, referral board and compliance roll-up as separate reports, later combined into one that leadership carried to SF DPH each morning.</li>
+        <li>Owned documentation compliance for intake: turned Medi-Cal medical-necessity rules into criteria and Epic templates, audited against them and fixed what failed. Trained three clinicians as the site&rsquo;s Epic resource.</li>
       </ul>
     </div>
   </article>
 
   <article class="entry">
-    <div class="entry__when">Jan 2023 &ndash; May 2026</div>
+    <div class="entry__when">Jan 2023 &ndash; Jul 2026</div>
     <div class="entry__body">
       <h3 class="entry__title">Harm Reduction Program Lead</h3>
       <p class="entry__org">BAAAHS and related events</p>
       <p class="entry__meta">San Francisco, CA / festival sites</p>
       <ul>
-        <li>Designed the harm-reduction program for a queer arts community&rsquo;s festivals of 200&ndash;800 people, and trained the volunteers who run it.</li>
-        <li>Wrote the five-tier escalation protocol the team works from, from disoriented-but-well to a 911 call, each tier with a defined response and handoff. It narrowed what volunteers had to carry: stabilize and route, not fix.</li>
+        <li>Designed the harm reduction program for BAAAHS events of 200&ndash;800 people and wrote its five-tier escalation protocol. Changed the plan to contract EMTs after a crisis was covered only by attending doctors.</li>
+        <li>Trained three volunteer rangers in person on the protocol and narrowed their job to stabilize, affirm and route. After hard events, they got a guaranteed check-in.</li>
       </ul>
     </div>
   </article>
@@ -69,7 +69,8 @@ permalink: /clinical/
       <p class="entry__org">Lifelong AIDS Alliance</p>
       <p class="entry__meta">Seattle, WA</p>
       <ul>
-        <li>Ran late-night HIV/STI prevention outreach in bathhouses and bars, made referrals to testing, housing, and support services, and logged venue data for Public Health &ndash; Seattle &amp; King County surveillance.</li>
+        <li>Did late-night HIV/STI prevention outreach in Seattle bathhouses and bars for five years, talking with 20&ndash;50 men a night, with one-on-one harm reduction counseling.</li>
+        <li>Made about 5&ndash;10 referrals a night to STI testing, housing and support services, and signed people up for PrEP trials before PrEP was approved.</li>
       </ul>
     </div>
   </article>
