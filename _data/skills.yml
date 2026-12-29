@@ -7,7 +7,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-05
-  evidence: [role.prc-baker-intake, bullet.prc-referral-intake, role.pau-sgic-trainee, bullet.sgic-intake-assessment]
+  evidence: [role.prc-baker-intake, bullet.prc-referral-intake, bullet.prc-bed-utilization-v2, role.pau-sgic-trainee, bullet.sgic-intake-assessment]
   audience: [clinical, academic]
   visibility: public
   status: active
@@ -16,7 +16,7 @@
   category: technical
   proficiency: expert
   last_used: 2026-05
-  evidence: [role.baaahs-harm-reduction, role.lifelong-outreach, bullet.baaahs-hr-frontline-ranger]
+  evidence: [role.baaahs-harm-reduction, role.lifelong-outreach, bullet.baaahs-hr-escalation-protocol, bullet.baaahs-hr-frontline-ranger, bullet.lifelong-venue-outreach-v2]
   audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
@@ -54,7 +54,7 @@
   category: technical
   proficiency: proficient
   last_used: 2023-09
-  evidence: [role.lifelong-outreach]
+  evidence: [role.lifelong-outreach, bullet.lifelong-venue-outreach-v2, bullet.lifelong-sti-navigation]
   audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
@@ -117,7 +117,7 @@
   category: leadership
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.prc-baker-intake, role.baaahs-harm-reduction, bullet.prc-acting-asst-director]
+  evidence: [role.prc-baker-intake, role.baaahs-harm-reduction, bullet.prc-acting-asst-director, bullet.baaahs-hr-escalation-protocol, bullet.crfw-content-policy-v2]
   audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
@@ -126,7 +126,7 @@
   category: leadership
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.edelman-spm, role.future-colossal-cpm, role.jump450-spm, bullet.edelman-sow-scoping, role.crfw-archive-lead, bullet.crfw-program-ops, bullet.crfw-vault-schema-v2]
+  evidence: [role.edelman-spm, role.future-colossal-cpm, role.jump450-spm, bullet.edelman-sow-scoping, bullet.jump450-pmo-v2, role.crfw-archive-lead, bullet.crfw-program-ops, bullet.crfw-vault-schema-v2]
   audience: [pm]
   visibility: public
   status: active
@@ -154,7 +154,7 @@
   category: leadership
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.edelman-spm, role.future-colossal-cpm, bullet.edelman-sow-scoping, bullet.fc-sow-management, role.crfw-archive-lead]
+  evidence: [role.edelman-spm, role.future-colossal-cpm, bullet.edelman-sow-scoping, bullet.fc-sow-management, role.crfw-archive-lead, bullet.crfw-stakeholder-family-v2]
   audience: [pm]
   visibility: public
   status: active
@@ -163,7 +163,7 @@
   category: technical
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.jump450-spm, role.prc-baker-intake, role.crfw-archive-lead, bullet.crfw-program-ops]
+  evidence: [role.jump450-spm, role.prc-baker-intake, bullet.prc-bed-utilization-v2, bullet.jump450-pmo-v2, bullet.jump450-automation-v2, role.crfw-archive-lead, bullet.crfw-vault-schema-v2, bullet.crfw-program-ops]
   audience: [health-ops, clinical, pm]
   visibility: public
   status: active
@@ -172,7 +172,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.edelman-spm, role.jump450-spm, role.cafe-suspiro-biz-dev, role.prc-baker-intake, bullet.jump450-analytics-report-v2]
+  evidence: [role.edelman-spm, role.jump450-spm, role.cafe-suspiro-biz-dev, role.prc-baker-intake, bullet.edelman-margin-improvement-v2, bullet.jump450-analytics-report-v2, bullet.prc-digital-workflow-v2, bullet.prc-capacity-forecast-v2, bullet.crfw-vault-schema-v2]
   audience: [clinical, pm]
   visibility: public
   status: active
@@ -181,7 +181,7 @@
   category: tool
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-staff-training, bullet.prc-capacity-forecast-v2]
+  evidence: [role.prc-baker-intake, bullet.prc-digital-workflow-v2, bullet.prc-staff-training, bullet.prc-capacity-forecast-v2]
   audience: [health-ops, clinical, pm]
   visibility: public
   status: active
@@ -208,7 +208,7 @@
   category: tool
   proficiency: expert
   last_used: 2022-12
-  evidence: [role.edelman-spm, role.jump450-spm, role.future-colossal-cpm, role.ab-scrum, bullet.fc-sow-management, bullet.ab-team-consolidation]
+  evidence: [role.edelman-spm, role.jump450-spm, role.future-colossal-cpm, role.ab-scrum, bullet.edelman-standup-coaching, bullet.fc-sow-management, bullet.ab-team-consolidation, bullet.jump450-automation-v2]
   audience: [pm]
   visibility: public
   status: active
@@ -217,7 +217,7 @@
   category: tool
   proficiency: proficient
   last_used: 2022-12
-  evidence: [role.edelman-spm, role.jump450-spm, bullet.jump450-analytics-report-v2]
+  evidence: [role.edelman-spm, role.jump450-spm, bullet.edelman-margin-improvement-v2, bullet.jump450-automation-v2, bullet.jump450-analytics-report-v2]
   audience: [pm]
   visibility: public
   status: active
@@ -329,7 +329,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.jump450-spm, bullet.jump450-asset-taxonomy-v2, role.ab-scrum, bullet.ab-routine-consolidation-v2, role.crfw-archive-lead, bullet.crfw-program-ops]
+  evidence: [role.jump450-spm, bullet.jump450-automation-v2, bullet.jump450-asset-taxonomy-v2, role.ab-scrum, bullet.ab-routine-consolidation-v2, role.crfw-archive-lead, bullet.crfw-program-ops]
   audience: [pm]
   visibility: public
   status: active
@@ -338,7 +338,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [project.cv-database, role.crfw-archive-lead, bullet.crfw-program-ops]
+  evidence: [project.cv-database, role.crfw-archive-lead, bullet.crfw-program-ops, bullet.crfw-vault-schema-v2]
   audience: [trust-safety, pm, general]
   visibility: public
   status: active
@@ -356,7 +356,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead]
+  evidence: [role.crfw-archive-lead, bullet.crfw-content-policy-v2, bullet.crfw-voice-memo-triage-v2, bullet.crfw-stakeholder-family-v2]
   audience: [trust-safety, health-ops, clinical, pm, academic]
   visibility: public
   status: active
@@ -374,7 +374,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, bullet.crfw-program-ops, project.cv-database]
+  evidence: [role.crfw-archive-lead, bullet.crfw-program-ops, bullet.crfw-voice-memo-triage-v2, project.cv-database]
   audience: [trust-safety, pm]
   visibility: public
   status: active
@@ -383,7 +383,7 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, project.cv-database]
+  evidence: [role.crfw-archive-lead, bullet.crfw-vault-schema-v2, project.cv-database]
   audience: [pm, academic]
   visibility: public
   status: active
@@ -392,7 +392,7 @@
   category: leadership
   proficiency: proficient
   last_used: 2025-11
-  evidence: [bullet.prc-digital-workflow-v2, bullet.prc-staff-training]
+  evidence: [bullet.prc-digital-workflow-v2, bullet.prc-staff-training, bullet.jump450-automation-v2]
   audience: [health-ops, clinical, pm]
   visibility: public
   status: active
