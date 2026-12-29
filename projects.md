@@ -27,8 +27,8 @@ permalink: /projects/
       <p class="entry__org">Edelman DxI</p>
       <p class="entry__meta">New York, NY</p>
       <ul>
-        <li>Captured requirements, estimated fees, and wrote SOWs for creative, media, and measurement services valued up to $2.2M.</li>
-        <li>Found senior-labor utilization running 10&ndash;15% over target through actual-versus-expected hour analysis in Edelman&rsquo;s reporting platform and Tableau. My staffing recommendations returned it to target, and margin grew 10% year over year.</li>
+        <li>Captured requirements, estimated fees and developed SOWs valued up to $2.2M, and helped onboard and launch the McKinsey account.</li>
+        <li>Found senior-labor utilization running over target and brought the portfolio VP quarterly staffing recommendations. Utilization came back to target and portfolio margin rose 10% year over year.</li>
       </ul>
     </div>
   </article>
@@ -40,8 +40,8 @@ permalink: /projects/
       <p class="entry__org">Anheuser-Busch</p>
       <p class="entry__meta">New York, NY</p>
       <ul>
-        <li>Led the Scrum transition for the Beyond Beer division, consolidating twelve brand teams into one operating unit. The data-gathering-to-insight pipeline fell from about three days to under 24 hours.</li>
-        <li>Trained six teams across the country on agile methodology.</li>
+        <li>Led the Scrum transition for Anheuser-Busch&rsquo;s Beyond Beer division, consolidating its twelve brand teams into one operating unit, and trained teams across the country on agile.</li>
+        <li>Consolidated the division&rsquo;s routines and moved the brand teams off their own spreadsheets into one live view in Azure DevOps. Deliverables and data-to-decision time both fell from about three days to under 24 hours.</li>
       </ul>
     </div>
   </article>
@@ -53,9 +53,9 @@ permalink: /projects/
       <p class="entry__org">Jump450 Media</p>
       <p class="entry__meta">New York, NY</p>
       <ul>
-        <li>Co-founded the agency&rsquo;s project management office.</li>
-        <li>Built a Slack-integrated approval pipeline (Zapier, Airtable) between Wegmans and Jump450. Asset time-to-market fell from 2&ndash;3 weeks to 3&ndash;4 days.</li>
-        <li>Rebuilt campaign reporting in Tableau. Biweekly reports became screenshots instead of hand-gathered decks, saving each team member 4&ndash;6 hours a week.</li>
+        <li>Co-founded the agency PMO with the other senior PMs and the CCO. Documented the practices and shared them across the agency.</li>
+        <li>Built an automated Slack, Zapier and Airtable approval pipeline with Wegmans that cut asset time-to-market from 2&ndash;3 weeks to 3&ndash;4 days.</li>
+        <li>Moved Wegmans reporting off one account manager&rsquo;s Excel file onto an IT-supported Tableau stack in several changes, with a bridge process to make sure we had a source of truth. Saved each team member 4&ndash;6 hours a week.</li>
       </ul>
     </div>
   </article>
@@ -67,8 +67,9 @@ permalink: /projects/
       <p class="entry__org">PRC Baker Places</p>
       <p class="entry__meta">San Francisco, CA</p>
       <ul>
-        <li>Replaced a fax-based referral process across four houses, partner jails, and SF DPH with a digital workflow. Placements got 25&ndash;50% faster; average bed utilization rose from 62% to over 78%.</li>
-        <li>Built the program&rsquo;s utilization reporting, read by agency leadership and SF DPH.</li>
+        <li>Built the digital referral process that moved four houses, partner jails and SF DPH off fax, published on the website and updated each round. Placements got 25&ndash;50% faster.</li>
+        <li>Raised average bed utilization from about 62% to 78%+, against a contract that paid for up to 80%, and set the agency up for a higher cap the next year.</li>
+        <li>Built the bed forecast, referral board and compliance roll-up as separate reports, later combined into one that leadership carried to SF DPH each morning.</li>
       </ul>
     </div>
   </article>
@@ -79,8 +80,7 @@ permalink: /projects/
       <h3 class="entry__title">Project Lead &amp; Digital Archivist</h3>
       <p class="entry__org">CRFW Archive</p>
       <ul>
-        <li>Inventoried and secured a 48,538-file digital estate for an artist&rsquo;s family, with fixity checks on every on-disk file.</li>
-        <li>Designed the knowledge base the public site regenerates from, with sensitivity tiers and a publish gate agreed with the family.</li>
+        <li>Designed the archive&rsquo;s 2,300-record catalog, each record with its provenance and a publish gate, and a custody handoff gated on a non-technical family member using it unaided.</li>
       </ul>
     </div>
   </article>

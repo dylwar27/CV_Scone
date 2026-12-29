@@ -8,35 +8,33 @@ EXPERIENCE
 Unlicensed Marriage and Family Therapist Trainee
 Palo Alto University, Sexual and Gender Identities Clinic (SGIC) · Mountain View, CA | Sep 2026 – present
 Supervised by a Licensed Psychologist, License #36631.
-  - Run intake assessments for new clients using the DASS-21 and OQ-45.
-  - See individual clients for therapy and write the progress note for each session, supervised by two licensed psychologists (CA #36631, #32558).
-  - Train and practice in Acceptance and Commitment Therapy (ACT).
+  - Run and shadow intake assessments for new clinic clients using the DASS-21 and OQ-45.
+  - See three individual therapy clients under weekly triadic and group supervision by two licensed psychologists (CA #36631, #32558), and write the progress note for each session.
 
 Intake Specialist and Residential Counselor
 PRC Baker Places · San Francisco, CA | Feb 2024 – Sep 2025
-  - Ran intake for four residential houses: 32–48 assessments a month, mostly at jails and hospitals, administering ANSA, AOA-07, SDOH, MSE, and ACE assessments, each written into a treatment plan.
-  - Digitized intake and referral tracking. Average bed utilization rose from 62% to over 78%.
-  - Replaced a fax-based referral process across four houses, partner jails, and SF DPH with a digital workflow — online forms, Teams routing, and the agency's referral database, which I extended to carry it. Placements got 25–50% faster and missed referrals dropped to near zero.
-  - Built the program's utilization reporting: same-day census from Epic, longitudinal trends in Access and Excel, read by agency leadership and SF DPH.
-  - Owned documentation compliance for intake. Turned Medi-Cal medical-necessity rules into criteria and templates clinicians could apply, audited against them, and fixed what failed. No client of mine went unbilled for want of documentation.
-  - Served as the site's Epic resource: wrote its template and SmartPhrase library and trained three clinicians on documentation workflows.
+  - Ran intake for four residential houses: 32–48 assessments a month at jails, hospitals and inpatient clinics, using the ANSA, AOA-07, SDOH, MSE and ACE.
+  - Raised average bed utilization from about 62% to 78%+, against a contract that paid for up to 80%, and set the agency up for a higher cap the next year.
+  - Built the digital referral process that moved four houses, partner jails and SF DPH off fax, published on the website and updated each round. Placements got 25–50% faster.
+  - Built the bed forecast, referral board and compliance roll-up as separate reports, later combined into one that leadership carried to SF DPH each morning.
+  - Owned documentation compliance for intake: turned Medi-Cal medical-necessity rules into criteria and Epic templates, audited against them and fixed what failed. Trained three clinicians as the site's Epic resource.
 
 Harm Reduction Program Lead
 BAAAHS and related events · San Francisco, CA / festival sites | Jan 2023 – Jul 2026
-  - Designed the harm-reduction program for a queer arts community's festivals of 200–800 people, and trained the volunteers who run it.
+  - Designed the harm reduction program for BAAAHS events of 200–800 people and wrote its five-tier escalation protocol. Changed the plan to contract EMTs after a crisis was covered only by attending doctors.
 
 Senior Project Manager
 Edelman DxI · New York, NY | Nov 2021 – Dec 2022
-  - Found senior-labor utilization running 10–15% over target through actual-versus-expected hour analysis in Edelman's reporting platform and Tableau. My staffing recommendations returned it to target, and margin grew 10% year over year.
+  - Found senior-labor utilization running over target and brought the portfolio VP quarterly staffing recommendations. Utilization came back to target and portfolio margin rose 10% year over year.
 
 Scrum Master (Consultant)
 Anheuser-Busch · New York, NY | Jul 2021 – Nov 2021
-  - Led the Scrum transition for the Beyond Beer division, consolidating twelve brand teams into one operating unit. The data-gathering-to-insight pipeline fell from about three days to under 24 hours.
-  - Trained six teams across the country on agile methodology.
+  - Led the Scrum transition for Anheuser-Busch's Beyond Beer division, consolidating its twelve brand teams into one operating unit, and trained teams across the country on agile.
+  - Consolidated the division's routines and moved the brand teams off their own spreadsheets into one live view in Azure DevOps. Deliverables and data-to-decision time both fell from about three days to under 24 hours.
 
 Senior Project Manager
 Jump450 Media · New York, NY | Mar 2020 – Jul 2021
-  - Built a Slack-integrated approval pipeline (Zapier, Airtable) between Wegmans and Jump450. Asset time-to-market fell from 2–3 weeks to 3–4 days, with granular data on each asset's social and digital ad performance.
+  - Built an automated Slack, Zapier and Airtable approval pipeline with Wegmans that cut asset time-to-market from 2–3 weeks to 3–4 days.
 
 EARLIER
   2019–2020 — Creative Project Manager, Future Colossal · New York, NY

@@ -42,11 +42,11 @@ layout: default
     <div class="entry__when">Results</div>
     <div class="entry__body">
       <ul>
-        <li>Raised average bed utilization at PRC Baker Places from 62% to over 78% by digitizing intake and referral tracking.</li>
-        <li>Replaced a fax-based referral process across four houses, partner jails, and SF DPH. Placements got 25&ndash;50% faster and missed referrals dropped to near zero.</li>
-        <li>Wrote a five-tier escalation protocol for a festival harm-reduction program serving 200&ndash;800 people, and trained the volunteers who run it.</li>
-        <li>Found senior-labor utilization running 10&ndash;15% over target at Edelman DxI. My staffing recommendations returned it to target, and margin grew 10% year over year.</li>
-        <li>Built an approval pipeline between Wegmans and Jump450 that cut asset time-to-market from 2&ndash;3 weeks to 3&ndash;4 days.</li>
+        <li>Raised average bed utilization at PRC Baker Places from about 62% to 78%+, against a contract that paid for up to 80%, and set the agency up for a higher cap the next year.</li>
+        <li>Built the digital referral process that moved four houses, partner jails and SF DPH off fax, published on the website and updated each round. Placements got 25&ndash;50% faster.</li>
+        <li>Designed the harm reduction program for BAAAHS events of 200&ndash;800 people and wrote its five-tier escalation protocol. Changed the plan to contract EMTs after a crisis was covered only by attending doctors.</li>
+        <li>Found senior-labor utilization running over target at Edelman DxI and brought the portfolio VP quarterly staffing recommendations. Utilization came back to target and portfolio margin rose 10% year over year.</li>
+        <li>Built an automated Slack, Zapier and Airtable approval pipeline between Wegmans and Jump450 that cut asset time-to-market from 2&ndash;3 weeks to 3&ndash;4 days.</li>
       </ul>
     </div>
   </article>
