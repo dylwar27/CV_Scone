@@ -22,9 +22,9 @@ permalink: /clinical/
   <article class="entry">
     <div class="entry__when">Sep 2026 &ndash; Present</div>
     <div class="entry__body">
-      <h3 class="entry__title">MFT Trainee</h3>
-      <p class="entry__org">Sexual and Gender Identities Clinic, Palo Alto University</p>
-      <p class="entry__meta">Mountain View, CA</p>
+      <h3 class="entry__title">Unlicensed Marriage and Family Therapist Trainee</h3>
+      <p class="entry__org">Palo Alto University, Sexual and Gender Identities Clinic (SGIC)</p>
+      <p class="entry__meta">Supervised by a Licensed Psychologist, License #36631. Mountain View, CA</p>
       <ul>
         <li>Run intake assessments for new clients using the DASS-21 and OQ-45, see individual clients, and write the progress note for each session under two licensed psychologists.</li>
         <li>Train and practice in Acceptance and Commitment Therapy (ACT).</li>
@@ -50,7 +50,7 @@ permalink: /clinical/
   </article>
 
   <article class="entry">
-    <div class="entry__when">Jan 2023 &ndash; May 2026</div>
+    <div class="entry__when">Jan 2023 &ndash; Jul 2026</div>
     <div class="entry__body">
       <h3 class="entry__title">Harm Reduction Program Lead</h3>
       <p class="entry__org">BAAAHS and related events</p>

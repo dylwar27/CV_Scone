@@ -1,12 +1,13 @@
 Dylan Ward
 Oakland, CA · dyl@dylanward.work · linkedin.com/in/dylwar · dylanward.work
 
-Counselor in training and digital project manager. Two years running intake at a dual-diagnosis residential program in San Francisco, where I also rebuilt the systems around the job: the referral pipeline, the utilization reporting, and the Epic templates the program ran on. Before that, seven years of project management across media, tech and events. MHRS, NPI-registered, PMP. M.A. in Clinical Mental Health Counseling in progress (Palo Alto University, expected 2027).
+MFT Trainee and project manager. I recently managed intake programs at a dual-diagnosis residential program in San Francisco. I rebuilt systems to support the job, including the referral pipeline, the utilization reporting, and program templates. Bed utilization went from averaging 62% to 78%+ while I had it. Before that, seven years of project management across media, tech and events. MHRS, NPI-registered, PMP. M.A. in Clinical Mental Health Counseling in progress (Palo Alto University, expected 2027).
 
 EXPERIENCE
 
-MFT Trainee
-Sexual and Gender Identities Clinic, Palo Alto University · Mountain View, CA | Sep 2026 – present
+Unlicensed Marriage and Family Therapist Trainee
+Palo Alto University, Sexual and Gender Identities Clinic (SGIC) · Mountain View, CA | Sep 2026 – present
+Supervised by a Licensed Psychologist, License #36631.
   - Run intake assessments for new clients using the DASS-21 and OQ-45.
   - See individual clients for therapy and write the progress note for each session, supervised by two licensed psychologists (CA #36631, #32558).
   - Train and practice in Acceptance and Commitment Therapy (ACT).
@@ -21,7 +22,7 @@ PRC Baker Places · San Francisco, CA | Feb 2024 – Sep 2025
   - Served as the site's Epic resource: wrote its template and SmartPhrase library and trained three clinicians on documentation workflows.
 
 Harm Reduction Program Lead
-BAAAHS and related events · San Francisco, CA / festival sites | Jan 2023 – May 2026
+BAAAHS and related events · San Francisco, CA / festival sites | Jan 2023 – Jul 2026
   - Designed the harm-reduction program for a queer arts community's festivals of 200–800 people, and trained the volunteers who run it.
 
 Senior Project Manager

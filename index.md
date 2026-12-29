@@ -17,13 +17,23 @@ layout: default
 
  Old deep links (/#view-clinical, /#view-agency, /#view-arts, …) are forwarded
  to the matching track page by _includes/scripts.html.
+
+ TRAINEE WORDING (2026-12-29): this site is public, so anywhere it names the
+ clinical role it uses the full line: "Unlicensed Marriage and Family Therapist
+ Trainee, Palo Alto University, Sexual and Gender Identities Clinic (SGIC).
+ Supervised by a Licensed Psychologist, License #36631." Where space is tight
+ (the hero tagline) "MFT Trainee" may stand, with the full line right beside it.
+ Never bare "therapist", "counselor" or "clinician". The hero lead is the
+ approved summary.main-cv (CV Database, Dec 29); it replaced "Two years running
+ intake", which overstated Feb 2024 to Sep 2025.
 ═══════════════════════════════════════════════════════════════════════════════
 {%- endcomment -%}
 
 <header class="hero">
   <h1 class="hero__name">Dylan Ward</h1>
-  <p class="hero__tagline">Counselor in training and digital project manager &middot; Oakland, CA</p>
-  <p class="hero__lead">Two years running intake at a dual-diagnosis residential program in San Francisco, where I also rebuilt the systems around the job: the referral pipeline, the utilization reporting, and the Epic templates the program ran on. Before that, seven years of project management across media, tech and events. Now an MFT trainee at Palo Alto University&rsquo;s Sexual and Gender Identities Clinic.</p>
+  <p class="hero__tagline">MFT Trainee and project manager &middot; Oakland, CA</p>
+  <p class="meta-line">Unlicensed Marriage and Family Therapist Trainee, Palo Alto University, Sexual and Gender Identities Clinic (SGIC). Supervised by a Licensed Psychologist, License #36631.</p>
+  <p class="hero__lead">I recently managed intake programs at a dual-diagnosis residential program in San Francisco. I rebuilt systems to support the job, including the referral pipeline, the utilization reporting, and program templates. Bed utilization went from averaging 62% to 78%+ while I had it. Before that, seven years of project management across media, tech and events.</p>
 </header>
 
 <section class="section" id="results">
@@ -47,8 +57,9 @@ layout: default
   <article class="entry">
     <div class="entry__when">Sep 2026 &ndash; Present</div>
     <div class="entry__body">
-      <h3 class="entry__title">MFT Trainee</h3>
-      <p class="entry__org">Sexual and Gender Identities Clinic, Palo Alto University</p>
+      <h3 class="entry__title">Unlicensed Marriage and Family Therapist Trainee</h3>
+      <p class="entry__org">Palo Alto University, Sexual and Gender Identities Clinic (SGIC)</p>
+      <p class="entry__meta">Supervised by a Licensed Psychologist, License #36631.</p>
     </div>
   </article>
   <article class="entry">
