@@ -1,90 +1,83 @@
-# Skills — named capabilities with proficiency and evidence.
-# `evidence:` references role/project/bullet IDs so any claim is traceable.
-# All entries status: draft. Ingest date: 2026-05-26.
-
-# ── Clinical ──────────────────────────────────────────────────────────────────
+# Skills — named capabilities with proficiency and evidence (role/project/bullet ids).
+# Exported from the CV Database sheet (the live copy) on 2026-12-29 by export_yaml.py.
+# Edit the sheet, not this file.
 
 - id: skill.clinical-intake
-  name: "Intake"  # was "Clinical Intake & Assessment" — one idea per chip, 2026-10-22 site register pass
+  name: "Intake"
   category: technical
   proficiency: proficient
   last_used: 2026-05
-  evidence: [role.prc-baker-intake, bullet.prc-referral-intake, bullet.prc-bed-utilization, role.pau-sgic-trainee, bullet.sgic-intake-assessment]
+  evidence: [role.prc-baker-intake, bullet.prc-referral-intake, role.pau-sgic-trainee, bullet.sgic-intake-assessment]
   audience: [clinical, academic]
   visibility: public
   status: active
-
 - id: skill.harm-reduction
-  name: "Harm reduction"  # was "Harm Reduction Practice" — one idea per chip, 2026-10-22 site register pass
+  name: "Harm reduction"
   category: technical
   proficiency: expert
   last_used: 2026-05
-  evidence: [role.baaahs-harm-reduction, role.lifelong-outreach, bullet.baaahs-hr-program-design, bullet.baaahs-hr-frontline-ranger, bullet.baaahs-hr-breadth, bullet.lifelong-harm-reduction-counseling]
-  audience: [clinical, nonprofit, art-grant]
+  evidence: [role.baaahs-harm-reduction, role.lifelong-outreach, bullet.baaahs-hr-frontline-ranger]
+  audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
-
 - id: skill.overdose-response
-  name: "Naloxone"  # was "Overdose Response (Naloxone)" — one idea per chip, 2026-10-22 site register pass
+  name: "Naloxone"
   category: technical
   proficiency: proficient
   last_used: 2026-05
   evidence: [role.baaahs-harm-reduction, bullet.baaahs-hr-frontline-ranger]
-  audience: [clinical, nonprofit]
+  audience: [health-ops, clinical]
   visibility: public
   status: active
 
 - id: skill.group-facilitation
-  name: "Group facilitation"  # was "Group Facilitation" — one idea per chip, 2026-10-22 site register pass
+  name: "Group facilitation"
   category: leadership
   proficiency: proficient
   last_used: 2026-05
-  evidence: [role.prc-baker-intake, bullet.prc-group-facilitation, bullet.prc-group-programming]
-  audience: [clinical, nonprofit, general]
+  evidence: [role.prc-baker-intake, bullet.prc-acting-asst-director]
+  audience: [health-ops, clinical, general]
   visibility: public
   status: active
-
 - id: skill.case-management
-  name: "Case management"  # was "Case Management & Care Coordination" — one idea per chip, 2026-10-22 site register pass
+  name: "Case management"
   category: technical
   proficiency: proficient
   last_used: 2026-05
   evidence: [role.prc-baker-intake, role.lifelong-outreach, bullet.prc-referral-intake, bullet.lifelong-sti-navigation]
-  audience: [clinical, nonprofit]
+  audience: [health-ops, clinical]
   visibility: public
   status: active
 
 - id: skill.community-outreach
-  name: "Outreach"  # was "Community & Street-Based Outreach" — one idea per chip, 2026-10-22 site register pass
+  name: "Outreach"
   category: technical
   proficiency: proficient
   last_used: 2023-09
-  evidence: [role.lifelong-outreach, bullet.lifelong-venue-outreach, bullet.lifelong-surveillance-data]
-  audience: [clinical, nonprofit, art-grant]
+  evidence: [role.lifelong-outreach]
+  audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
-
 - id: skill.clinical-documentation
-  name: "Clinical documentation"  # was "Clinical Documentation (Epic, Avatar)" — one idea per chip, 2026-10-22 site register pass
+  name: "Clinical documentation"
   category: technical
   proficiency: proficient
   last_used: 2026-05
-  evidence: [role.prc-baker-intake, bullet.prc-epic-documentation, bullet.prc-treatment-plans, role.pau-sgic-trainee, bullet.sgic-progress-notes]
+  evidence: [role.prc-baker-intake, bullet.prc-billable-documentation, bullet.prc-acting-asst-director, role.pau-sgic-trainee, bullet.sgic-individual-therapy]
   audience: [clinical]
   visibility: public
   status: active
-
 - id: skill.clinical-note-formats
-  name: "SOAP, DAP, PIRP notes"  # was "Clinical Note Formats & Documentation Frameworks (SOAP, DAP, PIRP)" — one idea per chip, 2026-10-22 site register pass
+  name: "SOAP, DAP, PIRP notes"
   category: technical
   proficiency: proficient
   last_used: 2026-05
-  evidence: [role.prc-baker-intake, bullet.prc-treatment-plans, bullet.prc-epic-documentation, bullet.prc-note-systems, bullet.sgic-progress-notes]
+  evidence: [role.prc-baker-intake, bullet.prc-acting-asst-director, bullet.prc-billable-documentation, bullet.sgic-individual-therapy]
   audience: [clinical, academic]
   visibility: public
   status: active
 - id: skill.clinical-assessments
-  name: "Assessment (AOA-07, ANSA, SDOH, ACE)"  # was "Clinical Assessment Instruments (AOA-07 Domains, SDOH, ACE)" — one idea per chip, 2026-10-22 site register pass
+  name: "Assessment (AOA-07, ANSA, SDOH, ACE)"
   category: technical
   proficiency: proficient
   last_used: 2026-10
@@ -97,108 +90,99 @@
   category: technical
   proficiency: novice
   last_used: 2026-10
-  evidence: [role.pau-sgic-trainee, bullet.sgic-act-training, bullet.sgic-individual-therapy]
+  evidence: [role.pau-sgic-trainee, bullet.sgic-individual-therapy]
   audience: [clinical, academic]
   visibility: public
   status: active
 - id: skill.crisis-communication
-  name: "Crisis communication"  # was "Crisis-Aware Communication" — one idea per chip, 2026-10-22 site register pass
+  name: "Crisis communication"
   category: technical
   proficiency: working
   last_used: 2026-05
-  evidence: [role.baaahs-harm-reduction, bullet.baaahs-hr-crisis-support]
-  audience: [clinical, nonprofit]
+  evidence: [role.baaahs-harm-reduction, bullet.baaahs-hr-frontline-ranger]
+  audience: [health-ops, clinical]
   visibility: public
   status: active
-
 - id: skill.psychoeducation
-  name: "Psychoeducation"  # was "Psychoeducation & Group Programming" — one idea per chip, 2026-10-22 site register pass
+  name: "Psychoeducation"
   category: technical
   proficiency: proficient
   last_used: 2026-05
-  evidence: [role.prc-baker-intake, bullet.prc-group-facilitation, bullet.prc-group-programming]
+  evidence: [role.prc-baker-intake, bullet.prc-acting-asst-director]
   audience: [clinical, academic]
   visibility: public
   status: active
-
 - id: skill.program-design
-  name: "Program design"  # was "Program Design" — one idea per chip, 2026-10-22 site register pass
+  name: "Program design"
   category: leadership
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.prc-baker-intake, role.baaahs-harm-reduction, bullet.prc-group-programming, bullet.baaahs-hr-program-design, bullet.crfw-content-policy]
-  audience: [clinical, nonprofit, art-grant]
+  evidence: [role.prc-baker-intake, role.baaahs-harm-reduction, bullet.prc-acting-asst-director]
+  audience: [health-ops, clinical, arts-admin]
   visibility: public
   status: active
-
-# ── Project Management / Business ─────────────────────────────────────────────
-
 - id: skill.project-management
-  name: "Project management (PMP)"  # was "Project Management (PMP)" — one idea per chip, 2026-10-22 site register pass
+  name: "Project management (PMP)"
   category: leadership
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.edelman-spm, role.future-colossal-cpm, role.jump450-spm, bullet.edelman-sow-scoping, bullet.jump450-pmo, role.crfw-archive-lead, bullet.crfw-program-ops, bullet.crfw-scope-reduction, bullet.crfw-custody-plan]
-  audience: [tech, exec, nonprofit]
+  evidence: [role.edelman-spm, role.future-colossal-cpm, role.jump450-spm, bullet.edelman-sow-scoping, role.crfw-archive-lead, bullet.crfw-program-ops, bullet.crfw-vault-schema-v2]
+  audience: [pm]
   visibility: public
   status: active
-
 - id: skill.agile-scrum
   name: "Agile / Scrum"
   category: technical
   proficiency: expert
   last_used: 2022-12
-  evidence: [role.ab-scrum, role.jump450-spm, bullet.ab-team-consolidation, bullet.ab-national-training, bullet.edelman-standup-coaching]
-  audience: [tech, exec]
+  evidence: [role.ab-scrum, role.jump450-spm, bullet.ab-team-consolidation, bullet.edelman-standup-coaching]
+  audience: [pm]
   visibility: public
   status: active
-
 - id: skill.budget-management
-  name: "Budgets"  # was "Budget Management" — one idea per chip, 2026-10-22 site register pass
+  name: "Budgets"
   category: leadership
   proficiency: proficient
   last_used: 2022-12
   evidence: [role.edelman-spm, role.future-colossal-cpm, bullet.edelman-sow-scoping, bullet.fc-sow-management]
-  audience: [exec, nonprofit, art-grant]
+  audience: [pm, arts-admin]
   visibility: public
   status: active
 
 - id: skill.stakeholder-management
-  name: "Stakeholder management"  # was "Stakeholder Management" — one idea per chip, 2026-10-22 site register pass
+  name: "Stakeholder management"
   category: leadership
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.edelman-spm, role.future-colossal-cpm, bullet.edelman-sow-scoping, bullet.fc-sow-management, role.crfw-archive-lead, bullet.crfw-stakeholder-family]
-  audience: [exec, tech, leadership]
+  evidence: [role.edelman-spm, role.future-colossal-cpm, bullet.edelman-sow-scoping, bullet.fc-sow-management, role.crfw-archive-lead]
+  audience: [pm]
   visibility: public
   status: active
-
 - id: skill.process-improvement
-  name: "Process improvement"  # was "Process Improvement & Documentation" — one idea per chip, 2026-10-22 site register pass
+  name: "Process improvement"
   category: technical
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.jump450-spm, role.prc-baker-intake, bullet.prc-bed-utilization, bullet.jump450-pmo, bullet.jump450-automation, role.crfw-archive-lead, bullet.crfw-quarantine-provenance, bullet.crfw-program-ops]
-  audience: [tech, exec, clinical, nonprofit]
+  evidence: [role.jump450-spm, role.prc-baker-intake, role.crfw-archive-lead, bullet.crfw-program-ops]
+  audience: [health-ops, clinical, pm]
   visibility: public
   status: active
-
 - id: skill.data-analysis
-  name: "Reporting"  # was "Data Analysis & Reporting (Access, Excel, Tableau, Airtable)" — one idea per chip, 2026-10-22 site register pass
+  name: "Reporting"
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.edelman-spm, role.jump450-spm, role.cafe-suspiro-biz-dev, role.prc-baker-intake, bullet.edelman-margin-improvement, bullet.jump450-analytics-report, bullet.prc-digital-workflow, bullet.prc-capacity-forecast, bullet.jump450-dashboard-migration, bullet.crfw-archive-manifest]
-  audience: [tech, exec, clinical, civic]
+  evidence: [role.edelman-spm, role.jump450-spm, role.cafe-suspiro-biz-dev, role.prc-baker-intake, bullet.jump450-analytics-report-v2]
+  audience: [clinical, pm]
   visibility: public
   status: active
 - id: skill.microsoft-365
-  name: "Excel, Teams, Forms"  # was "Microsoft 365 (Excel, Teams, Office Suite, Forms)" — one idea per chip, 2026-10-22 site register pass
+  name: "Excel, Teams, Forms"
   category: tool
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-digital-workflow, bullet.prc-staff-training, bullet.prc-compliance-rollup, bullet.prc-census-coverage]
-  audience: [clinical, nonprofit, exec, tech]
+  evidence: [role.prc-baker-intake, bullet.prc-staff-training, bullet.prc-capacity-forecast-v2]
+  audience: [health-ops, clinical, pm]
   visibility: public
   status: active
 - id: skill.clinical-data-translation
@@ -206,69 +190,64 @@
   category: leadership
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-utilization-reporting, bullet.prc-compliance-rollup, bullet.prc-epic-superuser, bullet.prc-staff-training]
-  audience: [clinical, tech, product, exec, nonprofit, civic]
+  evidence: [role.prc-baker-intake, bullet.prc-capacity-forecast-v2, bullet.prc-billable-documentation, bullet.prc-staff-training]
+  audience: [health-ops, clinical, pm]
   visibility: public
-  status: draft
+  status: active
 - id: skill.people-development
-  name: "Mentorship"  # was "People Development & Mentorship" — one idea per chip, 2026-10-22 site register pass
+  name: "Mentorship"
   category: leadership
   proficiency: proficient
   last_used: 2022-12
-  evidence: [role.ab-scrum, bullet.ab-national-training, bullet.edelman-standup-coaching, bullet.jump450-client-revenue]
-  audience: [leadership, exec, nonprofit]
+  evidence: [role.ab-scrum, bullet.ab-team-consolidation, bullet.edelman-standup-coaching, bullet.sleep-nod-crew-timesheets, bullet.evia-video-team-lead, bullet.baaahs-hr-scope-boundary]
+  audience: [pm]
   visibility: public
   status: active
-
 - id: skill.pm-tooling
-  name: "Jira, Monday.com, Azure DevOps, MS Project"  # was "Project & Work Management Tools (Jira, Monday.com, Trello, TeamGantt, MS Project, Azure DevOps)" — one idea per chip, 2026-10-22 site register pass
+  name: "Jira, Monday.com, Azure DevOps, MS Project"
   category: tool
   proficiency: expert
   last_used: 2022-12
-  evidence: [role.edelman-spm, role.jump450-spm, role.future-colossal-cpm, role.ab-scrum, bullet.edelman-comms-consolidation, bullet.fc-sow-management, bullet.ab-team-consolidation, bullet.jump450-automation]
-  audience: [tech, exec, leadership]
+  evidence: [role.edelman-spm, role.jump450-spm, role.future-colossal-cpm, role.ab-scrum, bullet.fc-sow-management, bullet.ab-team-consolidation]
+  audience: [pm]
   visibility: public
   status: active
-
 - id: skill.martech-analytics
-  name: "Tableau, Google Ads, Domo"  # was "Marketing & Analytics Stack (Tableau, Google Ads, Domo, Airtable, Zapier, Slack)" — one idea per chip, 2026-10-22 site register pass
+  name: "Tableau, Google Ads, Domo"
   category: tool
   proficiency: proficient
   last_used: 2022-12
-  evidence: [role.edelman-spm, role.jump450-spm, bullet.edelman-grocery-dashboard, bullet.edelman-margin-improvement, bullet.jump450-automation, bullet.jump450-analytics-report, bullet.jump450-dashboard-migration]
-  audience: [tech, exec]
+  evidence: [role.edelman-spm, role.jump450-spm, bullet.jump450-analytics-report-v2]
+  audience: [pm]
   visibility: public
   status: active
-
-# ── Arts / Production ─────────────────────────────────────────────────────────
-
 - id: skill.event-production
-  name: "Event production"  # was "Event Production" — one idea per chip, 2026-10-22 site register pass
+  name: "Event production"
   category: creative
   proficiency: expert
   last_used: 2023-12
   evidence: [role.sleep-nod-producer, role.evia-producer, role.future-colossal-cpm, role.baaahs-food-director, bullet.evia-video-team-lead, bullet.baaahs-fundraiser]
-  audience: [art-grant, creative, nonprofit]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
 
 - id: skill.video-production
-  name: "Video direction"  # was "Video Direction & Documentary Production" — one idea per chip, 2026-10-22 site register pass
+  name: "Video direction"
   category: creative
   proficiency: expert
   last_used: 2023-01
   evidence: [role.sleep-nod-producer, role.evia-producer, project.material-deviation-2018, project.tim-e-2017, project.clear-and-sweet-2016, bullet.sleep-nod-documentary]
-  audience: [art-grant, creative, residency]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
 
 - id: skill.sound-design
-  name: "Sound design"  # was "Sound Design & Composition" — one idea per chip, 2026-10-22 site register pass
+  name: "Sound design"
   category: creative
   proficiency: expert
   last_used: 2022-12
   evidence: [project.artpg-2022, project.chimera-2016, project.worth-my-salt-2014, project.disagreeable-tale-2014, project.arctic-refuge-2019]
-  audience: [art-grant, creative, residency]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
 
@@ -278,115 +257,107 @@
   proficiency: expert
   last_used: 2022-12
   evidence: [project.artpg-2022, project.no-haiku-2020, project.chimera-2016, project.sophia-2016, project.eat-the-heart-2015, project.hard-hearts-2015]
-  audience: [art-grant, residency, creative]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
 
 - id: skill.arts-administration
-  name: "Arts administration"  # was "Arts Administration" — one idea per chip, 2026-10-22 site register pass
+  name: "Arts administration"
   category: leadership
   proficiency: expert
   last_used: 2026-09
-  evidence: [role.sleep-nod-producer, role.crfw-consultant, role.base-arts-coordinator, role.velocity-production, bullet.sleep-nod-grants, bullet.crfw-estate-grants, role.crfw-archive-lead, bullet.crfw-catalog-reconciliation]
-  audience: [art-grant, nonprofit, residency]
+  evidence: [role.sleep-nod-producer, role.crfw-consultant, role.base-arts-coordinator, role.velocity-production, bullet.sleep-nod-grants, role.crfw-archive-lead, bullet.crfw-vault-schema-v2]
+  audience: [arts-admin]
   visibility: public
   status: active
-
 - id: skill.grant-administration
-  name: "Grant administration"  # was "Grant Administration" — one idea per chip, 2026-10-22 site register pass
+  name: "Grant administration"
   category: technical
   proficiency: proficient
   last_used: 2023-01
-  evidence: [role.sleep-nod-producer, role.crfw-consultant, bullet.sleep-nod-grants, bullet.crfw-estate-grants]
-  audience: [art-grant, nonprofit]
+  evidence: [role.sleep-nod-producer, role.crfw-consultant, bullet.sleep-nod-grants]
+  audience: [arts-admin]
   visibility: public
   status: active
-
 - id: skill.adobe-creative-suite
-  name: "Adobe Audition, Creative Suite"  # was "Adobe Creative Suite (incl. Audition)" — one idea per chip, 2026-10-22 site register pass
+  name: "Adobe Audition, Creative Suite"
   category: tool
   proficiency: proficient
   last_used: 2019-11
   evidence: [role.evia-producer, role.easy-street-producer, role.sleep-nod-producer]
-  audience: [art-grant, creative, residency]
+  audience: [arts-production, arts-admin]
   visibility: public
   status: active
-# ── Health IT / Compliance (added 2026-08-24, dump session) ───────────────────
-
 - id: skill.epic-superuser
-  name: "Epic superuser"  # was "Epic Superuser & Clinical Template Design" — one idea per chip, 2026-10-22 site register pass
+  name: "Epic superuser"
   category: technical
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-epic-superuser, bullet.prc-note-systems, bullet.prc-utilization-reporting, bullet.prc-epic-documentation]
-  audience: [clinical, nonprofit, leadership]
+  evidence: [role.prc-baker-intake, bullet.prc-billable-documentation, bullet.prc-capacity-forecast-v2]
+  audience: [health-ops, clinical, pm]
   visibility: public
   status: active
 - id: skill.medical-records-research
-  name: "Records research"  # was "Medical Records Research & Retrieval" — one idea per chip, 2026-10-22 site register pass
+  name: "Records research"
   category: technical
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-records-research, bullet.prc-referral-intake]
-  audience: [clinical, nonprofit, academic]
+  evidence: [role.prc-baker-intake, bullet.prc-referral-intake]
+  audience: [health-ops, clinical, academic]
   visibility: public
   status: active
 - id: skill.billable-documentation
-  name: "Medi-Cal documentation compliance"  # was "Billable Documentation & Reimbursement Compliance (Medi-Cal)" — one idea per chip, 2026-10-22 site register pass
+  name: "Medi-Cal documentation compliance"
   category: technical
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-billable-documentation, bullet.prc-treatment-plans]
-  audience: [clinical, nonprofit]
+  evidence: [role.prc-baker-intake, bullet.prc-billable-documentation, bullet.prc-acting-asst-director]
+  audience: [health-ops, clinical]
   visibility: public
   status: active
 - id: skill.hipaa-compliance
-  name: "HIPAA"  # was "HIPAA & PHI Handling" — one idea per chip, 2026-10-22 site register pass
+  name: "HIPAA"
   category: technical
   proficiency: proficient
   last_used: 2025-11
-  evidence: [role.prc-baker-intake, bullet.prc-phi-security, bullet.prc-digital-workflow]
-  audience: [clinical, nonprofit, civic]
+  evidence: [role.prc-baker-intake, bullet.prc-digital-workflow-v2]
+  audience: [health-ops, clinical]
   visibility: public
   status: active
-# ── Automation / AI (added 2026-08-24, dump session) ──────────────────────────
-
 - id: skill.workflow-automation
-  name: "Zapier, Airtable, Slack"  # was "Workflow Automation & No-Code Integration (Zapier, Airtable, Slack)" — one idea per chip, 2026-10-22 site register pass
+  name: "Zapier, Airtable, Slack"
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.jump450-spm, bullet.jump450-automation, bullet.jump450-asset-taxonomy, role.ab-scrum, bullet.ab-portfolio-trackers, role.crfw-archive-lead, bullet.crfw-program-ops]
-  audience: [tech, product, exec, leadership]
+  evidence: [role.jump450-spm, bullet.jump450-asset-taxonomy-v2, role.ab-scrum, bullet.ab-routine-consolidation-v2, role.crfw-archive-lead, bullet.crfw-program-ops]
+  audience: [pm]
   visibility: public
   status: active
 - id: skill.ai-llm-systems
-  name: "AI agent direction"  # was "LLM-Assisted System Design" — one idea per chip, 2026-10-22 site register pass
+  name: "AI agent direction"
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [project.cv-database, role.crfw-archive-lead, bullet.crfw-agent-direction, bullet.crfw-vault-schema]
-  audience: [tech, product, general]
+  evidence: [project.cv-database, role.crfw-archive-lead, bullet.crfw-program-ops]
+  audience: [trust-safety, pm, general]
   visibility: public
   status: active
-# ── Archive / preservation / infrastructure (added 2026-09-02, CRFW ingest) ────
-
 - id: skill.digital-preservation
   name: "Digital Preservation & Archival Practice"
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, bullet.crfw-archive-manifest, bullet.crfw-quarantine-provenance, bullet.crfw-vault-schema, bullet.crfw-catalog-reconciliation, bullet.crfw-video-catalog, bullet.crfw-custody-plan]
-  audience: [tech, product, academic, art-grant, nonprofit]
+  evidence: [role.crfw-archive-lead, bullet.crfw-vault-schema-v2]
+  audience: [pm, arts-admin, academic]
   visibility: public
   status: active
 - id: skill.content-policy-triage
-  name: "Content policy"  # was "Sensitive-Content Policy & Triage" — one idea per chip, 2026-10-22 site register pass
+  name: "Content policy"
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, bullet.crfw-content-policy, bullet.crfw-voice-memo-triage, bullet.crfw-stakeholder-family]
-  audience: [tech, product, clinical, nonprofit, academic]
+  evidence: [role.crfw-archive-lead]
+  audience: [trust-safety, health-ops, clinical, pm, academic]
   visibility: public
   status: active
 - id: skill.cloud-infrastructure
@@ -394,8 +365,8 @@
   category: technical
   proficiency: working
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, bullet.crfw-site-shipped, bullet.crfw-audio-hosting, bullet.crfw-custody-plan, project.cv-database]
-  audience: [tech, product]
+  evidence: [role.crfw-archive-lead, bullet.crfw-content-policy-v2, bullet.crfw-vault-schema-v2, project.cv-database]
+  audience: [pm]
   visibility: public
   status: active
 - id: skill.agent-direction
@@ -403,26 +374,78 @@
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, bullet.crfw-agent-direction, bullet.crfw-voice-memo-triage, bullet.crfw-program-ops, project.cv-database]
-  audience: [tech, product, exec, leadership]
+  evidence: [role.crfw-archive-lead, bullet.crfw-program-ops, project.cv-database]
+  audience: [trust-safety, pm]
   visibility: public
   status: active
 - id: skill.data-modeling
-  name: "Data modeling"  # was "Schema Design & Single-Source-of-Truth Data Modeling" — one idea per chip, 2026-10-22 site register pass
+  name: "Data modeling"
   category: technical
   proficiency: proficient
   last_used: 2026-09
-  evidence: [role.crfw-archive-lead, bullet.crfw-vault-schema, bullet.crfw-archive-manifest, project.cv-database]
-  audience: [tech, product, academic]
+  evidence: [role.crfw-archive-lead, project.cv-database]
+  audience: [pm, academic]
   visibility: public
   status: active
-# ── DRAFT — voice memo 2026-09-02 ────────────────────────────────────────────
 - id: skill.change-management
-  name: "Change management"  # was "Change Management" — one idea per chip, 2026-10-22 site register pass
+  name: "Change management"
   category: leadership
   proficiency: proficient
   last_used: 2025-11
-  evidence: [bullet.prc-packet-consolidation, bullet.prc-digital-workflow, bullet.prc-leadership-presentations, bullet.jump450-automation]
-  audience: [clinical, nonprofit, exec, leadership, product, tech]
+  evidence: [bullet.prc-digital-workflow-v2, bullet.prc-staff-training]
+  audience: [health-ops, clinical, pm]
+  visibility: public
+  status: active
+- id: skill.motivational-interviewing
+  name: "Motivational interviewing"
+  category: technical
+  proficiency: working
+  last_used: 2026-10
+  evidence: [edu.palo-alto-cmhc, role.pau-sgic-trainee, role.prc-baker-intake, bullet.prc-acting-asst-director]
+  audience: [health-ops, clinical, academic]
+  visibility: public
+  status: active
+- id: skill.dbt-skills-groups
+  name: "DBT skills groups"
+  category: technical
+  proficiency: working
+  last_used: 2025-11
+  evidence: [bullet.prc-acting-asst-director]
+  audience: [health-ops, clinical]
+  visibility: public
+  status: active
+- id: skill.cbt
+  name: "CBT (coursework)"
+  category: technical
+  proficiency: novice
+  last_used: 2026-10
+  evidence: [edu.palo-alto-cmhc]
+  audience: [clinical, academic]
+  visibility: public
+  status: active
+- id: skill.crm-cleanup
+  name: "Duplicate-record cleanup"
+  category: technical
+  proficiency: working
+  last_used: 2017-01
+  evidence: [role.velocity-production, bullet.velocity-gala-v2]
+  audience: [pm]
+  visibility: public
+  status: active
+- id: skill.google-workspace
+  name: "Google Workspace (Docs, Sheets, Drive)"
+  category: tool
+  proficiency: working
+  last_used: "2026"
+  evidence: []
+  audience: [pm, general]
+  visibility: public
+  status: draft
+- id: skill.timesheet-schedule-management
+  name: "Timesheet and schedule management"
+  category: leadership
+  proficiency: working
+  evidence: [bullet.sleep-nod-crew-timesheets, bullet.prc-acting-asst-director]
+  audience: [health-ops, clinical, arts-production]
   visibility: public
   status: draft
